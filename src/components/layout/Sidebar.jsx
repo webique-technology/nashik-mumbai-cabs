@@ -27,7 +27,7 @@ const NavSidebar = ({ setIsMenuOpen }) => {
           Home
         </Link>
         <Link href="/about-us" className="mobile-link" onClick={setIsMenuOpen}>
-          About-Us
+          About Us
         </Link>
         {/* <Link href="/Cab-packages" className="mobile-link" onClick={setIsMenuOpen}>Cab Packages</Link> */}
         <Link href="/cities" className="mobile-link" onClick={setIsMenuOpen}>
@@ -54,7 +54,7 @@ const NavSidebar = ({ setIsMenuOpen }) => {
           className="mobile-link"
           onClick={setIsMenuOpen}
         >
-          Contact-Us
+          Contact Us
         </Link>
 
         <div className="mobile-actions text-light mt-4">
