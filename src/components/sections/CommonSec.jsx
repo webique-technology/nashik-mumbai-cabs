@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 import Link from "next/link";
 import { Container, Row, Col, Form } from "react-bootstrap";
 import { usePathname } from "next/navigation";
@@ -137,10 +137,10 @@ export const CarBlock = ({}) => {
             return (
               <Col xs={4} md={4} xl={2} key={index}>
                 {/* <AnimationSecComponent> */}
-                  <div className="car-block-card shadow-sm border">
-                    <img src={car.icon} alt={car.title} className="img-fluid" />
-                    <h3 className="card-title h5 fw-bold mb-0">{car.title}</h3>
-                  </div>
+                <div className="car-block-card shadow-sm border">
+                  <img src={car.icon} alt={car.title} className="img-fluid" />
+                  <h3 className="card-title h5 fw-bold mb-0">{car.title}</h3>
+                </div>
                 {/* </AnimationSecComponent> */}
               </Col>
             );
@@ -151,7 +151,12 @@ export const CarBlock = ({}) => {
   );
 };
 
-export const BookingForm = ({ titleClass, btnClass = "btn-square-light" }) => {
+export const BookingForm = ({
+  titleClass = "",
+  btnClass = "btn-square-light",
+  defaultCab = "",
+  pageTitle = "",
+}) => {
   const pathname = usePathname();
 
   const isAirportPage = pathname?.includes("/airport");
@@ -165,7 +170,7 @@ export const BookingForm = ({ titleClass, btnClass = "btn-square-light" }) => {
   ];
 
   const [formData, setFormData] = useState({
-    CabType: "",
+    CabType: defaultCab,
     tourType: "",
     pickupAddress: "",
     dropAddress: "",
@@ -177,7 +182,17 @@ export const BookingForm = ({ titleClass, btnClass = "btn-square-light" }) => {
     message: "",
   });
 
-  const WHATSAPP_NUMBER = "919876543210";
+  // Sync defaultCab if passed dynamically or on slug changes (e.g. /cabs/[slug] or /bus/[slug])
+  useEffect(() => {
+    if (defaultCab) {
+      setFormData((prev) => ({
+        ...prev,
+        CabType: defaultCab,
+      }));
+    }
+  }, [defaultCab]);
+
+  const WHATSAPP_NUMBER = "919225899899";
 
   const handleChange = (e) => {
     const { name, value } = e.target;
@@ -190,22 +205,29 @@ export const BookingForm = ({ titleClass, btnClass = "btn-square-light" }) => {
   const handleSubmit = (e) => {
     e.preventDefault();
 
-    // Dynamically build the service specification string based on route condition
-    const serviceSelection = isAirportPage
-      ? `*Cab Type:* ${formData.CabType || "N/A"}`
-      : `*Tour Type:* ${formData.tourType || "N/A"}`;
+    // Dynamically include both Cab Type and Tour Type if present
+    const serviceLines = [
+      formData.CabType ? `*Cab / Vehicle Type:* ${formData.CabType}` : null,
+      formData.tourType ? `*Tour Type:* ${formData.tourType}` : null,
+    ]
+      .filter(Boolean)
+      .join("\n");
+
+    const introSentence = pageTitle
+      ? `Hello, I would like to book a cab for: *${pageTitle}*. Here are my ride details:\n\n`
+      : `Hello, I would like to book a cab. Here are my ride details:\n\n`;
 
     const textMessage =
       `*New Cab Booking Request*\n` +
-      `Hello, I would like to book a cab. Here are my ride details:\n\n` +
-      `*Customer Name:* ${formData.completeName}\n` +
-      `*Contact Number:* ${formData.phoneNo}\n` +
-      `*Email:* ${formData.emailAddress}\n\n` +
-      `${serviceSelection}\n` + // Dynamically injects the selected option value
-      `*Pickup Date:* ${formData.pickupDate}\n` +
-      `*Pickup Time:* ${formData.pickupTime}\n\n` +
-      `*Pickup Add:* ${formData.pickupAddress}\n` +
-      `*Drop Add:* ${formData.dropAddress}\n\n` +
+      `${introSentence}` +
+      `*Customer Name:* ${formData.completeName || "N/A"}\n` +
+      `*Contact Number:* ${formData.phoneNo || "N/A"}\n` +
+      `*Email:* ${formData.emailAddress || "N/A"}\n\n` +
+      `${serviceLines ? `${serviceLines}\n\n` : ""}` +
+      `*Pickup Date:* ${formData.pickupDate || "N/A"}\n` +
+      `*Pickup Time:* ${formData.pickupTime || "N/A"}\n\n` +
+      `*Pickup Add:* ${formData.pickupAddress || "N/A"}\n` +
+      `*Drop Add:* ${formData.dropAddress || "N/A"}\n\n` +
       `*Message:* ${formData.message || "N/A"}`;
 
     const encodedMessage = encodeURIComponent(textMessage);
@@ -213,9 +235,9 @@ export const BookingForm = ({ titleClass, btnClass = "btn-square-light" }) => {
 
     window.open(whatsappUrl, "_blank");
 
-    // Reset all form arrays cleanly
+    // Reset form state cleanly
     setFormData({
-      CabType: "",
+      CabType: defaultCab,
       tourType: "",
       pickupAddress: "",
       dropAddress: "",
@@ -275,49 +297,44 @@ export const BookingForm = ({ titleClass, btnClass = "btn-square-light" }) => {
                 value={formData.emailAddress}
                 onChange={handleChange}
                 className="form-input-field"
-                required
               />
             </Form.Group>
           </div>
         </div>
 
-        {isAirportPage ? (
-          <Form.Group className="mb-3">
-            <Form.Select
-              name="CabType"
-              value={formData.CabType}
-              onChange={handleChange}
-              className="form-select form-input-field custom-select"
-              required
-            >
-              <option value="" className="w-100 p-3">
-                Choose Vehicle Type
+        <Form.Group className="mb-3">
+          <Form.Select
+            name="CabType"
+            value={formData.CabType}
+            onChange={handleChange}
+            className="form-select form-input-field custom-select"
+          >
+            <option value="" className="w-100 p-3">
+              Choose Vehicle Type
+            </option>
+            {CabsData?.map((Cab, index) => (
+              <option key={index} value={Cab.name} className="w-100 p-3">
+                {Cab.name}
               </option>
-              {CabsData.map((Cab, index) => (
-                <option key={index} value={Cab.name} className="w-100 p-3">
-                  {Cab.name}
-                </option>
-              ))}
-            </Form.Select>
-          </Form.Group>
-        ) : (
-          <Form.Group className="mb-3">
-            <Form.Select
-              name="tourType"
-              value={formData.tourType}
-              onChange={handleChange}
-              className="form-select form-input-field custom-select"
-              required
-            >
-              <option value="">Choose Tour Type</option>
-              {tourTypeOptions.map((tour, index) => (
-                <option key={index} value={tour.tourType}>
-                  {tour.tourType}
-                </option>
-              ))}
-            </Form.Select>
-          </Form.Group>
-        )}
+            ))}
+          </Form.Select>
+        </Form.Group>
+
+        <Form.Group className="mb-3">
+          <Form.Select
+            name="tourType"
+            value={formData.tourType}
+            onChange={handleChange}
+            className="form-select form-input-field custom-select"
+          >
+            <option value="">Choose Tour Type</option>
+            {tourTypeOptions.map((tour, index) => (
+              <option key={index} value={tour.tourType}>
+                {tour.tourType}
+              </option>
+            ))}
+          </Form.Select>
+        </Form.Group>
 
         <div className="row g-3 mb-3">
           <div className="col-12 col-sm-6">
@@ -352,15 +369,11 @@ export const BookingForm = ({ titleClass, btnClass = "btn-square-light" }) => {
           <div className="col-12 col-sm-6">
             <Form.Group>
               <Form.Control
-                type="text"
+                type="date"
                 name="pickupDate"
                 placeholder="Pickup Date"
                 value={formData.pickupDate}
                 onChange={handleChange}
-                onFocus={(e) => (e.target.type = "date")}
-                onBlur={(e) => {
-                  if (!e.target.value) e.target.type = "text";
-                }}
                 className="form-input-field"
                 required
               />
@@ -370,15 +383,11 @@ export const BookingForm = ({ titleClass, btnClass = "btn-square-light" }) => {
           <div className="col-12 col-sm-6">
             <Form.Group>
               <Form.Control
-                type="text"
+                type="time"
                 name="pickupTime"
                 placeholder="Pickup Time"
                 value={formData.pickupTime}
                 onChange={handleChange}
-                onFocus={(e) => (e.target.type = "time")}
-                onBlur={(e) => {
-                  if (!e.target.value) e.target.type = "text";
-                }}
                 className="form-input-field"
                 required
               />
@@ -453,11 +462,11 @@ export const PilgrimStandard = () => {
         {/* Section Heading */}
         <div className="text-center section-header">
           <div
-            // type="vertical"
-            // direction="up"
-            // duration={0.5}
-            // distance={50}
-            // delay={0.1}
+          // type="vertical"
+          // direction="up"
+          // duration={0.5}
+          // distance={50}
+          // delay={0.1}
           >
             <h2 className="section-title">
               The Premium Ride <span className="title-highlight">Standard</span>

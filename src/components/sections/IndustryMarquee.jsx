@@ -24,8 +24,9 @@ export const DynamicFooterLinks = () => {
             <span className="title-highlight text-warning">SERVICES</span>
           </h2>
           <p className="text-muted">
-            Discover Reliable Cab Services in Top Cities with Nashik Mumbai Pune
-            Shirdi Cha. Sambhajinagar Cabs. Click Below to Explore Availability!
+            Discover Reliable Cab / Taxi Rental Services in Top Cities with
+            Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Cabs / Taxi. Click
+            Below to Explore Availability!
           </p>
         </div>
 

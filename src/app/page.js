@@ -58,14 +58,14 @@ export default function Home() {
       {
         id: 1,
         icon: "Car",
-        title: "Hire Cabs in Nashik",
+        title: "Hire Cab / Taxis in Nashik",
         description:
           "A diverse fleet of reliable vehicles, from luxury sedans to spacious vans, tailored perfectly for solo travelers, families, and corporate groups.",
       },
       {
         id: 2,
         icon: "Plane",
-        title: "Airport Pickup / Drop Cab Services",
+        title: "Airport Pickup / Drop Cab / Taxi Services",
         description:
           "Reliable and punctual transfers to and from all major airports including CSMIA Mumbai. Professional chauffeurs ensure you never miss a flight.",
       },
@@ -97,7 +97,7 @@ export default function Home() {
         iconName: "Coins", // Maps to <Coins /> icon component
         title: "Friendly Price",
         description:
-          "Transparent, budget-friendly outstation Cab rates with no hidden tolls or surprise surcharges.",
+          "Transparent, budget-friendly outstation Cab / Taxi rates with no hidden tolls or surprise surcharges.",
       },
       {
         id: 3,

@@ -134,11 +134,11 @@ const CabDetail = ({ cab }) => {
                       {cab.pricingTable.map((row, idx) => (
                         <tr key={idx}>
                           <td className="fw-bold text-dark">{row.vehicle}</td>
-                          <td className="highlight-text highlight-text-primary fw-semibold">
+                          <td className="highlight-text text-base highlight-text-primary fw-semibold">
                             {row.ratePerKm}
                           </td>
-                          <td className="text-secondary">{row.minKm}</td>
-                          <td className="text-secondary">
+                          <td className="text-secondary text-base">{row.minKm}</td>
+                          <td className="text-secondary text-base">
                             {row.driverAllowance}
                           </td>
                         </tr>
@@ -213,7 +213,7 @@ const CabDetail = ({ cab }) => {
               </div>
 
               {/* Dynamic Interactive Booking Form */}
-              <BookingForm btnClass="w-100 py-2.5" />
+              <BookingForm btnClass="w-100 py-2.5" defaultCab={cab.name}/>
 
               {/* Call and WhatsApp Action Row Elements */}
               <Row className="g-3 mt-1">

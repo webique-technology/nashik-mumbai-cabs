@@ -9,19 +9,19 @@ export const slugify = (text = "") => {
     .replace(/-+$/, ""); // Trim - from end
 };
 
-// Cabs cars data
+// Cabs / Taxi cars data
 export const rawCabsData = [
   {
     id: "cab-01",
     name: "Mahindra Xylo",
     title: "Xylo / Scorpio",
     routesSubtitle:
-      "Premium Cab Services between Nashik, Mumbai, Pune, Shani Shingnapur, Manmad, Trimbakeshwar, and Nashik Airport.",
+      "Premium Cab / Taxi Rental Services between Nashik, Mumbai, Pune, Shani Shingnapur, Manmad, Trimbakeshwar, and Nashik Airport.",
     description:
-      "We provide Budget Mahindra Xylo/Scorpio Cab rentals ensuring premium comfort and spacious legroom. Highly ideal for family packages, outstation tours, and business transit, our vehicles come fully equipped with modern amenities. Get clean Cabs accompanied by our highly experienced local drivers-cum-guides.",
+      "We provide Budget Mahindra Xylo/Scorpio Cab rentals ensuring premium comfort and spacious legroom. Highly ideal for family packages, outstation tours, and business transit, our vehicles come fully equipped with modern amenities. Get clean Cabs / Taxi accompanied by our highly experienced local drivers-cum-guides.",
     imageSrc: "/images/mahindra-xylo.avif",
     providerFallback:
-      "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+      "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
     notes:
       "Mahindra Xylo/Scorpio Online Booking, Luxury Car Hire for Family Tours, Outstation Online Cab Booking all over Maharashtra, Best Economical Car Rental Services.",
     category: "SUV",
@@ -46,14 +46,14 @@ export const rawCabsData = [
     name: "Toyota Innova",
     title: "Toyota Innova",
     routesSubtitle:
-      "Premium Cab Services between Nashik, Mumbai, Pune, Shani Shingnapur, Manmad, Trimbakeshwar, and Nashik Airport.",
+      "Premium Cab / Taxi Rental Services between Nashik, Mumbai, Pune, Shani Shingnapur, Manmad, Trimbakeshwar, and Nashik Airport.",
     description:
       "Experience premium class travel with our spotless Toyota Innova fleet. Recognized across Maharashtra for elite comfort and unmatched highway safety, it is the top choice for long-distance outstation journeys, corporate transits, and multicity holiday itineraries.",
     imageSrc: "/images/toyota-innova.avif",
     providerFallback:
-      "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+      "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
     notes:
-      "Toyota Innova Car Rental, Premium SUV Hire for Long Trips, Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Airport Drop Cab, Affordable Innova Tour Packages.",
+      "Toyota Innova Car Rental, Premium SUV Hire for Long Trips, Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Airport Drop Cab, Affordable Innova Tour Packages.",
     category: "SUV",
     features: [
       "6-7 Passengers",
@@ -81,7 +81,7 @@ export const rawCabsData = [
       "Perfect for larger families and pilgrimage groups looking for budget-friendly alternatives without compromising structural seating space. Our Chevrolet fleet handles rough routes effortlessly, delivering a reliable commute to central tourist locations.",
     imageSrc: "/images/chevrolet-tavera-enjoy.avif",
     providerFallback:
-      "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+      "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
     notes:
       "Budget Multi-Utility Vehicle Booking, Chevrolet Tavera Rental for Pilgrimages, Large Group Cab Booking, Economical Outstation Cab.",
     category: "SUV",
@@ -95,8 +95,8 @@ export const rawCabsData = [
     pricingTable: [
       {
         vehicle: "Chevrolet Tavera",
-        ratePerKm: "₹13/km",
-        minKm: "250 km/day",
+        ratePerKm: "18/km",
+        minKm: "300 km/day",
         driverAllowance: "₹300/day",
       },
     ],
@@ -106,12 +106,12 @@ export const rawCabsData = [
     name: "Maruti Ertiga",
     title: "Maruti Ertiga",
     routesSubtitle:
-      "Smart 7-Seater Cab Services between Nashik, Mumbai, and Nashik.",
+      "Smart 7-Seater Cab / Taxi Rental Services between Nashik, Mumbai, and Nashik.",
     description:
       "The ideal modern 7-seater choice combining ultimate fuel efficiency with urban comfort. Perfect for mid-sized families traveling across busy city centers or taking swift intercity airport highway runs between Nashik and Mumbai.",
     imageSrc: "/images/maruti-ertiga.avif",
     providerFallback:
-      "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+      "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
     notes:
       "Maruti Ertiga Rental Online, Cheap 7 Seater Cab Booking, Intercity Hybrid Cab Hire, Affordable Family Tour Vehicle.",
     category: "SUV",
@@ -141,7 +141,7 @@ export const rawCabsData = [
       "Our luxury sedan selection delivers powerful performance, sleek aerodynamics, and an ultra-modern cabin space. Perfect for executive business trips, airport drops, and couples seeking premium high-speed highway comfort.",
     imageSrc: "/images/hyundai-verna.webp",
     providerFallback:
-      "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+      "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
     notes:
       "Hyundai Verna Sedan Booking, Premium Luxury Cab Rental, Outstation Executive Sedan Cab, Local Corporate Tour Packages.",
     category: "Sedan",
@@ -171,9 +171,9 @@ export const rawCabsData = [
       "Maharashtra's favorite choice for economic travel. Enjoy fully air-conditioned, well-maintained Swift Dzire cars perfect for dynamic solo tracking, swift couple getaways, and dynamic airport point-to-point transfers.",
     imageSrc: "/images/swift-dzire.avif",
     providerFallback:
-      "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+      "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
     notes:
-      "Swift Dzire Online Booking, Budget Sedan Cab Hire, Fast Airport Pick & Drop, Economical One-Way Cab Services.",
+      "Swift Dzire Online Booking, Budget Sedan Cab Hire, Fast Airport Pick & Drop, Economical One-Way Cab / Taxi Rental Services.",
     category: "Sedan",
     features: [
       "4 Passengers",
@@ -201,9 +201,9 @@ export const rawCabsData = [
       "A highly practical and tech-loaded compact sedan that perfectly balances fuel efficiency with contemporary styling. Featuring excellent cabin cooling, smart storage spaces, and an economical fare structure ideal for comfortable point-to-point transfers and airport drops.",
     imageSrc: "/images/hyundai-aura.webp",
     providerFallback:
-      "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+      "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
     notes:
-      "Hyundai Aura Cab Services, Affordable Compact Sedan Rentals, Railway Station Connection Cab, Lowest Fare Premium Sedan.",
+      "Hyundai Aura Cab / Taxi Rental Services, Affordable Compact Sedan Rentals, Railway Station Connection Cab, Lowest Fare Premium Sedan.",
     category: "Sedan",
     features: [
       "4 Passengers",
@@ -231,7 +231,7 @@ export const rawCabsData = [
       "The ultimate compact travel option optimized for city navigation and short-distance outstation runs. An exceptionally priced solution offering complete maneuverability for tight schedules.",
     imageSrc: "/images/indica-vista.jpg",
     providerFallback:
-      "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+      "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
     notes:
       "Indica Vista Hatchback Hire, Cheapest Local Car Booking, Small Family Tour Cab, Short Distance Economical Ride.",
     category: "Sedan",
@@ -253,20 +253,20 @@ export const rawCabsData = [
   },
   {
     id: "cab-09",
-    name: "Tempo Traveller 10 Seater",
-    title: "10 Seater Tempo Traveller",
+    name: "Tempo Traveller 13 Seater",
+    title: "13 Seater Tempo Traveller",
     routesSubtitle:
       "Luxury Group Mini-Bus Services for Pilgrimages and Family Outings.",
     description:
-      "Travel together with your family without crowding. Our premium 10-seater Tempo Traveller offers pushback luxury seating, powerful dual air conditioning, and deep luggage hold areas for high-end comfort during religious tours.",
+      "Travel together with your family without crowding. Our premium 13-seater Tempo Traveller offers pushback luxury seating, powerful dual air conditioning, and deep luggage hold areas for high-end comfort during religious tours.",
     imageSrc: "/images/tempo-traveller-10.jpg",
     providerFallback:
-      "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+      "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
     notes:
-      "10 Seater Tempo Traveller Booking, Luxury Mini Van Hire, Family Pilgrimage Transport, Premium Group Travel Service.",
+      "13 Seater Tempo Traveller Booking, Luxury Mini Van Hire, Family Pilgrimage Transport, Premium Group Travel Service.",
     category: "Tempo Traveller",
     features: [
-      "10 Passengers",
+      "13 Passengers",
       "Pushback Luxury Seats",
       "Dual Zone AC",
       "Ample Cargo Space",
@@ -274,8 +274,8 @@ export const rawCabsData = [
     ],
     pricingTable: [
       {
-        vehicle: "10 Str Tempo Traveller",
-        ratePerKm: "₹20/km",
+        vehicle: "13 Str Tempo Traveller",
+        ratePerKm: "AC: ₹25/km | Non-AC: ₹21/km",
         minKm: "300 km/day",
         driverAllowance: "₹500/day",
       },
@@ -283,20 +283,20 @@ export const rawCabsData = [
   },
   {
     id: "cab-10",
-    name: "Tempo Traveller 20 Seater",
-    title: "20 Seater Tempo Traveller",
+    name: "Tempo Traveller 17 Seater",
+    title: "17 Seater Tempo Traveller",
     routesSubtitle:
       "Spacious Group Logistics for Corporate Retreats and Grand Family Events.",
     description:
       "Streamline transportation logistics for massive corporate groups or wedding functions. Features customized wide aisles, premium entertainment set systems, and customized shock suspension for maximum travel ease.",
     imageSrc: "/images/tempo-traveller-20.jpg",
     providerFallback:
-      "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+      "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
     notes:
-      "20 Seater Bus Rental Online, Corporate Event Logistics, Large Tempo Traveller Rental, Group Tour Packages Maharashtra.",
+      "17 Seater Bus Rental Online, Corporate Event Logistics, Large Tempo Traveller Rental, Group Tour Packages Maharashtra.",
     category: "Tempo Traveller",
     features: [
-      "20 Passengers",
+      "17 Passengers",
       "Wide Center Aisles",
       "Premium Audio-Visual Unit",
       "Shock Absorber Suspension",
@@ -304,8 +304,8 @@ export const rawCabsData = [
     ],
     pricingTable: [
       {
-        vehicle: "20 Str Tempo Traveller",
-        ratePerKm: "₹24/km",
+        vehicle: "17 Str Tempo Traveller",
+        ratePerKm: "AC: ₹28/km | Non-AC: ₹23/km",
         minKm: "300 km/day",
         driverAllowance: "₹500/day",
       },
@@ -313,20 +313,20 @@ export const rawCabsData = [
   },
   {
     id: "cab-11",
-    name: "Tempo Traveller 25 Seater",
-    title: "25 Seater Tempo Traveller",
+    name: "Tempo Traveller 20 Seater",
+    title: "20 Seater Tempo Traveller",
     routesSubtitle:
       "Heavy Duty Group Transport for Corporate and Tourism Sectors.",
     description:
       "Our largest mini-bus configuration optimized for peak stability and long highway operations. Features comfortable seating arrangements perfect for keeping big tourist circles together comfortably on interstate trips.",
     imageSrc: "/images/tempo-traveller-25.jpg",
     providerFallback:
-      "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+      "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
     notes:
-      "25 Seater Tempo Traveller Hire, Heavy Group Tour Logistics, Corporate Shuttle Services, Intercity Heavy Group Transit.",
+      "20 Seater Tempo Traveller Hire, Heavy Group Tour Logistics, Corporate Shuttle Services, Intercity Heavy Group Transit.",
     category: "Tempo Traveller",
     features: [
-      "25 Passengers",
+      "20 Passengers",
       "Heavy-Duty Highway Chassis",
       "Extended Wheelbase Stability",
       "Roof Carrier Integration",
@@ -334,8 +334,39 @@ export const rawCabsData = [
     ],
     pricingTable: [
       {
-        vehicle: "25 Str Tempo Traveller",
-        ratePerKm: "₹26/km",
+        vehicle: "20 Str Tempo Traveller",
+        ratePerKm: "AC: ₹30/km | Non-AC: ₹25/km",
+        minKm: "300 km/day",
+        driverAllowance: "₹500/day",
+      },
+    ],
+  },
+  {
+    id: "cab-12",
+    name: "Tempo Traveller 26 Seater",
+    title: "26 Seater Tempo Traveller",
+    routesSubtitle:
+      "Heavy Duty Group Transport for Corporate and Tourism Sectors.",
+    description:
+      "Our largest mini-bus configuration optimized for peak stability and long highway operations. Features comfortable seating arrangements perfect for keeping big tourist circles together comfortably on interstate trips.",
+    imageSrc: "/images/tempo-traveller-26.webp",
+    providerFallback:
+      "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
+    notes:
+      "26 Seater Tempo Traveller Hire, Heavy Group Tour Logistics, Corporate Shuttle Services, Intercity Heavy Group Transit.",
+    category: "Tempo Traveller",
+    features: [
+      "26 Passengers",
+      "Maximum Comfort",
+      "Ideal for Pilgrimage",
+      "Transparent Pricing",
+      "Long Distance Optimized",
+      "Professional Driver",
+    ],
+    pricingTable: [
+      {
+        vehicle: "26 Str Tempo Traveller",
+        ratePerKm: "AC: ₹37/km | Non-AC: ₹30/km",
         minKm: "300 km/day",
         driverAllowance: "₹500/day",
       },
@@ -344,50 +375,50 @@ export const rawCabsData = [
 
   // ─── ADDED NEW BUS SPECIFIC FLEET CORES ────────────────────────────────────
 
-  {
-    id: "bus-01",
-    name: "Best Bus Service in Nashik",
-    title: "Best Bus Service in Nashik | Luxury Commercial Fleet",
-    routesSubtitle:
-      "Reliable Passenger Bus Operations Across Core Maharashtra Pilgrim Tracks.",
-    description:
-      "We are recognized as a premier transport provider offering dependable coach options directly out of Nashik. Our vehicles are meticulously inspected to guarantee prompt departures, high performance across toll highways, and smooth passenger transport for large tour packages.",
-    imageSrc: "/images/nashik-best-bus.png",
-    providerFallback: "Nashik Tour Coaches",
-    notes:
-      "Top Rated Nashik Bus Service, Hire Commercial Coaches Nashik, Pilgrimage Group Bus Fleet, Best Maharashtra Sightseeing Bus.",
-    category: "Bus",
-    features: [
-      "Fully Customizable Capacities",
-      "Immaculate Cabins",
-      "Regulated Driving Speed Monitors",
-      "All-India Tourist Permits",
-      "AC & Non-AC Fleet Arrays",
-    ],
-    pricingTable: [
-      {
-        vehicle: "Standard Nashik Coach",
-        ratePerKm: "By Quotation",
-        minKm: "Included",
-        driverAllowance: "Included",
-      },
-    ],
-  },
+  // {
+  //   id: "bus-01",
+  //   name: "Best Bus Service in Nashik",
+  //   title: "Best Bus Service in Nashik | Luxury Commercial Fleet",
+  //   routesSubtitle:
+  //     "Reliable Passenger Bus Operations Across Core Maharashtra Pilgrim Tracks.",
+  //   description:
+  //     "We are recognized as a premier transport provider offering dependable coach options directly out of Nashik. Our vehicles are meticulously inspected to guarantee prompt departures, high performance across toll highways, and smooth passenger transport for large tour packages.",
+  //   imageSrc: "/images/nashik-best-bus.png",
+  //   providerFallback: "Nashik Tour Coaches",
+  //   notes:
+  //     "Top Rated Nashik Bus Service, Hire Commercial Coaches Nashik, Pilgrimage Group Bus Fleet, Best Maharashtra Sightseeing Bus.",
+  //   category: "Bus",
+  //   features: [
+  //     "Fully Customizable Capacities",
+  //     "Immaculate Cabins",
+  //     "Regulated Driving Speed Monitors",
+  //     "All-India Tourist Permits",
+  //     "AC & Non-AC Fleet Arrays",
+  //   ],
+  //   pricingTable: [
+  //     {
+  //       vehicle: "Standard Nashik Coach",
+  //       ratePerKm: "By Quotation",
+  //       minKm: "Included",
+  //       driverAllowance: "Included",
+  //     },
+  //   ],
+  // },
   {
     id: "bus-02",
-    name: "25 Seater Bus on Rent in Nashik",
-    title: "25 Seater Bus on Rent in Nashik | Midi Coach Rental",
+    name: "35 Seater Bus on Rent in Nashik",
+    title: "35 Seater Bus on Rent in Nashik | Midi Coach Rental",
     routesSubtitle:
       "Optimal Group Transport for Medium Sized Pilgrim Circles and Family Tours.",
     description:
-      "Our 25-seater luxury midi-bus bridges the gap between smaller mini-vans and full-scale commercial coaches. It provides maximum interior cooling capability and ample headroom, ensuring your family or corporate tier arrives at central shrines fully refreshed.",
+      "Our 35-seater luxury midi-bus bridges the gap between smaller mini-vans and full-scale commercial coaches. It provides maximum interior cooling capability and ample headroom, ensuring your family or corporate tier arrives at central shrines fully refreshed.",
     imageSrc: "/images/bus-25-seater.png",
     providerFallback: "Nashik Tour Coaches",
     notes:
-      "25 Seater Bus Hire Nashik, Midi Commercial Bus Booking, Medium Family Tour Coach, Affordable Nashik Shani Shingnapur Bus.",
+      "35 Seater Bus Hire Nashik, Midi Commercial Bus Booking, Medium Family Tour Coach, Affordable Nashik Shani Shingnapur Bus.",
     category: "Bus",
     features: [
-      "25 Premium Pushback Seats",
+      "35 Premium Pushback Seats",
       "Hi-Cool Air Conditioning",
       "Integrated LCD Entertainment Systems",
       "Individual Reading Lights",
@@ -395,8 +426,8 @@ export const rawCabsData = [
     ],
     pricingTable: [
       {
-        vehicle: "25 Seater Luxury Bus",
-        ratePerKm: "₹26/km",
+        vehicle: "35 Seater Luxury Bus",
+        ratePerKm: "AC: ₹60/km | Non-AC: ₹42/km",
         minKm: "300 km/day",
         driverAllowance: "₹500/day",
       },
@@ -404,8 +435,8 @@ export const rawCabsData = [
   },
   {
     id: "bus-03",
-    name: "32 Seater Bus on Rent in Nashik",
-    title: "32 Seater Bus on Rent in Nashik | Luxury Passenger Bus",
+    name: "40 Seater Bus on Rent in Nashik",
+    title: "40 Seater Bus on Rent in Nashik | Luxury Passenger Bus",
     routesSubtitle:
       "Spacious Multi-Row Seating Configurations for Marriage Events and Regional Transfers.",
     description:
@@ -413,10 +444,10 @@ export const rawCabsData = [
     imageSrc: "/images/bus-32-seater.png",
     providerFallback: "Nashik Tour Coaches",
     notes:
-      "32 Seater Coach Booking Nashik, Marriage Fleet Logistics Maharashtra, 32 Seat AC Bus Rental, Nashik to Pune Group Bus.",
+      "40 Seater Coach Booking Nashik, Marriage Fleet Logistics Maharashtra, 40 Seat AC Bus Rental, Nashik to Pune Group Bus.",
     category: "Bus",
     features: [
-      "32 Ergonomic Reclining Seats",
+      "40 Ergonomic Reclining Seats",
       "Plush Wide Center Aisles",
       "Premium Bass Audio System",
       "Advanced Air Braking Systems",
@@ -424,8 +455,8 @@ export const rawCabsData = [
     ],
     pricingTable: [
       {
-        vehicle: "32 Seater Luxury Bus",
-        ratePerKm: "₹30/km",
+        vehicle: "40 Seater Luxury Bus",
+        ratePerKm: "AC: ₹63/km | Non-AC: ₹45/km",
         minKm: "300 km/day",
         driverAllowance: "₹500/day",
       },
@@ -433,8 +464,8 @@ export const rawCabsData = [
   },
   {
     id: "bus-04",
-    name: "35 Seater Bus on Rent in Nashik",
-    title: "35 Seater Bus on Rent in Nashik | Mid-Large Luxury Coach",
+    name: "42 Seater Bus on Rent in Nashik",
+    title: "42 Seater Bus on Rent in Nashik | Mid-Large Luxury Coach",
     routesSubtitle:
       "Heavy Duty Outstation Inter-City Commutes for Academic Tours and Corporate Retreats.",
     description:
@@ -442,10 +473,10 @@ export const rawCabsData = [
     imageSrc: "/images/bus-35-seater.jpg",
     providerFallback: "Nashik Tour Coaches",
     notes:
-      "35 Seater Bus Rental Nashik, Corporate Outstation Coach Hire, Academic Tour Transport Nashik, Heavy Duty Passenger Bus.",
+      "42 Seater Bus Rental Nashik, Corporate Outstation Coach Hire, Academic Tour Transport Nashik, Heavy Duty Passenger Bus.",
     category: "Bus",
     features: [
-      "35 Luxury Recliners",
+      "42 Luxury Recliners",
       "Panoramic Visual Glass Profiles",
       "Under-Floor Large Luggage Holds",
       "Digital Cockpit GPS System",
@@ -453,8 +484,8 @@ export const rawCabsData = [
     ],
     pricingTable: [
       {
-        vehicle: "35 Seater Luxury Bus",
-        ratePerKm: "₹32/km",
+        vehicle: "42 Seater Luxury Bus",
+        ratePerKm: "AC: ₹63/km",
         minKm: "300 km/day",
         driverAllowance: "₹500/day",
       },
@@ -462,8 +493,8 @@ export const rawCabsData = [
   },
   {
     id: "bus-05",
-    name: "45 Seater Bus on Rent in Nashik",
-    title: "45 Seater Bus on Rent in Nashik | Premium Commercial Coach",
+    name: "50 Seater Bus on Rent in Nashik",
+    title: "50 Seater Bus on Rent in Nashik | Premium Commercial Coach",
     routesSubtitle:
       "High-Capacity Executive Coaches for Large Scale Events and Holiday Itineraries.",
     description:
@@ -471,10 +502,10 @@ export const rawCabsData = [
     imageSrc: "/images/bus-45-seater.png",
     providerFallback: "Nashik Tour Coaches",
     notes:
-      "45 Seater Bus Hire Nashik, Large Scale Event Fleet Logistics, High Capacity Pilgrimage Transport, Premium AC Coach Rental.",
+      "50 Seater Bus Hire Nashik, Large Scale Event Fleet Logistics, High Capacity Pilgrimage Transport, Premium AC Coach Rental.",
     category: "Bus",
     features: [
-      "45 Reclining Passenger Seats",
+      "50 Reclining Passenger Seats",
       "Dual Zone Climate Controllers",
       "Pneumatic Automatic Sliding Doors",
       "Heavy Trunk Cargo Layouts",
@@ -482,46 +513,46 @@ export const rawCabsData = [
     ],
     pricingTable: [
       {
-        vehicle: "45 Seater Premium Coach",
-        ratePerKm: "₹36/km",
+        vehicle: "50 Seater Premium Coach",
+        ratePerKm: "AC: ₹70/km | Non-AC: ₹52/km",
         minKm: "300 km/day",
         driverAllowance: "₹600/day",
       },
     ],
   },
-  {
-    id: "bus-06",
-    name: "50-Seater Bus on Rent in Nashik",
-    title: "50-Seater Bus on Rent in Nashik | Maxi Coach Fleet",
-    routesSubtitle:
-      "Our Largest Passenger Bus Layout Structured for Grand Logistics and Massive Group Travel.",
-    description:
-      "The ultimate solution for high-capacity transportation rules. Engineered explicitly to keep large groups unified on extended outstation journeys, this bus guarantees high structural stability and an easier, smooth highway cruise over multiple hours.",
-    imageSrc: "/images/bus-50-seater.png",
-    providerFallback: "Nashik Tour Coaches",
-    notes:
-      "50 Seater Bus Rental Nashik, Maximum Capacity Tour Coach, Large Wedding Guest Transport, Nashik to Mumbai 50 Seat Bus.",
-    category: "Bus",
-    features: [
-      "50 Full-Comfort Passenger Layouts",
-      "Extended Wheelbase Highway Stability",
-      "High-Volume Belly Cargo Shells",
-      "Individual Overhead AC Vents",
-      "Integrated Charging Points",
-    ],
-    pricingTable: [
-      {
-        vehicle: "50 Seater Maxi Coach",
-        ratePerKm: "₹40/km",
-        minKm: "300 km/day",
-        driverAllowance: "₹600/day",
-      },
-    ],
-  },
+  // {
+  //   id: "bus-06",
+  //   name: "50-Seater Bus on Rent in Nashik",
+  //   title: "50-Seater Bus on Rent in Nashik | Maxi Coach Fleet",
+  //   routesSubtitle:
+  //     "Our Largest Passenger Bus Layout Structured for Grand Logistics and Massive Group Travel.",
+  //   description:
+  //     "The ultimate solution for high-capacity transportation rules. Engineered explicitly to keep large groups unified on extended outstation journeys, this bus guarantees high structural stability and an easier, smooth highway cruise over multiple hours.",
+  //   imageSrc: "/images/bus-50-seater.png",
+  //   providerFallback: "Nashik Tour Coaches",
+  //   notes:
+  //     "50 Seater Bus Rental Nashik, Maximum Capacity Tour Coach, Large Wedding Guest Transport, Nashik to Mumbai 50 Seat Bus.",
+  //   category: "Bus",
+  //   features: [
+  //     "50 Full-Comfort Passenger Layouts",
+  //     "Extended Wheelbase Highway Stability",
+  //     "High-Volume Belly Cargo Shells",
+  //     "Individual Overhead AC Vents",
+  //     "Integrated Charging Points",
+  //   ],
+  //   pricingTable: [
+  //     {
+  //       vehicle: "50 Seater Maxi Coach",
+  //       ratePerKm: "₹40/km",
+  //       minKm: "300 km/day",
+  //       driverAllowance: "₹600/day",
+  //     },
+  //   ],
+  // },
   {
     id: "bus-07",
-    name: "Mini Bus on Rent in Nashik",
-    title: "Mini Bus on Rent in Nashik | Urban Micro Bus Rentals",
+    name: "Non-AC Bus (49 Seater)",
+    title: "Non-AC Bus (49 Seater)",
     routesSubtitle:
       "Compact Passenger Form Factors for Swift Local Sightseeing and Urban Transfers.",
     description:
@@ -529,19 +560,18 @@ export const rawCabsData = [
     imageSrc: "/images/mini-bus.png",
     providerFallback: "Nashik Tour Coaches",
     notes:
-      "Mini Bus Rental Nashik, Local Sightseeing Mini Bus Hire, Cheap Micro Bus Booking, Station Drop Mini Bus.",
+      "Non-AC Bus (49 Seater) Rental Nashik, Local Sightseeing Non-AC Bus (49 Seater) Hire, Cheap Non-AC Bus (49 Seater) Booking, Station Drop Non-AC Bus (49 Seater).",
     category: "Bus",
     features: [
       "15-21 Compact Passenger Capacities",
       "Urban Crossroad Maneuverability",
-      "Responsive Roof AC System",
       "Low Ground Clearance Step Entry",
       "Sleek Aerodynamic Outer Shell",
     ],
     pricingTable: [
       {
         vehicle: "Premium Local Mini Bus",
-        ratePerKm: "₹22/km",
+        ratePerKm: "Non-AC: ₹52/km",
         minKm: "250 km/day",
         driverAllowance: "₹400/day",
       },
@@ -570,7 +600,7 @@ export const rawCabsData = [
     pricingTable: [
       {
         vehicle: "Luxury AC Tour Bus",
-        ratePerKm: "₹35/km",
+        ratePerKm: "AC: ₹70/km",
         minKm: "300 km/day",
         driverAllowance: "₹600/day",
       },
@@ -633,17 +663,17 @@ export const toursData = [
   // ─── TOUR 01 ───────────────────────────────────────────────────────────────
   {
     id: "tour-01",
-    title: "Shani Shingnapur Car Rental Packages",
+    title: "Shani Shingnapur Cab / Taxi Rental Service",
     slug: "shani-shingnapur-car-rental",
     image: "/images/shani-shingnapur.jpg",
-    tagline: "Shani Shingnapur Cab Services",
-    company: "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cab",
+    tagline: "Shani Shingnapur Cab / Taxi Rental Services",
+    company: "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cab",
     popularCity: true,
     popularCityTitle: "Shani Shingnapur",
     intro:
-      "At Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cab, we offer budget-friendly Cab rentals for your journey to Shani Shingnapur. Whether you're planning a roundtrip or a one-way ride, we provide the most reliable and affordable Cab services for this sacred journey.",
+      "At Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cab, we offer budget-friendly Cab rentals for your journey to Shani Shingnapur. Whether you're planning a roundtrip or a one-way ride, we provide the most reliable and affordable Cab / Taxi Rental Services for this sacred journey.",
     fleetDescription:
-      "Our fleet includes a variety of cars like Swift Dzire, Tempo Traveller, and Innova, ensuring that you find the perfect vehicle to suit your needs. With our easy online booking system, friendly drivers, and well-maintained cabs, we guarantee a smooth and hassle-free experience as you travel to Shani Shingnapur.",
+      "Our fleet includes a variety of cars like Swift Dzire, Tempo Traveller, and Innova, ensuring that you find the perfect vehicle to suit your needs. With our easy online booking system, friendly drivers, and well-maintained Cabs / Taxi, we guarantee a smooth and hassle-free experience as you travel to Shani Shingnapur.",
     contentBlocks: [
       {
         type: "text",
@@ -655,13 +685,13 @@ export const toursData = [
         type: "callout",
         heading: "Distance and Fare",
         content:
-          "The roundtrip distance to Shani Shingnapur is approximately 150 km. Our Cab services provide the most convenient travel option for this route. Cab fares range between ₹1300 and ₹2500, depending on your vehicle choice and any shared ride arrangements. For larger groups, we offer Tempo Traveller services on a per-seat basis.",
+          "The roundtrip distance to Shani Shingnapur is approximately 150 km. Our Cab / Taxi Rental Services provide the most convenient travel option for this route. Cab fares range between ₹1300 and ₹2500, depending on your vehicle choice and any shared ride arrangements. For larger groups, we offer Tempo Traveller services on a per-seat basis.",
       },
       {
         type: "list",
         heading: "Why Choose Us?",
         intro:
-          "At Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cab, we prioritize your safety, comfort, and satisfaction. Our services include:",
+          "At Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cab, we prioritize your safety, comfort, and satisfaction. Our services include:",
         items: [
           "Safe, punctual, and dependable rides",
           "Competitive pricing",
@@ -690,7 +720,7 @@ export const toursData = [
           "Temple of Shri Dattatraya",
         ],
         closing:
-          "For a comfortable and smooth journey to Shani Shingnapur, book your Cab with Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cab today!",
+          "For a comfortable and smooth journey to Shani Shingnapur, book your Cab with Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cab today!",
       },
     ],
     longDistance: {
@@ -700,7 +730,7 @@ export const toursData = [
     },
     meta: {
       title:
-        "Shani Shingnapur Cab | Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+        "Shani Shingnapur Cab | Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
       description:
         "Book affordable Cab to Shani Shingnapur. Swift Dzire, Innova, Tempo Traveller available. Fares from ₹1300. 24/7 service.",
     },
@@ -709,11 +739,11 @@ export const toursData = [
   // ─── TOUR 02 ───────────────────────────────────────────────────────────────
   {
     id: "tour-02",
-    title: "Trimbakeshwar Darshan",
+    title: "Trimbakeshwar Darshan Cab / Taxi Rental Service",
     slug: "trimbakeshwar-darshan-cab",
     image: "/images/nashik-trimbakeshwar.jpg",
-    tagline: "Trimbakeshwar Cab Services",
-    company: "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cab",
+    tagline: "Trimbakeshwar Cab / Taxi Rental Services",
+    company: "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cab",
     intro: "",
     popularCity: true,
     popularCityTitle: "Trimbakeshwar",
@@ -723,41 +753,41 @@ export const toursData = [
       content: [
         "Trimbakeshwar is a religious center having one of the twelve Jyotirlingas. The extraordinary feature of the Jyotirlinga located here is its three faces embodying Lord Brahma, Lord Vishnu, and Lord Rudra. Due to the excessive use of water, the linga has started to erode. It is said that this erosion symbolizes the eroding nature of human society. The Lingas are covered by a jeweled crown which is placed over the Gold Mask of Tridev (Brahma Vishnu Mahesh).",
         "Planning a quick trip to Trimbakeshwar? Have you thought about how you’re going to commute with your entire family in a convenient and comfortable way? We can help. How? With the best of car rental services to Trimbakeshwar.",
-        "We provide Trimbakeshwar Cab services at awesome offers. Hire a cab to Trimbakeshwar from us with best car services. Experience our online Cab booking services to Trimbakeshwar with reliable and polite drivers. Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs, the leading car rental services in Nashik has all the variety fleet of cars like Swift Dzire, Tempo Traveller, Innova to get for a Trimbakeshwar tour package at affordable fare.",
+        "We provide Trimbakeshwar Cab / Taxi Rental Services at awesome offers. Hire a cab to Trimbakeshwar from us with best car services. Experience our online Cab booking services to Trimbakeshwar with reliable and polite drivers. Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi, the leading car rental services in Nashik has all the variety fleet of cars like Swift Dzire, Tempo Traveller, Innova to get for a Trimbakeshwar tour package at affordable fare.",
       ],
       closing: "Call us to book your Trimbakeshwar Darshan cab today!",
     },
     meta: {
       title:
-        "Trimbakeshwar Cab | Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+        "Trimbakeshwar Cab | Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
       description:
-        "Book comfortable Cab to Trimbakeshwar Jyotirlinga. Fares from ₹2000. AC cabs, experienced drivers.",
+        "Book comfortable Cab to Trimbakeshwar Jyotirlinga. Fares from ₹2000. AC Cabs / Taxi, experienced drivers.",
     },
   },
 
   // ─── TOUR 03 ───────────────────────────────────────────────────────────────
   {
     id: "tour-03",
-    title: "Kopargaon Cab Service",
+    title: "Kopargaon Cab / Taxi Rental Service",
     slug: "kopargaon-cab",
     image: "/images/kopargaon-shirdi-cab.jpg",
-    tagline: "Kopargaon to Nashik Cab Service",
-    company: "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cab",
+    tagline: "Kopargaon to Nashik Cab / Taxi Rental Service",
+    company: "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cab",
     popularCity: false,
     longDistance: {
       heading: "Need Onward Travel from Nashik?",
       content: [
         "Planning a quick trip from Kopargaon to Nashik? Wondering how to ensure a comfortable and convenient journey for your entire family? We’ve got you covered with top-notch car rental services! The distance from Kopargaon Railway Station to the Nashik Sai Baba Temple is approximately 18 kilometers, taking about 26 to 30 minutes by Cab. Renting a cab from Kopargaon to Nashik ensures a smooth, fast, and comfortable ride. Our cars are well-maintained and easy to drive, with professional drivers who are familiar with the route and ensure a pleasant travel experience.",
-        "Kopargaon Railway Station, located in Ahmednagar district, Maharashtra, serves the town of Kopargaon and operates under the Solapur railway division of the Central Railway Zone. Sitting at an elevation of 508 meters, the station has two platforms and is part of an electrified single broad gauge line. With 74 trains stopping here, it’s a busy hub. We offer affordable and reliable Cab services from Kopargaon to Nashik, ensuring a stress-free journey.",
-        "Hire a cab from Kopargaon to Nashik with us, enjoying the best car services in the region. Our online booking platform provides access to a variety of vehicles such as Swift Dzire, Tempo Travellers, and Innovas, all at competitive rates. Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs is dedicated to delivering high-quality service, both to our customers and our hardworking drivers, who strive to ensure a pleasant experience for every passenger.",
-        "Depending on your travel needs and group size, we offer a range of vehicle options to choose from. Whether you need a one-way trip from Kopargaon to Nashik or a round trip back, our exceptional Cab services ensure a reliable and enjoyable journey.",
-        "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs, based in Nashik, Maharashtra, also offers online booking for Cabs to Kopargaon. Check out our Kopargaon to Nashik Cab fares, and let us make your travel easy and hassle-free.",
+        "Kopargaon Railway Station, located in Ahmednagar district, Maharashtra, serves the town of Kopargaon and operates under the Solapur railway division of the Central Railway Zone. Sitting at an elevation of 508 meters, the station has two platforms and is part of an electrified single broad gauge line. With 74 trains stopping here, it’s a busy hub. We offer affordable and reliable Cab / Taxi Rental Services from Kopargaon to Nashik, ensuring a stress-free journey.",
+        "Hire a cab from Kopargaon to Nashik with us, enjoying the best car services in the region. Our online booking platform provides access to a variety of vehicles such as Swift Dzire, Tempo Travellers, and Innovas, all at competitive rates. Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi is dedicated to delivering high-quality service, both to our customers and our hardworking drivers, who strive to ensure a pleasant experience for every passenger.",
+        "Depending on your travel needs and group size, we offer a range of vehicle options to choose from. Whether you need a one-way trip from Kopargaon to Nashik or a round trip back, our exceptional Cab / Taxi Rental Services ensure a reliable and enjoyable journey.",
+        "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi, based in Nashik, Maharashtra, also offers online booking for Cabs / Taxi to Kopargaon. Check out our Kopargaon to Nashik Cab fares, and let us make your travel easy and hassle-free.",
       ],
       closing: "Call us now for instant cab booking!",
     },
     meta: {
       title:
-        "Kopargaon to Nashik Cab | Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+        "Kopargaon to Nashik Cab | Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
       description:
         "Quick cab from Kopargaon Railway Station to Nashik Sai Baba Temple. Fares from ₹300. 24/7 service.",
     },
@@ -766,26 +796,26 @@ export const toursData = [
   // ─── TOUR 04 ───────────────────────────────────────────────────────────────
   {
     id: "tour-04",
-    title: "Manmad Cab Service",
+    title: "Manmad Cab / Taxi Rental Service",
     slug: "manmad-cab-service",
     image: "/images/nashik-manmad.jpg",
-    tagline: "Manmad Cab Service",
-    company: "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cab",
+    tagline: "Manmad Cab / Taxi Rental Service",
+    company: "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cab",
     popularCity: false,
     longDistance: {
       heading: "Long Distance Travel?",
       content: [
         "Planning a quick trip to Manmad? Wondering how to ensure a comfortable and convenient journey for your entire family? We’ve got you covered with top-notch car rental services! The distance to Manmad is approximately 90 kilometers, taking about 2 hours by Cab. Renting a cab to Manmad ensures a smooth, fast, and comfortable ride. Our cars are well-maintained and easy to drive, with professional drivers who are familiar with the route and ensure a pleasant travel experience.",
-        "Manmad Railway Station, located in the Nashik district of Maharashtra, is a crucial railway junction operating under the Bhusawal railway division of the Central Railway Zone. Serving as a major transit hub connecting various parts of the country, it handles a massive volume of daily passengers. We offer affordable and reliable Cab services to Manmad, ensuring a stress-free journey.",
-        "Hire a cab to Manmad with us, enjoying the best car services in the region. Our online booking platform provides access to a variety of vehicles such as Swift Dzire, Tempo Travellers, and Innovas, all at competitive rates. Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cab is dedicated to delivering high-quality service, both to our customers and our hardworking drivers, who strive to ensure a pleasant experience for every passenger.",
-        "Depending on your travel needs and group size, we offer a range of vehicle options to choose from. Whether you need a one-way trip to Manmad or a round trip back, our exceptional Cab services ensure a reliable and enjoyable journey.",
-        "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs offers seamless online booking for Cabs to Manmad and back. Check out our Manmad Cab fares, and let us make your travel easy and hassle-free.",
+        "Manmad Railway Station, located in the Nashik district of Maharashtra, is a crucial railway junction operating under the Bhusawal railway division of the Central Railway Zone. Serving as a major transit hub connecting various parts of the country, it handles a massive volume of daily passengers. We offer affordable and reliable Cab / Taxi Rental Services to Manmad, ensuring a stress-free journey.",
+        "Hire a cab to Manmad with us, enjoying the best car services in the region. Our online booking platform provides access to a variety of vehicles such as Swift Dzire, Tempo Travellers, and Innovas, all at competitive rates. Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cab is dedicated to delivering high-quality service, both to our customers and our hardworking drivers, who strive to ensure a pleasant experience for every passenger.",
+        "Depending on your travel needs and group size, we offer a range of vehicle options to choose from. Whether you need a one-way trip to Manmad or a round trip back, our exceptional Cab / Taxi Rental Services ensure a reliable and enjoyable journey.",
+        "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi offers seamless online booking for Cabs / Taxi to Manmad and back. Check out our Manmad Cab fares, and let us make your travel easy and hassle-free.",
       ],
       closing: "Call us for bookings!",
     },
     meta: {
       title:
-        "Manmad Cab | Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+        "Manmad Cab | Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
       description: "Affordable cab to Manmad. Fares from ₹1800. 24/7 pickup.",
     },
   },
@@ -793,24 +823,24 @@ export const toursData = [
   // ─── TOUR 05 ───────────────────────────────────────────────────────────────
   {
     id: "tour-05",
-    title: "Bhimashankar Darshan",
+    title: "Bhimashankar Darshan Cab / Taxi Rental Service",
     slug: "bhimashankar-darshan-cab",
     image: "/images/nashik-bhimashankar.jpg",
-    tagline: "Bhimashankar Jyotirlinga Cab Service",
-    company: "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cab",
+    tagline: "Bhimashankar Jyotirlinga Cab / Taxi Rental Service",
+    company: "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cab",
     popularCity: true,
     popularCityTitle: "Bhimashankar",
     longDistance: {
       heading: "Combine with Pune Trip",
       content: [
-        "We provide Bhimashankar Cab services at awesome offers. Hire a cab to Bhimashankar from us with the best car services. Experience our online cab booking services to Bhimashankar with reliable and polite drivers. Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs, the leading car rental services in Nashik has all the variety fleet of cars like Swift Dzire, Tempo Traveller, Innova to hire for a Cab to Bhimashankar at affordable rates.",
+        "We provide Bhimashankar Cab / Taxi Rental Services at awesome offers. Hire a cab to Bhimashankar from us with the best car services. Experience our online cab booking services to Bhimashankar with reliable and polite drivers. Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi, the leading car rental services in Nashik has all the variety fleet of cars like Swift Dzire, Tempo Traveller, Innova to hire for a Cab to Bhimashankar at affordable rates.",
         "Bhimashankar Temple is a Jyotirlinga shrine located 50 km northwest of Khed, near Pune, in India. It is located 127 km from Shivaji Nagar (Pune) in the Ghat region of the Sahyadri hills. Bhimashankar is also the source of the river Bhima, which flows southeast and merges with the Krishna river near Raichur. The other Jyotirlinga shrines in Maharashtra are Vaidyanath near Parli Dist Beed, Trimbakeshwara near Nashik, Grishneshwar near Aurangabad and Aundha Nagnath Temple in Hingoli, Nagnaath in Aundh built by Pandav brothers in one night during their exile.",
       ],
       closing: "Ask us about combo packages!",
     },
     meta: {
       title:
-        "Bhimashankar Cab | Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+        "Bhimashankar Cab | Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
       description:
         "Cab to Bhimashankar Jyotirlinga. Expert hill drivers. Fares from ₹3500.",
     },
@@ -819,23 +849,23 @@ export const toursData = [
   // ─── TOUR 06 ───────────────────────────────────────────────────────────────
   {
     id: "tour-06",
-    title: "Ahmednagar Cab Service",
+    title: "Ahmednagar Cab / Taxi Rental Service",
     slug: "ahmednagar-cab-service",
     image: "/images/nashik-ahmednagar.jpg",
-    tagline: "Ahmednagar Cab Service",
-    company: "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cab",
+    tagline: "Ahmednagar Cab / Taxi Rental Service",
+    company: "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cab",
     popularCity: false,
     longDistance: {
       heading: "More Destinations from Ahmednagar",
       content: [
-        "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs provides Budget Cabs & Cab on Rent to Ahmednagar with roundtrip journeys.",
-        "We provide Ahmednagar Cab services with the lowest fare. Hire a cab to Ahmednagar from us with the best local car services. Experience our online cab booking services to Ahmednagar with reliable and polite drivers. Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs, the leading car rental travel services in the region, has a varied fleet of cars like Swift Dzire, Tempo Traveller, and Innova available to hire for a Cab to Ahmednagar at affordable rates. Located in Maharashtra, the Ahmednagar District is at a distance of approximately 120 km from Nashik.",
+        "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi provides Budget Cabs / Taxi & Cab on Rent to Ahmednagar with roundtrip journeys.",
+        "We provide Ahmednagar Cab / Taxi Rental Services with the lowest fare. Hire a cab to Ahmednagar from us with the best local car services. Experience our online cab booking services to Ahmednagar with reliable and polite drivers. Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi, the leading car rental travel services in the region, has a varied fleet of cars like Swift Dzire, Tempo Traveller, and Innova available to hire for a Cab to Ahmednagar at affordable rates. Located in Maharashtra, the Ahmednagar District is at a distance of approximately 120 km from Nashik.",
       ],
       closing: "Call us for all your travel needs!",
     },
     meta: {
       title:
-        "Ahmednagar Cab | Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+        "Ahmednagar Cab | Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
       description: "Reliable cab to Ahmednagar. Fares from ₹1200. Book now.",
     },
   },
@@ -846,22 +876,23 @@ export const toursData = [
     title: "Chhatrapati Sambhajinagar Ajanta Ellora Caves",
     slug: "chhatrapati-sambhajinagar-ajanta-ellora-cab",
     image: "/images/nashik-aurangabad.jpg",
-    tagline: "Chhatrapati Sambhajinagar Ajanta Ellora Cab Service",
-    company: "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cab",
+    tagline:
+      "Chhatrapati Sambhajinagar Ajanta Ellora Cab / Taxi Rental Service",
+    company: "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cab",
     popularCity: false,
     longDistance: {
       heading: "Perfect for a 2-Day Tour",
       content: [
         "The Ajanta Caves in the Chhatrapati Sambhajinagar (Aurangabad) district of Maharashtra state of India are about 30 rock-cut Buddhist cave monuments which date from the 2nd century BCE to about 480 or 650 CE. The caves include paintings and sculptures described by the government Archaeological Survey of India as “the finest surviving examples of Indian art, particularly painting”, which are masterpieces of Buddhist religious art, with figures of the Buddha and depictions of the Jataka tales.",
         "A few of the world heritage sites in Maharashtra are located at Chhatrapati Sambhajinagar (Aurangabad), including Ajanta-Ellora and Bibi ka Maqbara. It is just a 4-5 hour journey. If your weekend tour is planned on a Saturday, we recommend an excellent extended tour to Ajanta-Ellora. How to travel? Booking a full day car for a quick, convenient, comfortable, and affordable Ajanta-Ellora Caves tour is the best option you can choose over bus and train.",
-        "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs provides Cab services for local and outstation destinations. Book budget Cabs or hire Cab rental services at a very affordable rate from the most trusted leading car rental service provider in the region at a very economical fare. We offer one of the most affordable and comfortable cab services in the city, with multiple tour packages available as per your budget so you can plan your ride accordingly.",
+        "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi provides Cab / Taxi Rental Services for local and outstation destinations. Book budget Cabs / Taxi or hire Cab rental services at a very affordable rate from the most trusted leading car rental service provider in the region at a very economical fare. We offer one of the most affordable and comfortable Cab / Taxi Rental Services in the city, with multiple tour packages available as per your budget so you can plan your ride accordingly.",
         "Our drivers appreciate and enjoy the journey with each of our customers, keeping a primary responsibility for a safer journey & scheduled arrival at nearby places, or pickup/drop-off services to nearby airports, railway stations, or tourist places with transparent prices.",
       ],
       closing: "Ask about our 2-day package deals!",
     },
     meta: {
       title:
-        "Chhatrapati Sambhajinagar Ajanta Ellora Cab | Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+        "Chhatrapati Sambhajinagar Ajanta Ellora Cab | Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
       description:
         "Cab to Ajanta Ellora Caves Aurangabad. Heritage day tour. Fares from ₹2500.",
     },
@@ -870,26 +901,26 @@ export const toursData = [
   // ─── TOUR 08 ───────────────────────────────────────────────────────────────
   {
     id: "tour-08",
-    title: "Verul Car Rental / Cab Service",
+    title: "Verul Cab / Taxi Rental Service",
     slug: "verul-car-rental-cab",
     image: "/images/nashik-verul.jpg",
     tagline: "Verul Car Rental",
-    company: "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cab",
+    company: "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cab",
     popularCity: true,
     popularCityTitle: "Verul",
     longDistance: {
       heading:
-        "Why Choose Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cab?",
+        "Why Choose Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cab?",
       content: [
-        "We provide Verul Cab services at awesome offers. Hire a cab to Verul from us with the best local car services. Experience our online cab booking services to Verul with reliable and polite drivers. Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs, the leading car rental services in the region, has a varied fleet of cars like Swift Dzire, Tempo Traveller, and Innova available to hire for a Cab to Verul at affordable rates.",
-        "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs is the premier provider of outstation & local car rental offerings, featuring specialized Verul car rentals. We offer highly customized & transparent service at a lower rate in comparison with traditional tour operators. We leverage modern booking systems to ensure you get the absolute best value-to-cost equation.",
+        "We provide Verul Cab / Taxi Rental Services at awesome offers. Hire a cab to Verul from us with the best local car services. Experience our online cab booking services to Verul with reliable and polite drivers. Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi, the leading car rental services in the region, has a varied fleet of cars like Swift Dzire, Tempo Traveller, and Innova available to hire for a Cab to Verul at affordable rates.",
+        "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi is the premier provider of outstation & local car rental offerings, featuring specialized Verul car rentals. We offer highly customized & transparent service at a lower rate in comparison with traditional tour operators. We leverage modern booking systems to ensure you get the absolute best value-to-cost equation.",
         "Offering premium touring options, we welcome the opportunity to introduce ourselves as a renowned transport contractor and fleet owner. We maintain strict quality management standards across our entire company while encouraging and ensuring the active dedication of our team.",
       ],
       closing: "Call us now for instant cab booking!",
     },
     meta: {
       title:
-        "Verul Ellora Cab | Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+        "Verul Ellora Cab | Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
       description: "Cab to Verul Ellora Caves. Day trip fares from ₹2500.",
     },
   },
@@ -897,23 +928,23 @@ export const toursData = [
   // ─── TOUR 09 ───────────────────────────────────────────────────────────────
   {
     id: "tour-09",
-    title: "Ajanta Ellora Cab Service",
+    title: "Ajanta Ellora Cab / Taxi Rental Service",
     slug: "ajanta-ellora-cab-service",
     image: "/images/nashik-ajanta.jpg",
     tagline: "Ajanta & Ellora Combined Tour",
-    company: "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cab",
+    company: "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cab",
     popularCity: false,
     longDistance: {
       heading: "Perfect Weekend Getaway",
       content: [
-        "We provide Ajanta Ellora Car Rental services at awesome offers. Hire a cab to Ajanta Ellora from us with the best local car services. Experience our online cab booking services to Ajanta Ellora with reliable and polite drivers. Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs, the leading car rental services in the region, has a varied fleet of cars like Swift Dzire, Tempo Traveller, and Innova available to hire for a Cab to Ajanta Ellora at affordable rates.",
-        "For Ajanta and Ellora Caves outstation (roundtrip) bookings, travelers can secure the best deals on our online cab/Cab booking platform, alongside transparent updates on cab fares and comprehensive tour package details. Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs provides both economy and luxurious cab options to Ajanta and Ellora Caves, which are ideal for small family weekend trips, corporate outings, and long weekend getaways.",
+        "We provide Ajanta Ellora Car Rental services at awesome offers. Hire a cab to Ajanta Ellora from us with the best local car services. Experience our online cab booking services to Ajanta Ellora with reliable and polite drivers. Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi, the leading car rental services in the region, has a varied fleet of cars like Swift Dzire, Tempo Traveller, and Innova available to hire for a Cab to Ajanta Ellora at affordable rates.",
+        "For Ajanta and Ellora Caves outstation (roundtrip) bookings, travelers can secure the best deals on our online cab/Cab booking platform, alongside transparent updates on cab fares and comprehensive tour package details. Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi provides both economy and luxurious cab options to Ajanta and Ellora Caves, which are ideal for small family weekend trips, corporate outings, and long weekend getaways.",
       ],
       closing: "Book your heritage weekend now!",
     },
     meta: {
       title:
-        "Ajanta Ellora Cab | Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+        "Ajanta Ellora Cab | Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
       description: "Combined Ajanta Ellora cave tour. Fares from ₹4500.",
     },
   },
@@ -921,23 +952,23 @@ export const toursData = [
   // ─── TOUR 10 ───────────────────────────────────────────────────────────────
   {
     id: "tour-10",
-    title: "City Car Rental / Cab Service",
+    title: "City Cab / Taxi Rental Service",
     slug: "city-car-rental-cab",
     image: "/images/nashik-city.jpg",
-    tagline: "City Cab Service",
-    company: "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cab",
+    tagline: "City Cab / Taxi Rental Service",
+    company: "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cab",
     popularCity: false,
     longDistance: {
       heading: "Mumbai Package",
       content: [
-        "We provide premium City Car Rental services at awesome offers. Hire a local or outstation cab from us to experience the best car rental services. Enjoy our seamless online cab booking system with highly reliable, professional, and polite drivers. Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs, the leading vehicle rental service in the region, boasts a diverse fleet of well-maintained cars—including Swift Dzire, Tempo Traveller, and Innova—available to hire at incredibly affordable rates.",
-        "Whether you need a local city ride or an outstation roundtrip, travelers can get the best deals right here on our online Cab booking platform. Check our competitive cab fares, transparent pricing structures, and customizable tour packages. Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs provides both economy and luxurious vehicle options, making us the ideal choice for small family weekend getaways, corporate outings, airport transfers, and long weekend trips.",
+        "We provide premium City Car Rental services at awesome offers. Hire a local or outstation cab from us to experience the best car rental services. Enjoy our seamless online cab booking system with highly reliable, professional, and polite drivers. Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi, the leading vehicle rental service in the region, boasts a diverse fleet of well-maintained cars—including Swift Dzire, Tempo Traveller, and Innova—available to hire at incredibly affordable rates.",
+        "Whether you need a local city ride or an outstation roundtrip, travelers can get the best deals right here on our online Cab booking platform. Check our competitive cab fares, transparent pricing structures, and customizable tour packages. Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi provides both economy and luxurious vehicle options, making us the ideal choice for small family weekend getaways, corporate outings, airport transfers, and long weekend trips.",
       ],
       closing: "Ask about our combo packages!",
     },
     meta: {
       title:
-        "City Cab | Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+        "City Cab | Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
       description:
         "Comfortable city cab. Fares from ₹1800. Trimbakeshwar stop available.",
     },
@@ -946,24 +977,24 @@ export const toursData = [
   // ─── TOUR 11 ───────────────────────────────────────────────────────────────
   {
     id: "tour-11",
-    title: "Mumbai Car Rental / Cab Service",
+    title: "Mumbai Cab / Taxi Rental Service",
     slug: "mumbai-car-rental-cab",
     image: "/images/nashik-mumbai.jpg",
-    tagline: "Mumbai Cab Service",
-    company: "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cab",
+    tagline: "Mumbai Cab / Taxi Rental Service",
+    company: "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cab",
     popularCity: true,
     popularCityTitle: "Gateway of India, Mumbai",
     longDistance: {
       heading: "Airport Drop Available",
       content: [
         "The route to Mumbai is an important outstation route for both pilgrims and tourists, covering approximately 165 km via the Mumbai Nashik Expressway. Travelers can book Swift Dzire, Ertiga, Innova, or Tempo Traveller vehicles with experienced drivers for smooth transfers to Mumbai Airport (CSMIA) or any Mumbai location. Toll charges, GST, and driver allowances are included in our transparent pricing—no hidden costs.",
-        "Our Mumbai Cab service operates 24x7 with flexible drop-off and round-trip options. For pilgrims, we offer one-day darshan trips including Trimbakeshwar and other temples along the route. Corporate and family groups can choose sedan, SUV, or tempo traveller vehicles based on seating requirements. All vehicles are regularly serviced and sanitized for passenger safety on the highway. Book online or via WhatsApp with instant confirmation.",
+        "Our Mumbai Cab / Taxi Rental Service operates 24x7 with flexible drop-off and round-trip options. For pilgrims, we offer one-day darshan trips including Trimbakeshwar and other temples along the route. Corporate and family groups can choose sedan, SUV, or tempo traveller vehicles based on seating requirements. All vehicles are regularly serviced and sanitized for passenger safety on the highway. Book online or via WhatsApp with instant confirmation.",
       ],
       closing: "Book your Mumbai cab now!",
     },
     meta: {
       title:
-        "Mumbai Cab | Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+        "Mumbai Cab | Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
       description:
         "Outstation cab to Mumbai. Expressway route. Fares from ₹3500.",
     },
@@ -972,24 +1003,24 @@ export const toursData = [
   // ─── TOUR 12 ───────────────────────────────────────────────────────────────
   {
     id: "tour-12",
-    title: "Pune Car Rental / Cab Service",
+    title: "Pune Cab / Taxi Rental Service",
     slug: "pune-car-rental-cab",
     image: "/images/nashik-pune.jpg",
-    tagline: "Pune Cab Service",
-    company: "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cab",
+    tagline: "Pune Cab / Taxi Rental Service",
+    company: "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cab",
     popularCity: true,
     popularCityTitle: "Shaniwar Wada, Pune",
     longDistance: {
       heading: "Pune Airport Drop",
       content: [
-        "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs is the premier provider of outstation & local car rental offerings, featuring specialized Pune Cab and cab services. We offer affordable car rental options to the Pune Airport, as well as general city-to-city transfers to Pune. We offer a highly customized & transparent service at a lower rate in comparison with traditional tour operators, leveraging modern booking systems to ensure you get the absolute best value-to-cost equation.",
+        "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi is the premier provider of outstation & local car rental offerings, featuring specialized Pune Cab and Cab / Taxi Rental Services. We offer affordable car rental options to the Pune Airport, as well as general city-to-city transfers to Pune. We offer a highly customized & transparent service at a lower rate in comparison with traditional tour operators, leveraging modern booking systems to ensure you get the absolute best value-to-cost equation.",
         "Offering versatile touring options, we welcome the opportunity to introduce ourselves as a renowned transport contractor and fleet owner. We maintain strict quality management standards across our entire company while encouraging and ensuring the active dedication of our team.",
       ],
       closing: "Call us to plan your trip!",
     },
     meta: {
       title:
-        "Pune Cab | Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+        "Pune Cab | Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
       description:
         "Outstation cab to Pune. Via Shani Shingnapur option. Fares from ₹3200.",
     },
@@ -998,24 +1029,24 @@ export const toursData = [
   // ─── TOUR 13 ───────────────────────────────────────────────────────────────
   {
     id: "tour-13",
-    title: "Lonavala Car Rental / Cab Service",
+    title: "Lonavala Cab / Taxi Rental Service",
     slug: "lonavala-car-rental-cab",
     image: "/images/nashik-lonavala.jpg",
-    tagline: "Lonavala Cab Service",
-    company: "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cab",
+    tagline: "Lonavala Cab / Taxi Rental Service",
+    company: "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cab",
     popularCity: true,
     popularCityTitle: "Lonavala & Khandala",
     longDistance: {
       heading: "Combine with Pune",
       content: [
-        "We provide premium Lonavala Car Rental services packed with awesome offers and competitive packages. Hire a reliable cab to Lonavala from us to experience the finest intercity travel services in the region. Enjoy our seamless online cab booking system, backed by professional, highly experienced, and polite drivers who know the routes perfectly. Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs, the leading vehicle rental service provider, boasts a diverse and well-maintained fleet of cars—including fuel-efficient Swift Dzires, spacious Innovas, and comfortable Tempo Travellers—all available for hire at incredibly affordable rates.",
+        "We provide premium Lonavala Car Rental services packed with awesome offers and competitive packages. Hire a reliable cab to Lonavala from us to experience the finest intercity travel services in the region. Enjoy our seamless online cab booking system, backed by professional, highly experienced, and polite drivers who know the routes perfectly. Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi, the leading vehicle rental service provider, boasts a diverse and well-maintained fleet of cars—including fuel-efficient Swift Dzires, spacious Innovas, and comfortable Tempo Travellers—all available for hire at incredibly affordable rates.",
         "For your next Lonavala outstation roundtrip or one-way drop, travelers can unlock the absolute best deals right here on our booking platform. Get transparent, up-front cab fares and all-inclusive cost details with our customizable Lonavala tour packages.",
       ],
       closing: "Ask us about Lonavala-Pune combo!",
     },
     meta: {
       title:
-        "Lonavala Cab | Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+        "Lonavala Cab | Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
       description: "Cab to Lonavala hill station. Fares from ₹4500.",
     },
   },
@@ -1023,24 +1054,24 @@ export const toursData = [
   // ─── TOUR 14 ───────────────────────────────────────────────────────────────
   {
     id: "tour-14",
-    title: "Mahabaleshwar Car Rental / Cab Service",
+    title: "Mahabaleshwar Cab / Taxi Rental Service",
     slug: "mahabaleshwar-car-rental-cab",
     image: "/images/nashik-mahabaleshwar.jpg",
-    tagline: "Mahabaleshwar Cab Service",
-    company: "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cab",
+    tagline: "Mahabaleshwar Cab / Taxi Rental Service",
+    company: "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cab",
     popularCity: true,
     popularCityTitle: "Mahabaleshwar",
     longDistance: {
       heading: "2-Day Mahabaleshwar Package",
       content: [
-        "We provide premium Mahabaleshwar Car Rental services packed with awesome offers and competitive packages. Hire a reliable cab to Mahabaleshwar from us to experience the finest intercity travel services in the region. Enjoy our seamless online cab booking system, backed by professional, highly experienced, and polite drivers who ensure a smooth journey through the scenic ghats. Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs, the leading vehicle rental service provider, boasts a diverse and well-maintained fleet of cars—including fuel-efficient Swift Dzires, spacious Ertigas, premium Innovas, and comfortable Tempo Travellers—all available for hire at incredibly affordable rates.",
-        "For your next Mahabaleshwar outstation roundtrip or one-way drop, travelers can unlock the absolute best deals right here on our booking platform. Get transparent, up-front cab fares and all-inclusive cost details with our customizable Mahabaleshwar tour packages. Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs provides both economy and luxurious vehicle options tailored to your group size and travel preferences, making our services the ideal choice for small family weekend getaways to the strawberry farms, office or corporate outings, and extended road trips. We bridge the gap between quality and cost by leveraging modern scheduling and transparent pricing, ensuring you never have to worry about hidden charges. Book your ride today and make your holiday to Mahabaleshwar completely stress-free.",
+        "We provide premium Mahabaleshwar Car Rental services packed with awesome offers and competitive packages. Hire a reliable cab to Mahabaleshwar from us to experience the finest intercity travel services in the region. Enjoy our seamless online cab booking system, backed by professional, highly experienced, and polite drivers who ensure a smooth journey through the scenic ghats. Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi, the leading vehicle rental service provider, boasts a diverse and well-maintained fleet of cars—including fuel-efficient Swift Dzires, spacious Ertigas, premium Innovas, and comfortable Tempo Travellers—all available for hire at incredibly affordable rates.",
+        "For your next Mahabaleshwar outstation roundtrip or one-way drop, travelers can unlock the absolute best deals right here on our booking platform. Get transparent, up-front cab fares and all-inclusive cost details with our customizable Mahabaleshwar tour packages. Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi provides both economy and luxurious vehicle options tailored to your group size and travel preferences, making our services the ideal choice for small family weekend getaways to the strawberry farms, office or corporate outings, and extended road trips. We bridge the gap between quality and cost by leveraging modern scheduling and transparent pricing, ensuring you never have to worry about hidden charges. Book your ride today and make your holiday to Mahabaleshwar completely stress-free.",
       ],
       closing: "Enquire about our holiday packages!",
     },
     meta: {
       title:
-        "Mahabaleshwar Cab | Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+        "Mahabaleshwar Cab | Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
       description:
         "Scenic cab to Mahabaleshwar hill station. Fares from ₹4200.",
     },
@@ -1049,24 +1080,24 @@ export const toursData = [
   // ─── TOUR 15 ───────────────────────────────────────────────────────────────
   {
     id: "tour-15",
-    title: "Goa Car Rental / Cab Service",
+    title: "Goa Cab / Taxi Rental Service",
     slug: "goa-car-rental-cab",
     image: "/images/nashik-goa.jpg",
-    tagline: "Goa Long-Distance Cab Service",
-    company: "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cab",
+    tagline: "Goa Long-Distance Cab / Taxi Rental Service",
+    company: "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cab",
     popularCity: true,
     popularCityTitle: "Goa",
     longDistance: {
       heading: "The Ultimate Maharashtra-Goa Road Trip",
       content: [
-        "We provide premium Goa Car Rental services packed with awesome offers and competitive packages. Hire a reliable cab to Goa from us to experience the finest long-distance intercity travel services in the region. Enjoy our seamless online cab booking system, backed by professional, highly experienced, and polite drivers who ensure a smooth and safe long-distance journey. Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs, the leading vehicle rental service provider, boasts a diverse and well-maintained fleet of cars—including fuel-efficient Swift Dzires, premium Innovas, and spacious Tempo Travellers—all available for hire at incredibly affordable rates.",
-        "For your next Goa outstation roundtrip or long-distance drop, travelers can unlock the absolute best deals right here on our booking platform. Get transparent, up-front cab fares and all-inclusive cost details with our customizable Goa tour packages. Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs provides both economy and luxurious vehicle options tailored to your group size and travel preferences, making our services the ideal choice for small family vacations, extended coastal road trips, and group holidays. We bridge the gap between quality and cost by leveraging modern scheduling and transparent pricing, ensuring you never have to worry about hidden charges. Book your ride today and make your journey to Goa completely stress-free.",
+        "We provide premium Goa Car Rental services packed with awesome offers and competitive packages. Hire a reliable cab to Goa from us to experience the finest long-distance intercity travel services in the region. Enjoy our seamless online cab booking system, backed by professional, highly experienced, and polite drivers who ensure a smooth and safe long-distance journey. Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi, the leading vehicle rental service provider, boasts a diverse and well-maintained fleet of cars—including fuel-efficient Swift Dzires, premium Innovas, and spacious Tempo Travellers—all available for hire at incredibly affordable rates.",
+        "For your next Goa outstation roundtrip or long-distance drop, travelers can unlock the absolute best deals right here on our booking platform. Get transparent, up-front cab fares and all-inclusive cost details with our customizable Goa tour packages. Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi provides both economy and luxurious vehicle options tailored to your group size and travel preferences, making our services the ideal choice for small family vacations, extended coastal road trips, and group holidays. We bridge the gap between quality and cost by leveraging modern scheduling and transparent pricing, ensuring you never have to worry about hidden charges. Book your ride today and make your journey to Goa completely stress-free.",
       ],
       closing: "Book our Goa package now!",
     },
     meta: {
       title:
-        "Goa Cab | Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+        "Goa Cab | Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
       description:
         "Long-distance cab to Goa. Fares from ₹7500. Overnight option.",
     },
@@ -1075,23 +1106,23 @@ export const toursData = [
   // ─── TOUR 16 ───────────────────────────────────────────────────────────────
   {
     id: "tour-16",
-    title: "Konkan Car Rental / Cab Service",
+    title: "Konkan Cab / Taxi Rental Service",
     slug: "konkan-car-rental-cab",
     image: "/images/nashik-konkan.jpg",
-    tagline: "Konkan Coast Cab Service",
-    company: "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cab",
+    tagline: "Konkan Coast Cab / Taxi Rental Service",
+    company: "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cab",
     popularCity: false,
     longDistance: {
       heading: "Konkan Weekend Package",
       content: [
-        "We provide premium Konkan Car Rental services packed with awesome offers and competitive packages. Hire a reliable cab to Konkan from us to experience the finest intercity travel services in the region. Enjoy our seamless online cab booking system, backed by professional, highly experienced, and polite drivers who ensure a smooth journey down to the beautiful coastal belt. Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs, the leading vehicle rental service provider, boasts a diverse and well-maintained fleet of cars—including fuel-efficient Swift Dzires, premium Innovas, and comfortable Tempo Travellers—all available for hire at incredibly affordable rates.",
-        "For your next Konkan outstation roundtrip, beach holiday, or coastal tour, travelers can unlock the absolute best deals right here on our booking platform. Get transparent, up-front cab fares and all-inclusive cost details with our customizable Konkan tour packages. Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs provides both economy and luxurious vehicle options tailored to your group size and travel preferences, making our services the ideal choice for family beach vacations, nature weekend getaways, and extended coastal road trips. We bridge the gap between quality and cost by leveraging modern scheduling and transparent pricing, ensuring you never have to worry about hidden charges. Book your ride today and make your journey to Konkan completely stress-free.",
+        "We provide premium Konkan Car Rental services packed with awesome offers and competitive packages. Hire a reliable cab to Konkan from us to experience the finest intercity travel services in the region. Enjoy our seamless online cab booking system, backed by professional, highly experienced, and polite drivers who ensure a smooth journey down to the beautiful coastal belt. Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi, the leading vehicle rental service provider, boasts a diverse and well-maintained fleet of cars—including fuel-efficient Swift Dzires, premium Innovas, and comfortable Tempo Travellers—all available for hire at incredibly affordable rates.",
+        "For your next Konkan outstation roundtrip, beach holiday, or coastal tour, travelers can unlock the absolute best deals right here on our booking platform. Get transparent, up-front cab fares and all-inclusive cost details with our customizable Konkan tour packages. Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi provides both economy and luxurious vehicle options tailored to your group size and travel preferences, making our services the ideal choice for family beach vacations, nature weekend getaways, and extended coastal road trips. We bridge the gap between quality and cost by leveraging modern scheduling and transparent pricing, ensuring you never have to worry about hidden charges. Book your ride today and make your journey to Konkan completely stress-free.",
       ],
       closing: "Book your Konkan escape!",
     },
     meta: {
       title:
-        "Konkan Cab | Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+        "Konkan Cab | Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
       description:
         "Cab to Konkan coast. Ganpatipule, Ratnagiri, Tarkarli. Fares from ₹5500.",
     },
@@ -1100,23 +1131,23 @@ export const toursData = [
   // ─── TOUR 17 ───────────────────────────────────────────────────────────────
   {
     id: "tour-17",
-    title: "Nagpur Car Rental / Cab Service",
+    title: "Nagpur Cab / Taxi Rental Service",
     slug: "nagpur-car-rental-cab",
     image: "/images/nashik-nagpur.jpg",
-    tagline: "Nagpur Long-Distance Cab Service",
-    company: "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cab",
+    tagline: "Nagpur Long-Distance Cab / Taxi Rental Service",
+    company: "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cab",
     popularCity: false,
     longDistance: {
       heading: "Vidarbha Extension Package",
       content: [
-        "We provide premium Nagpur Car Rental services packed with awesome offers and competitive packages. Hire a reliable cab to Nagpur from us to experience the finest long-distance intercity travel services in the region, taking full advantage of the fast Samruddhi Mahamarg route. Enjoy our seamless online cab booking system, backed by professional, highly experienced, and polite drivers who ensure a smooth, quick, and safe long-distance journey. Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs, the leading vehicle rental service provider, boasts a diverse and well-maintained fleet of cars—including fuel-efficient Swift Dzires, premium Innovas, and spacious Tempo Travellers—all available for hire at incredibly affordable rates.",
-        "For your next Nagpur outstation roundtrip, family holiday, or business drop, travelers can unlock the absolute best deals right here on our booking platform. Get transparent, up-front cab fares and all-inclusive cost details with our customizable Nagpur tour packages. Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs provides both economy and luxurious vehicle options tailored to your group size and travel preferences, making our services the ideal choice for long-distance family travel, corporate outings, and extended road trips. We bridge the gap between quality and cost by leveraging modern scheduling and transparent pricing, ensuring you never have to worry about hidden charges. Book your ride today and make your journey to Nagpur completely stress-free.",
+        "We provide premium Nagpur Car Rental services packed with awesome offers and competitive packages. Hire a reliable cab to Nagpur from us to experience the finest long-distance intercity travel services in the region, taking full advantage of the fast Samruddhi Mahamarg route. Enjoy our seamless online cab booking system, backed by professional, highly experienced, and polite drivers who ensure a smooth, quick, and safe long-distance journey. Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi, the leading vehicle rental service provider, boasts a diverse and well-maintained fleet of cars—including fuel-efficient Swift Dzires, premium Innovas, and spacious Tempo Travellers—all available for hire at incredibly affordable rates.",
+        "For your next Nagpur outstation roundtrip, family holiday, or business drop, travelers can unlock the absolute best deals right here on our booking platform. Get transparent, up-front cab fares and all-inclusive cost details with our customizable Nagpur tour packages. Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi provides both economy and luxurious vehicle options tailored to your group size and travel preferences, making our services the ideal choice for long-distance family travel, corporate outings, and extended road trips. We bridge the gap between quality and cost by leveraging modern scheduling and transparent pricing, ensuring you never have to worry about hidden charges. Book your ride today and make your journey to Nagpur completely stress-free.",
       ],
       closing: "Plan your Vidarbha tour with us!",
     },
     meta: {
       title:
-        "Nagpur Cab | Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+        "Nagpur Cab | Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
       description:
         "Long-distance cab to Nagpur. Fares from ₹7000. Night travel available.",
     },
@@ -1125,23 +1156,23 @@ export const toursData = [
   // ─── TOUR 18 ───────────────────────────────────────────────────────────────
   {
     id: "tour-18",
-    title: "Indore Car Rental / Cab Service",
+    title: "Indore Cab / Taxi Rental Service",
     slug: "indore-car-rental-cab",
     image: "/images/nashik-indore.webp",
-    tagline: "Indore Inter-State Cab Service",
-    company: "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cab",
+    tagline: "Indore Inter-State Cab / Taxi Rental Service",
+    company: "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cab",
     popularCity: false,
     longDistance: {
       heading: "Ujjain Extension",
       content: [
-        "We provide premium Indore Car Rental services packed with awesome offers and competitive packages. Hire a reliable cab to Indore from us to experience the finest long-distance intercity travel services across state lines. Enjoy our seamless online cab booking system, backed by professional, highly experienced, and polite drivers who ensure a smooth and safe long-distance journey. Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs, the leading vehicle rental service provider, boasts a diverse and well-maintained fleet of cars—including fuel-efficient Swift Dzires, premium Innovas, and spacious Tempo Travellers—all available for hire at incredibly affordable rates.",
-        "For your next Indore outstation roundtrip, family holiday, or business drop, travelers can unlock the absolute best deals right here on our booking platform. Get transparent, up-front cab fares and all-inclusive cost details with our customizable Indore tour packages. Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs provides both economy and luxurious vehicle options tailored to your group size and travel preferences, making our services the ideal choice for long-distance family vacations, corporate outings, and extended road trips. We bridge the gap between quality and cost by leveraging modern scheduling and transparent pricing, ensuring you never have to worry about hidden charges. Book your ride today and make your journey to Indore completely stress-free.",
+        "We provide premium Indore Car Rental services packed with awesome offers and competitive packages. Hire a reliable cab to Indore from us to experience the finest long-distance intercity travel services across state lines. Enjoy our seamless online cab booking system, backed by professional, highly experienced, and polite drivers who ensure a smooth and safe long-distance journey. Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi, the leading vehicle rental service provider, boasts a diverse and well-maintained fleet of cars—including fuel-efficient Swift Dzires, premium Innovas, and spacious Tempo Travellers—all available for hire at incredibly affordable rates.",
+        "For your next Indore outstation roundtrip, family holiday, or business drop, travelers can unlock the absolute best deals right here on our booking platform. Get transparent, up-front cab fares and all-inclusive cost details with our customizable Indore tour packages. Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi provides both economy and luxurious vehicle options tailored to your group size and travel preferences, making our services the ideal choice for long-distance family vacations, corporate outings, and extended road trips. We bridge the gap between quality and cost by leveraging modern scheduling and transparent pricing, ensuring you never have to worry about hidden charges. Book your ride today and make your journey to Indore completely stress-free.",
       ],
       closing: "Book your Indore-Ujjain package!",
     },
     meta: {
       title:
-        "Indore Cab | Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+        "Indore Cab | Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
       description:
         "Inter-state cab to Indore MP. All-India permit. Fares from ₹7500.",
     },
@@ -1150,49 +1181,49 @@ export const toursData = [
   // ─── TOUR 19 ───────────────────────────────────────────────────────────────
   {
     id: "tour-19",
-    title: "Jalna Car Rental / Cab Service",
+    title: "Jalna Cab / Taxi Rental Service",
     slug: "jalna-car-rental-cab",
     image: "/images/jalna.webp",
-    tagline: "Jalna Cab Service",
-    company: "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cab",
+    tagline: "Jalna Cab / Taxi Rental Service",
+    company: "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cab",
     popularCity: false,
     longDistance: {
       heading: "Connect via Samruddhi Mahamarg",
       content: [
-        "We provide premium Jalna Car Rental services packed with unbeatable offers and budget-friendly packages. Hire a reliable cab to Jalna from us to experience smooth and comfortable travel via the direct Samruddhi Mahamarg expressway corridor. Enjoy our seamless online cab booking platform with polite, skilled drivers who ensure on-time pick-ups and safe highway transit. Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs offers a wide fleet including Swift Dzire, Ertiga, Innova Crysta, and Tempo Travellers for groups of all sizes.",
+        "We provide premium Jalna Car Rental services packed with unbeatable offers and budget-friendly packages. Hire a reliable cab to Jalna from us to experience smooth and comfortable travel via the direct Samruddhi Mahamarg expressway corridor. Enjoy our seamless online cab booking platform with polite, skilled drivers who ensure on-time pick-ups and safe highway transit. Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi offers a wide fleet including Swift Dzire, Ertiga, Innova Crysta, and Tempo Travellers for groups of all sizes.",
         "Located in the Marathwada region adjacent to Chhatrapati Sambhajinagar, Jalna is a key commercial center known for its steel industry and agricultural trade. Whether you need a one-way transfer, roundtrip ride, or an extended Marathwada heritage tour combined with Shirdi and Ajanta-Ellora, we provide transparent fares with no hidden costs.",
       ],
-      closing: "Book your Jalna cab service today!",
+      closing: "Book your Jalna Cab / Taxi Rental Service today!",
     },
     meta: {
       title:
-        "Jalna Cab | Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+        "Jalna Cab | Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
       description:
-        "Reliable cab service to Jalna via Samruddhi Mahamarg. Fares from ₹3200. 24/7 service.",
+        "Reliable Cab / Taxi Rental Service to Jalna via Samruddhi Mahamarg. Fares from ₹3200. 24/7 service.",
     },
   },
 
   // ─── TOUR 20 ───────────────────────────────────────────────────────────────
   {
     id: "tour-20",
-    title: "Igatpuri Hill Station Cab Service",
+    title: "Igatpuri Hill Station Cab / Taxi Rental Service",
     slug: "igatpuri-hill-station-cab",
     image: "/images/nashik-igatpuri.jpg",
-    tagline: "Igatpuri Getaway Cab Service",
-    company: "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cab",
+    tagline: "Igatpuri Getaway Cab / Taxi Rental Service",
+    company: "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cab",
     popularCity: true,
     popularCityTitle: "Igatpuri",
     longDistance: {
       heading: "Kasara Ghat & Monsoon Getaway",
       content: [
         "Escape to the serene hills with our specialized Igatpuri Car Rental services. Located along the Western Ghats between Mumbai and Nashik, Igatpuri is famous for the Vipassana International Academy (Dhammagiri), Bhatsa River Valley, Kalsubai Peak, and ancient forts like Tringalwadi. We offer flexible local sightseeing, resort pickup/drop, and outstation roundtrips at competitive prices.",
-        "Whether you are traveling from Mumbai, Pune, or Nashik for a weekend retreat or monsoon getaway, Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs ensures a safe, comfortable drive through the Kasara Ghats with experienced mountain drivers. Choose from sedan models, spacious SUVs, or Tempo Travellers for group weekend tours.",
+        "Whether you are traveling from Mumbai, Pune, or Nashik for a weekend retreat or monsoon getaway, Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi ensures a safe, comfortable drive through the Kasara Ghats with experienced mountain drivers. Choose from sedan models, spacious SUVs, or Tempo Travellers for group weekend tours.",
       ],
       closing: "Plan your Igatpuri hill retreat with us!",
     },
     meta: {
       title:
-        "Igatpuri Cab | Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+        "Igatpuri Cab | Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
       description:
         "Book scenic hill station cab to Igatpuri. Resort drops & sightseeing packages from ₹1500.",
     },
@@ -1201,24 +1232,24 @@ export const toursData = [
   // ─── TOUR 21 ───────────────────────────────────────────────────────────────
   {
     id: "tour-21",
-    title: "Thane Car Rental / Cab Service",
+    title: "Thane Cab / Taxi Rental Service",
     slug: "thane-car-rental-cab",
     image: "/images/nashik-thane.jpg",
-    tagline: "Thane Expressway Cab Service",
-    company: "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cab",
+    tagline: "Thane Expressway Cab / Taxi Rental Service",
+    company: "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cab",
     popularCity: true,
     popularCityTitle: "Thane Junction",
     longDistance: {
       heading: "Gateway to Mumbai & MMR Region",
       content: [
-        "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs offers dedicated Thane Car Rental services connecting Nashik, Pune, Shirdi, and the Mumbai Metropolitan Region. Situated at the crossroads of major national highways and the Samruddhi Mahamarg entrance corridor, Thane is a key transit destination for corporate travelers, commuters, and pilgrims.",
-        "Enjoy door-to-door cab drops to all major Thane localities including Ghodbunder Road, Majiwada, Thane Railway Station, and Eastern Express Highway connectors. We offer clean AC cabs, 24/7 customer support, transparent toll/fare structures, and professional drivers experienced in suburban traffic management.",
+        "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi offers dedicated Thane Car Rental services connecting Nashik, Pune, Shirdi, and the Mumbai Metropolitan Region. Situated at the crossroads of major national highways and the Samruddhi Mahamarg entrance corridor, Thane is a key transit destination for corporate travelers, commuters, and pilgrims.",
+        "Enjoy door-to-door cab drops to all major Thane localities including Ghodbunder Road, Majiwada, Thane Railway Station, and Eastern Express Highway connectors. We offer clean AC Cabs / Taxi, 24/7 customer support, transparent toll/fare structures, and professional drivers experienced in suburban traffic management.",
       ],
       closing: "Call us now to book your Thane cab!",
     },
     meta: {
       title:
-        "Thane Cab | Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+        "Thane Cab | Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
       description:
         "Direct cab to Thane from Nashik, Pune, or Shirdi. Fast highway connectivity. Fares from ₹2800.",
     },
@@ -1251,7 +1282,7 @@ export const CabServicesCityToCity = toursData.map((tour) => ({
 export const footerLinksData = [
   {
     id: "Cab-services",
-    title: "NASHIK Cab SERVICES",
+    title: "NASHIK Cab / Taxi Rental ServiceS",
     links: [
       {
         text: "Nashik Airport Pickup Drop",
@@ -1262,7 +1293,7 @@ export const footerLinksData = [
         href: "/cities/kopargaon-cab",
       },
       {
-        text: "Nashik to Manmad Cab Service",
+        text: "Nashik to Manmad Cab / Taxi Rental Service",
         href: "/cities/manmad-cab-service",
       },
       {
@@ -1277,14 +1308,14 @@ export const footerLinksData = [
   },
   {
     id: "local-services",
-    title: "Mumbai Cab SERVICE",
+    title: "Mumbai Cab / Taxi Rental Service",
     links: [
       {
-        text: "Mumbai to Igatpuri Cab Service",
+        text: "Mumbai to Igatpuri Cab / Taxi Rental Service",
         href: "/cities/igatpuri-hill-station-cab",
       },
       {
-        text: "Mumbai to Trimbakeshwar Cab Service",
+        text: "Mumbai to Trimbakeshwar Cab / Taxi Rental Service",
         href: "/cities/trimbakeshwar-darshan-cab",
       },
       {
@@ -1299,22 +1330,22 @@ export const footerLinksData = [
   },
   {
     id: "outstation-cabs",
-    title: "Pune Cab SERVICE",
+    title: "Pune Cab / Taxi Rental Service",
     links: [
       {
-        text: "Pune to Mumbai Cab Service",
+        text: "Pune to Mumbai Cab / Taxi Rental Service",
         href: "/cities/mumbai-car-rental-cab",
       },
       {
-        text: "Pune to Goa Cab Service",
+        text: "Pune to Goa Cab / Taxi Rental Service",
         href: "/cities/goa-car-rental-cab",
       },
       {
-        text: "Pune to Chhatrapati Sambhajinagar Cab Service",
+        text: "Pune to Chhatrapati Sambhajinagar Cab / Taxi Rental Service",
         href: "/cities/chhatrapati-sambhajinagar-ajanta-ellora-cab",
       },
       {
-        text: "Pune to Indore Cab Service",
+        text: "Pune to Indore Cab / Taxi Rental Service",
         href: "/cities/indore-car-rental-cab",
       },
     ],

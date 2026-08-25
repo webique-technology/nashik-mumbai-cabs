@@ -36,9 +36,9 @@ const Footer = () => {
                 </div>
               </div>
               <p className="footer-text d-none d-md-block p-0 pe-sm-3">
-                Maharashtra’s most trusted 24/7 intercity Cab service, providing
-                safe, comfortable, and affordable rides between Nashik, Mumbai,
-                & surrounding regions.
+                Maharashtra’s most trusted 24/7 intercity Cab / Taxi Rental
+                Service, providing safe, comfortable, and affordable rides
+                between Nashik, Mumbai, & surrounding regions.
               </p>
 
               {/* Social Link Wrappers */}
@@ -301,7 +301,7 @@ const Footer = () => {
             <p className="mb-0 fw-medium text-light text-center text-lg-start">
               © 2026 All Rights Reserved by{" "}
               <span className="text-light fw-bold">
-                Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs
+                Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi
               </span>{" "}
               {currentYear}
             </p>

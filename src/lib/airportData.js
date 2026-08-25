@@ -3,11 +3,11 @@ export const airportToursData = [
   // ─── 0. NASHIK AIRPORT ROUTE ───────────────────────────────────────────────
   {
     id: "airport-nashik",
-    title: "Nashik Airport Pickup & Drop Cab Services",
+    title: "Nashik Airport Pickup & Drop Cab / Taxi Rental Services",
     slug: "nashik-airport-cab",
     image: "/images/nashik-airport.jpg",
-    tagline: "Nashik Airport Local & Outstation Cab Services",
-    company: "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+    tagline: "Nashik Airport Local & Outstation Cab / Taxi Rental Services",
+    company: "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
     intro:
       "Enjoy prompt, premium airport transfers connecting Nashik Airport (Ozar) straight into core Nashik city zones, as well as onward connections to Mumbai, Pune, and Shirdi.",
     fleetDescription:
@@ -43,7 +43,7 @@ export const airportToursData = [
     longDistance: {
       heading: "Heading Outstation from Nashik Airport?",
       content:
-        "We provide direct outstation cabs from the Ozar tarmac straight to regional pilgrimage and commercial hubs like Trimbakeshwar, Shirdi, Saputara, Thane, and Pune.",
+        "We provide direct outstation Cabs / Taxi from the Ozar tarmac straight to regional pilgrimage and commercial hubs like Trimbakeshwar, Shirdi, Saputara, Thane, and Pune.",
       closing: "Call us for instant airport cab assignments!",
     },
     meta: {
@@ -56,11 +56,11 @@ export const airportToursData = [
   // ─── 1. SHIRDI AIRPORT ROUTE ───────────────────────────────────────────────
   {
     id: "airport-01",
-    title: "Shirdi International Airport Cab Services",
+    title: "Shirdi International Airport Cab / Taxi Rental Services",
     slug: "shirdi-airport-cab",
     image: "/images/datashirdi-airport.webp",
-    tagline: "Shirdi Airport Pickup & Drop Cab Services",
-    company: "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+    tagline: "Shirdi Airport Pickup & Drop Cab / Taxi Rental Services",
+    company: "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
     intro:
       "Enjoy seamless inter-city airport transfers operating to and from Shirdi International Airport (Kakadi). Connecting pilgrims and travelers directly with Nashik, Pune, Mumbai, and Chhatrapati Sambhajinagar.",
     fleetDescription:
@@ -109,13 +109,13 @@ export const airportToursData = [
   // ─── 2. PUNE AIRPORT ROUTE ─────────────────────────────────────────────────
   {
     id: "airport-02",
-    title: "Pune International Airport Cab Services",
+    title: "Pune International Airport Cab / Taxi Rental Services",
     slug: "pune-airport-cab",
     image: "/images/pune-airport.jpg",
-    tagline: "Pune Airport Pickup & Drop Outstation Cab Services",
-    company: "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+    tagline: "Pune Airport Pickup & Drop Outstation Cab / Taxi Rental Services",
+    company: "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
     intro:
-      "Reliable, comfortable, and highly punctual outstation airport cab services connecting Pune International Airport (Lohegaon / New Terminal) directly with Nashik, Shirdi, Ahmednagar, and Mumbai.",
+      "Reliable, comfortable, and highly punctual outstation airport Cab / Taxi Rental Services connecting Pune International Airport (Lohegaon / New Terminal) directly with Nashik, Shirdi, Ahmednagar, and Mumbai.",
     fleetDescription:
       "Fully air-conditioned clean vehicles including fuel-efficient hatchbacks, spacious multi-row family SUVs, and luxury variants.",
     contentBlocks: [
@@ -151,7 +151,8 @@ export const airportToursData = [
       closing: "Get a custom quotation right now!",
     },
     meta: {
-      title: "Pune Airport Cab Service | Outstation Pickup & Drop",
+      title:
+        "Pune Airport Cab / Taxi Rental Service | Outstation Pickup & Drop",
       description:
         "Affordable cab booking connecting Pune Airport to Nashik, Shirdi, and Mumbai. Professional highway solutions with transparent fares.",
     },
@@ -160,11 +161,11 @@ export const airportToursData = [
   // ─── 3. MUMBAI AIRPORT ROUTE ───────────────────────────────────────────────
   {
     id: "airport-03",
-    title: "Mumbai International Airport Cab Services",
+    title: "Mumbai International Airport Cab / Taxi Rental Services",
     slug: "mumbai-airport-cab",
     image: "/images/mumbai-airport.jpg",
-    tagline: "Mumbai Airport T1 & T2 Outstation Cab Services",
-    company: "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+    tagline: "Mumbai Airport T1 & T2 Outstation Cab / Taxi Rental Services",
+    company: "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
     intro:
       "Premium long-distance terminal pickup solutions managing outstation routes from Mumbai Chhatrapati Shivaji Maharaj International Airport (T1 & T2) directly to Nashik, Pune, Shirdi, and Thane.",
     fleetDescription:
@@ -203,20 +204,21 @@ export const airportToursData = [
     meta: {
       title: "Mumbai Airport Cab | Outstation CSMIA Transfers",
       description:
-        "Book comfortable outstation cabs from Mumbai International Airport (T1/T2) to Nashik, Pune, or Shirdi. Low fixed fares, 24/7 service.",
+        "Book comfortable outstation Cabs / Taxi from Mumbai International Airport (T1/T2) to Nashik, Pune, or Shirdi. Low fixed fares, 24/7 service.",
     },
   },
 
   // ─── 4. CHHATRAPATI SAMBHAJINAGAR AIRPORT ROUTE ─────────────────────────────
   {
     id: "airport-04",
-    title: "Chhatrapati Sambhajinagar Airport Cab Services",
+    title: "Chhatrapati Sambhajinagar Airport Cab / Taxi Rental Services",
     slug: "chhatrapati-sambhajinagar-airport-cab",
     image: "/images/chhatrapati-sambhajinagar-airport.jpg",
-    tagline: "Chhatrapati Sambhajinagar Airport Pickup & Drop Cab Services",
-    company: "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+    tagline:
+      "Chhatrapati Sambhajinagar Airport Pickup & Drop Cab / Taxi Rental Services",
+    company: "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
     intro:
-      "Convenient inter-city airport cabs operating daily from Chhatrapati Sambhajinagar Airport (formerly Aurangabad) directly to Jalna, Shirdi, Nashik, and Pune.",
+      "Convenient inter-city airport Cabs / Taxi operating daily from Chhatrapati Sambhajinagar Airport (formerly Aurangabad) directly to Jalna, Shirdi, Nashik, and Pune.",
     fleetDescription:
       "Wide variety of standard outstation sedans, SUVs, and utility vehicles ready for immediate deployment.",
     contentBlocks: [
@@ -242,18 +244,18 @@ export const airportToursData = [
     meta: {
       title: "Chhatrapati Sambhajinagar Airport Cab | Daily Transfers",
       description:
-        "Book reliable airport cabs connecting Chhatrapati Sambhajinagar Airport to Shirdi, Nashik, and Jalna. Upfront pricing, courteous drivers.",
+        "Book reliable airport Cabs / Taxi connecting Chhatrapati Sambhajinagar Airport to Shirdi, Nashik, and Jalna. Upfront pricing, courteous drivers.",
     },
   },
 
   // ─── 5. NAGPUR AIRPORT ROUTE ───────────────────────────────────────────────
   {
     id: "airport-05",
-    title: "Nagpur Dr. Babasaheb Ambedkar Airport Cab Services",
+    title: "Nagpur Dr. Babasaheb Ambedkar Airport Cab / Taxi Rental Services",
     slug: "nagpur-airport-cab",
     image: "/images/nagpur-airport.jpg",
-    tagline: "Nagpur Airport Expressway Cab Services",
-    company: "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+    tagline: "Nagpur Airport Expressway Cab / Taxi Rental Services",
+    company: "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
     intro:
       "Premium outstation cab solutions connecting Dr. Babasaheb Ambedkar International Airport in Nagpur straight across the Samruddhi Mahamarg to Jalna, Chhatrapati Sambhajinagar, Shirdi, and Nashik.",
     fleetDescription:
@@ -288,11 +290,12 @@ export const airportToursData = [
   // ─── 6. KOLHAPUR AIRPORT ROUTE ─────────────────────────────────────────────
   {
     id: "airport-06",
-    title: "Kolhapur Chhatrapati Rajaram Maharaj Airport Cab Services",
+    title:
+      "Kolhapur Chhatrapati Rajaram Maharaj Airport Cab / Taxi Rental Services",
     slug: "kolhapur-airport-cab",
     image: "/images/kolhapur-airport.jpg",
-    tagline: "Kolhapur Airport Outstation Cab Services",
-    company: "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+    tagline: "Kolhapur Airport Outstation Cab / Taxi Rental Services",
+    company: "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
     intro:
       "Cross-regional outstation airport cab operations driving reliably from Chhatrapati Rajaram Maharaj Airport in Kolhapur into Pune, Satara, Ahmednagar, and Nashik.",
     fleetDescription:
@@ -320,18 +323,19 @@ export const airportToursData = [
     meta: {
       title: "Kolhapur Airport Cab | Outstation Cab Booking",
       description:
-        "Book clean outstation cabs connecting Kolhapur Airport to Pune and Nashik. Competitive flat rates, professional drivers.",
+        "Book clean outstation Cabs / Taxi connecting Kolhapur Airport to Pune and Nashik. Competitive flat rates, professional drivers.",
     },
   },
 
   // ─── 7. NAVI MUMBAI AIRPORT ROUTE ──────────────────────────────────────────
   {
     id: "airport-07",
-    title: "Navi Mumbai International Airport Cab Services",
+    title: "Navi Mumbai International Airport Cab / Taxi Rental Services",
     slug: "navi-mumbai-airport-cab",
     image: "/images/navi-mumbai-airport.webp",
-    tagline: "Navi Mumbai Airport (NMI) Pickup & Drop Cab Services",
-    company: "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+    tagline:
+      "Navi Mumbai Airport (NMI) Pickup & Drop Cab / Taxi Rental Services",
+    company: "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
     intro:
       "Direct outstation cab transfers connecting the Navi Mumbai International Airport (NMI / Ulwe sector) straight to Thane, Mumbai, Pune, Nashik, and Shirdi with zero stress.",
     fleetDescription:
@@ -369,9 +373,9 @@ export const airportToursData = [
       closing: "Call us for direct flight terminal booking!",
     },
     meta: {
-      title: "Navi Mumbai Airport Cab | NMI Airport Cab Service",
+      title: "Navi Mumbai Airport Cab | NMI Airport Cab / Taxi Rental Service",
       description:
-        "Book reliable cabs connecting Navi Mumbai International Airport (NMI) to Nashik, Pune, and Shirdi. Low fixed rates, door-to-door transfers.",
+        "Book reliable Cabs / Taxi connecting Navi Mumbai International Airport (NMI) to Nashik, Pune, and Shirdi. Low fixed rates, door-to-door transfers.",
     },
   },
 ];

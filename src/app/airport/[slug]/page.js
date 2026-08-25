@@ -17,8 +17,8 @@ export async function generateMetadata({ params }) {
     return generatePageMetadata({
       staticData: {
         title:
-          "Airport Route Not Found | Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
-        description: "The requested airport Cab route could not be located.",
+          "Airport Route Not Found | Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
+        description: "The requested airport Cab / Taxi route could not be located.",
       },
       path: `/airport/${slug || ""}`,
     });
@@ -49,7 +49,7 @@ function NotFoundError() {
         Airport Route Not Found
       </h1>
       <p className="text-muted mb-4">
-        We couldn't find the specific airport transfer route you are looking
+        We {"couldn't"} find the specific airport transfer route you are looking
         for.
       </p>
       <Link

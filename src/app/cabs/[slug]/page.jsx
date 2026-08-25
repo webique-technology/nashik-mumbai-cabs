@@ -11,7 +11,7 @@ export async function generateMetadata({ params }) {
     return generatePageMetadata({
       staticData: {
         title:
-          "Vehicle Not Found | Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+          "Vehicle Not Found | Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
       },
       path: `/cabs/${slug}`,
     });

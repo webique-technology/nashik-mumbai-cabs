@@ -1,14 +1,14 @@
 // src/lib/seo.js
 
 const DEFAULT_SITE_CONFIG = {
-  siteName: "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+  siteName: "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
   defaultTitle:
-    "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs | Premium Cab & Car Rentals in Maharashtra",
+    "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi | Premium Cab & Car Rentals in Maharashtra",
   defaultDescription:
-    "Book reliable, affordable, and safe outstation Cabs, cabs, and buses from Nashik to Mumbai, Pune, Shirdi, and across Maharashtra. 24/7 service.",
+    "Book reliable, affordable, and safe outstation Cabs / Taxi, and buses from Nashik to Mumbai, Pune, Shirdi, and across Maharashtra. 24/7 service.",
   defaultKeywords: [
-    "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
-    "Cab service Nashik",
+    "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
+    "Cab / Taxi Rental Service Nashik",
     "Outstation cab booking",
     "Cab rental Nashik to Mumbai",
     "Car hire Nashik",

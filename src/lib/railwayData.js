@@ -3,13 +3,14 @@ export const railwayToursData = [
   // ─── 1. SAINAGAR SHIRDI ROUTE ───────────────────────────────────────────────
   {
     id: "rail-01",
-    title: "Sainagar Shirdi Railway Station Cab Service",
+    title: "Sainagar Shirdi Railway Station Cab / Taxi Rental Service",
     slug: "sainagar-shirdi-railway-station-cab",
     image: "/images/sainagar-shirdi.jpg",
-    tagline: "Sainagar Shirdi Railway Station Pickup & Drop Cab Services",
-    company: "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+    tagline:
+      "Sainagar Shirdi Railway Station Pickup & Drop Cab / Taxi Rental Services",
+    company: "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
     intro:
-      "Travel comfortably to and from Sainagar Shirdi Railway Station. We provide premium, reliable outstation cab services connecting Shirdi Station directly to Mumbai, Pune, Nashik, and Chhatrapati Sambhajinagar to match your train schedules seamlessly.",
+      "Travel comfortably to and from Sainagar Shirdi Railway Station. We provide premium, reliable outstation Cab / Taxi Rental Services connecting Shirdi Station directly to Mumbai, Pune, Nashik, and Chhatrapati Sambhajinagar to match your train schedules seamlessly.",
     fleetDescription:
       "Choose from our clean, fully air-conditioned fleet options including Swift Dzire, Toyota Innova Crysta, Ertiga, and group Tempo Travellers operated by experienced highway drivers.",
     contentBlocks: [
@@ -50,18 +51,19 @@ export const railwayToursData = [
     meta: {
       title: "Sainagar Shirdi Railway Station Cab | Outstation Station Cab",
       description:
-        "Book reliable outstation cab services connecting Sainagar Shirdi Railway Station to Nashik, Pune, and Mumbai. Transparent fixed rates, professional drivers.",
+        "Book reliable outstation Cab / Taxi Rental Services connecting Sainagar Shirdi Railway Station to Nashik, Pune, and Mumbai. Transparent fixed rates, professional drivers.",
     },
   },
 
   // ─── 2. KOPARGAON ROUTE ────────────────────────────────────────────────────
   {
     id: "rail-02",
-    title: "Kopargaon Railway Station Cab Service",
+    title: "Kopargaon Railway Station Cab / Taxi Rental Service",
     slug: "kopargaon-railway-station-cab",
     image: "/images/kopargaon-railway.jpg",
-    tagline: "Kopargaon Railway Station Pickup & Drop Cab Services",
-    company: "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+    tagline:
+      "Kopargaon Railway Station Pickup & Drop Cab / Taxi Rental Services",
+    company: "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
     intro:
       "Fast, safe, and efficient outstation cab connections connecting Kopargaon Railway Station seamlessly with Shirdi Sai Baba Temple, Nashik, Ahmednagar, and Pune.",
     fleetDescription:
@@ -87,7 +89,7 @@ export const railwayToursData = [
       closing: "Connect with our reservation desk today!",
     },
     meta: {
-      title: "Kopargaon Railway Station Cab | Fixed Rate Station Cabs",
+      title: "Kopargaon Railway Station Cab | Fixed Rate Station Cabs / Taxi",
       description:
         "Secure a comfortable cab transfer connecting Kopargaon Railway Station to Shirdi, Nashik, and Ahmednagar. Timely departures, transparent billing.",
     },
@@ -96,13 +98,14 @@ export const railwayToursData = [
   // ─── 3. NAGARSOL ROUTE ─────────────────────────────────────────────────────
   {
     id: "rail-03",
-    title: "Nagarsol Railway Station Cab Service",
+    title: "Nagarsol Railway Station Cab / Taxi Rental Service",
     slug: "nagarsol-railway-station-cab",
     image: "/images/nagarsol-station.webp",
-    tagline: "Nagarsol Railway Station Pickup & Drop Cab Services",
-    company: "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+    tagline:
+      "Nagarsol Railway Station Pickup & Drop Cab / Taxi Rental Services",
+    company: "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
     intro:
-      "Dependable inter-city outstation cabs connecting Nagarsol Railway Station directly to Shirdi, Nashik, Chhatrapati Sambhajinagar, and Pune.",
+      "Dependable inter-city outstation Cabs / Taxi connecting Nagarsol Railway Station directly to Shirdi, Nashik, Chhatrapati Sambhajinagar, and Pune.",
     fleetDescription:
       "Clean, air-conditioned outstation sedans, Innova Crysta SUVs, and Tempo Travellers fully ready for long-distance highway travel.",
     contentBlocks: [
@@ -126,7 +129,7 @@ export const railwayToursData = [
       closing: "Book your Nagarsol transit cab now!",
     },
     meta: {
-      title: "Nagarsol Railway Station Cab | Inter-City Station Cabs",
+      title: "Nagarsol Railway Station Cab | Inter-City Station Cabs / Taxi",
       description:
         "Reliable outstation cab lines linking Nagarsol Railway Station to Shirdi, Nashik, and Sambhajinagar. Low fixed bundle pricing.",
     },
@@ -135,13 +138,13 @@ export const railwayToursData = [
   // ─── 4. MANMAD ROUTE ───────────────────────────────────────────────────────
   {
     id: "rail-04",
-    title: "Manmad Junction Railway Station Cab Service",
+    title: "Manmad Junction Railway Station Cab / Taxi Rental Service",
     slug: "manmad-junction-railway-station-cab",
     image: "/images/manmad-railway.webp",
-    tagline: "Manmad Junction Railway Station Cab Services",
-    company: "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+    tagline: "Manmad Junction Railway Station Cab / Taxi Rental Services",
+    company: "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
     intro:
-      "Prompt and professional outstation cab services connecting Manmad Railway Junction directly to Nashik, Shirdi, Chhatrapati Sambhajinagar, and Thane for zero-delay passenger transfers.",
+      "Prompt and professional outstation Cab / Taxi Rental Services connecting Manmad Railway Junction directly to Nashik, Shirdi, Chhatrapati Sambhajinagar, and Thane for zero-delay passenger transfers.",
     fleetDescription:
       "Spacious utility SUVs, premium sedans, and Tempo Travellers customized for long-haul outstation comfort and heavy luggage capacity.",
     contentBlocks: [
@@ -165,7 +168,8 @@ export const railwayToursData = [
       closing: "Call today to lock in your fixed route pricing!",
     },
     meta: {
-      title: "Manmad Junction Railway Station Cab | Station Connecting Cabs",
+      title:
+        "Manmad Junction Railway Station Cab | Station Connecting Cabs / Taxi",
       description:
         "Quick outstation cab transfers connecting Manmad Junction Railway Station to Nashik, Shirdi, and Mumbai. Safe, trusted local drivers.",
     },
@@ -174,11 +178,12 @@ export const railwayToursData = [
   // ─── 5. NASHIK ROAD ROUTE ─────────────────────────────────────────────────
   {
     id: "rail-05",
-    title: "Nashik Road Railway Station Cab Service",
+    title: "Nashik Road Railway Station Cab / Taxi Rental Service",
     slug: "nashik-road-railway-station-cab",
     image: "/images/nasik-road-railway.webp",
-    tagline: "Nashik Road Railway Station Local & Outstation Cab Services",
-    company: "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+    tagline:
+      "Nashik Road Railway Station Local & Outstation Cab / Taxi Rental Services",
+    company: "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
     intro:
       "Swift, seamless point-to-point local and outstation cab pickup and drop services running from Nashik Road Railway Station directly across Nashik city, Trimbakeshwar, Shirdi, Pune, and Mumbai.",
     fleetDescription:
@@ -213,11 +218,11 @@ export const railwayToursData = [
   // ─── 6. DAUND ROUTE ────────────────────────────────────────────────────────
   {
     id: "rail-06",
-    title: "Daund Junction Railway Station Cab Service",
+    title: "Daund Junction Railway Station Cab / Taxi Rental Service",
     slug: "daund-junction-railway-station-cab",
     image: "/images/daund-railway.jpg",
-    tagline: "Daund Junction Railway Station Cab Services",
-    company: "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+    tagline: "Daund Junction Railway Station Cab / Taxi Rental Services",
+    company: "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
     intro:
       "Premium long-distance outstation travel solutions linking Daund Junction Railway Station directly with Pune, Ahmednagar, Shirdi, and Nashik.",
     fleetDescription:
@@ -243,22 +248,24 @@ export const railwayToursData = [
       closing: "Get a custom route quotation right now!",
     },
     meta: {
-      title: "Daund Junction Railway Station Cab | Outstation Station Cabs",
+      title:
+        "Daund Junction Railway Station Cab | Outstation Station Cabs / Taxi",
       description:
-        "Book comfortable long-distance outstation cabs connecting Daund Junction Railway Station to Pune, Shirdi, and Nashik. Secure flat-rate billing.",
+        "Book comfortable long-distance outstation Cabs / Taxi connecting Daund Junction Railway Station to Pune, Shirdi, and Nashik. Secure flat-rate billing.",
     },
   },
 
   // ─── 7. AHMEDNAGAR ROUTE ───────────────────────────────────────────────────
   {
     id: "rail-07",
-    title: "Ahmednagar Railway Station Cab Service",
+    title: "Ahmednagar Railway Station Cab / Taxi Rental Service",
     slug: "ahmednagar-railway-station-cab",
     image: "/images/ahmednagar-railway.avif",
-    tagline: "Ahmednagar Railway Station Pickup & Drop Cab Services",
-    company: "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+    tagline:
+      "Ahmednagar Railway Station Pickup & Drop Cab / Taxi Rental Services",
+    company: "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
     intro:
-      "Comfortable and punctual inter-city outstation cabs running daily connecting Ahmednagar Railway Station directly to Shirdi, Shani Shingnapur, Pune, and Nashik.",
+      "Comfortable and punctual inter-city outstation Cabs / Taxi running daily connecting Ahmednagar Railway Station directly to Shirdi, Shani Shingnapur, Pune, and Nashik.",
     fleetDescription:
       "A modern fleet of AC sedans, Innova SUVs, and versatile multi-row family cruisers optimized for long-distance highway comfort.",
     contentBlocks: [
@@ -282,22 +289,23 @@ export const railwayToursData = [
       closing: "Call us now to set up your custom regional package!",
     },
     meta: {
-      title: "Ahmednagar Railway Station Cab | Inter-City Station Cabs",
+      title: "Ahmednagar Railway Station Cab | Inter-City Station Cabs / Taxi",
       description:
-        "Book clean outstation cabs connecting Ahmednagar Railway Station to Shirdi, Pune, and Nashik. Low fixed rates, top drivers.",
+        "Book clean outstation Cabs / Taxi connecting Ahmednagar Railway Station to Shirdi, Pune, and Nashik. Low fixed rates, top drivers.",
     },
   },
 
   // ─── 8. PUNE STATION ROUTE ─────────────────────────────────────────────────
   {
     id: "rail-08",
-    title: "Pune Junction Railway Station Cab Service",
+    title: "Pune Junction Railway Station Cab / Taxi Rental Service",
     slug: "pune-junction-railway-station-cab",
     image: "/images/pune-railway.webp",
-    tagline: "Pune Junction Railway Station Outstation Cab Services",
-    company: "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+    tagline:
+      "Pune Junction Railway Station Outstation Cab / Taxi Rental Services",
+    company: "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
     intro:
-      "Premium outstation cab services connecting Pune Junction Railway Station directly to Nashik, Shirdi, Ahmednagar, Mumbai, and Mahabaleshwar.",
+      "Premium outstation Cab / Taxi Rental Services connecting Pune Junction Railway Station directly to Nashik, Shirdi, Ahmednagar, Mumbai, and Mahabaleshwar.",
     fleetDescription:
       "Innova Crysta, Ertiga, Dzire, and clean outstation cruisers fully equipped for long-distance highway travel and airport/station transfers.",
     contentBlocks: [
@@ -321,7 +329,8 @@ export const railwayToursData = [
       closing: "Reserve your high-comfort transfer today!",
     },
     meta: {
-      title: "Pune Junction Railway Station Cab | Outstation Station Cabs",
+      title:
+        "Pune Junction Railway Station Cab | Outstation Station Cabs / Taxi",
       description:
         "Affordable outstation cab booking connecting Pune Junction Railway Station to Nashik, Shirdi, and Mumbai. Professional highway travel solutions.",
     },
@@ -330,11 +339,12 @@ export const railwayToursData = [
   // ─── 9. MUMBAI CST ROUTE ───────────────────────────────────────────────────
   {
     id: "rail-09",
-    title: "Mumbai CSMT Railway Station Cab Service",
+    title: "Mumbai CSMT Railway Station Cab / Taxi Rental Service",
     slug: "mumbai-csmt-railway-station-cab",
     image: "/images/mumbai-cst-railway.jpg",
-    tagline: "Mumbai CSMT Railway Station Outstation Cab Services",
-    company: "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+    tagline:
+      "Mumbai CSMT Railway Station Outstation Cab / Taxi Rental Services",
+    company: "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
     intro:
       "Premium long-distance outstation solutions connecting Chhatrapati Shivaji Maharaj Terminus (CSMT / CST) in Mumbai directly to Thane, Nashik, Pune, and Shirdi.",
     fleetDescription:
@@ -360,7 +370,7 @@ export const railwayToursData = [
       closing: "Call for immediate outstation bookings!",
     },
     meta: {
-      title: "Mumbai CSMT Railway Station Cab | Expressway Station Cabs",
+      title: "Mumbai CSMT Railway Station Cab | Expressway Station Cabs / Taxi",
       description:
         "Book swift highway cab transfers connecting Mumbai CSMT (CST) Railway Station to Nashik, Pune, and Shirdi. Safe, clean outstation fleets.",
     },
@@ -369,13 +379,13 @@ export const railwayToursData = [
   // ─── 10. THANE ROUTE ───────────────────────────────────────────────────────
   {
     id: "rail-10",
-    title: "Thane Railway Station Cab Service",
+    title: "Thane Railway Station Cab / Taxi Rental Service",
     slug: "thane-railway-station-cab",
     image: "/images/thane-railway.jpg",
-    tagline: "Thane Railway Station Outstation Cab Services",
-    company: "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+    tagline: "Thane Railway Station Outstation Cab / Taxi Rental Services",
+    company: "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
     intro:
-      "Reliable outstation cabs operating daily connecting Thane Junction Railway Station directly to Nashik, Pune, Shirdi, and the Mumbai Metropolitan Region.",
+      "Reliable outstation Cabs / Taxi operating daily connecting Thane Junction Railway Station directly to Nashik, Pune, Shirdi, and the Mumbai Metropolitan Region.",
     fleetDescription:
       "Wide variety of clean outstation sedans, Innova Crysta SUVs, and family utility vehicles ready for immediate deployment.",
     contentBlocks: [
@@ -399,20 +409,21 @@ export const railwayToursData = [
       closing: "Connect with our booking desk now!",
     },
     meta: {
-      title: "Thane Railway Station Cab | Outstation Station Cabs",
+      title: "Thane Railway Station Cab | Outstation Station Cabs / Taxi",
       description:
-        "Book reliable outstation cabs connecting Thane Railway Station to Nashik, Pune, and Shirdi. Upfront pricing, courteous drivers.",
+        "Book reliable outstation Cabs / Taxi connecting Thane Railway Station to Nashik, Pune, and Shirdi. Upfront pricing, courteous drivers.",
     },
   },
 
   // ─── 11. KALYAN ROUTE ──────────────────────────────────────────────────────
   {
     id: "rail-11",
-    title: "Kalyan Junction Railway Station Cab Service",
+    title: "Kalyan Junction Railway Station Cab / Taxi Rental Service",
     slug: "kalyan-junction-railway-station-cab",
     image: "/images/kalyan-railway.png",
-    tagline: "Kalyan Junction Railway Station Outstation Cab Services",
-    company: "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+    tagline:
+      "Kalyan Junction Railway Station Outstation Cab / Taxi Rental Services",
+    company: "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
     intro:
       "Punctual outstation cab lines linking Kalyan Junction Railway Station to Nashik, Shirdi, Pune, and Ahmednagar for reliable travel.",
     fleetDescription:
@@ -440,21 +451,22 @@ export const railwayToursData = [
     meta: {
       title: "Kalyan Junction Railway Station Cab | Outstation Cab Booking",
       description:
-        "Book clean outstation cabs connecting Kalyan Junction Railway Station to Nashik, Shirdi, and Pune. Competitive flat rates, professional drivers.",
+        "Book clean outstation Cabs / Taxi connecting Kalyan Junction Railway Station to Nashik, Shirdi, and Pune. Competitive flat rates, professional drivers.",
     },
   },
 
   // ─── 12. CHHATRAPATI SAMBHAJINAGAR ROUTE ───────────────────────────────────
   {
     id: "rail-12",
-    title: "Chhatrapati Sambhajinagar Railway Station Cab Service",
+    title:
+      "Chhatrapati Sambhajinagar Railway Station Cab / Taxi Rental Service",
     slug: "chhatrapati-sambhajinagar-railway-station-cab",
     image: "/images/chhatrapati-sambhaji-nagar.avif",
     tagline:
-      "Chhatrapati Sambhajinagar Railway Station Pickup & Drop Cab Services",
-    company: "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+      "Chhatrapati Sambhajinagar Railway Station Pickup & Drop Cab / Taxi Rental Services",
+    company: "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
     intro:
-      "Convenient outstation cabs operating daily connecting Chhatrapati Sambhajinagar Railway Station (formerly Aurangabad) directly to Jalna, Shirdi, Nashik, and Pune.",
+      "Convenient outstation Cabs / Taxi operating daily connecting Chhatrapati Sambhajinagar Railway Station (formerly Aurangabad) directly to Jalna, Shirdi, Nashik, and Pune.",
     fleetDescription:
       "A modern fleet of outstation sedans, spacious SUVs, and group cruisers ready for immediate long-distance booking.",
     contentBlocks: [
@@ -479,22 +491,23 @@ export const railwayToursData = [
     },
     meta: {
       title:
-        "Chhatrapati Sambhajinagar Railway Station Cab | Outstation Station Cabs",
+        "Chhatrapati Sambhajinagar Railway Station Cab | Outstation Station Cabs / Taxi",
       description:
-        "Book reliable cabs connecting Chhatrapati Sambhajinagar Railway Station to Shirdi, Jalna, and Nashik. Upfront pricing, experienced drivers.",
+        "Book reliable Cabs / Taxi connecting Chhatrapati Sambhajinagar Railway Station to Shirdi, Jalna, and Nashik. Upfront pricing, experienced drivers.",
     },
   },
 
   // ─── 13. IGATPURI ROUTE ────────────────────────────────────────────────────
   {
     id: "rail-13",
-    title: "Igatpuri Railway Station Cab Service",
+    title: "Igatpuri Railway Station Cab / Taxi Rental Service",
     slug: "igatpuri-railway-station-cab",
     image: "/images/igatpuri-railway.jpg",
-    tagline: "Igatpuri Railway Station Station & Resort Cab Services",
-    company: "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+    tagline:
+      "Igatpuri Railway Station Station & Resort Cab / Taxi Rental Services",
+    company: "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
     intro:
-      "Reliable and prompt cab services connecting Igatpuri Railway Station directly to local hill resorts, Nashik, Mumbai, and Thane across the Kasara Ghat belt.",
+      "Reliable and prompt Cab / Taxi Rental Services connecting Igatpuri Railway Station directly to local hill resorts, Nashik, Mumbai, and Thane across the Kasara Ghat belt.",
     fleetDescription:
       "Well-maintained hatchback models, AC sedans, and high-ground-clearance SUVs suitable for hill route transfers and resort pickups.",
     contentBlocks: [
@@ -518,20 +531,22 @@ export const railwayToursData = [
       closing: "Book your Igatpuri station transfer now!",
     },
     meta: {
-      title: "Igatpuri Railway Station Cab | Hill Station Cab Service",
+      title:
+        "Igatpuri Railway Station Cab | Hill Station Cab / Taxi Rental Service",
       description:
-        "Book fast and affordable cabs connecting Igatpuri Railway Station to local resorts, Nashik, and Mumbai. Transparent rates, Ghat-certified drivers.",
+        "Book fast and affordable Cabs / Taxi connecting Igatpuri Railway Station to local resorts, Nashik, and Mumbai. Transparent rates, Ghat-certified drivers.",
     },
   },
 
   // ─── 14. DEVLALI ROUTE ─────────────────────────────────────────────────────
   {
     id: "rail-14",
-    title: "Devlali Railway Station Cab Service",
+    title: "Devlali Railway Station Cab / Taxi Rental Service",
     slug: "devlali-railway-station-cab",
     image: "/images/devlali-railway.jpg",
-    tagline: "Devlali Railway Station Local & Cantonment Cab Services",
-    company: "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+    tagline:
+      "Devlali Railway Station Local & Cantonment Cab / Taxi Rental Services",
+    company: "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
     intro:
       "Quick, hassle-free transfers between Devlali Railway Station, the Military Cantonment, Nashik City, and neighboring towns.",
     fleetDescription:
@@ -541,7 +556,7 @@ export const railwayToursData = [
         type: "text",
         heading: "Cantonment & Station Connectivity",
         content:
-          "Devlali is an essential railway station serving military cantonments, local residents, and travelers. Our cab service ensures prompt doorstep pickups and timely platform arrivals.",
+          "Devlali is an essential railway station serving military cantonments, local residents, and travelers. Our Cab / Taxi Rental Service ensures prompt doorstep pickups and timely platform arrivals.",
       },
       {
         type: "callout",
@@ -557,22 +572,22 @@ export const railwayToursData = [
       closing: "Call us today to reserve your Devlali station cab!",
     },
     meta: {
-      title: "Devlali Railway Station Cab | Cantonment Station Cabs",
+      title: "Devlali Railway Station Cab | Cantonment Station Cabs / Taxi",
       description:
-        "Book fast local cabs connecting Devlali Railway Station to Nashik city and Cantonment areas. Safe, punctual pickups with flat pricing.",
+        "Book fast local Cabs / Taxi connecting Devlali Railway Station to Nashik city and Cantonment areas. Safe, punctual pickups with flat pricing.",
     },
   },
 
   // ─── 15. NIPHAD ROUTE ──────────────────────────────────────────────────────
   {
     id: "rail-15",
-    title: "Niphad Railway Station Cab Service",
+    title: "Niphad Railway Station Cab / Taxi Rental Service",
     slug: "niphad-railway-station-cab",
     image: "/images/niphad-railway.avif",
-    tagline: "Niphad Railway Station Pickup & Drop Cab Services",
-    company: "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+    tagline: "Niphad Railway Station Pickup & Drop Cab / Taxi Rental Services",
+    company: "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
     intro:
-      "Seamless and dependable inter-district cab services connecting Niphad Railway Station to Nashik, Shirdi, and regional trading markets.",
+      "Seamless and dependable inter-district Cab / Taxi Rental Services connecting Niphad Railway Station to Nashik, Shirdi, and regional trading markets.",
     fleetDescription:
       "Clean AC sedans, hatchbacks, and spacious family utility cars ideal for agricultural and business travel.",
     contentBlocks: [
@@ -596,20 +611,20 @@ export const railwayToursData = [
       closing: "Contact our booking counter to confirm your Niphad cab!",
     },
     meta: {
-      title: "Niphad Railway Station Cab | Regional Station Cabs",
+      title: "Niphad Railway Station Cab | Regional Station Cabs / Taxi",
       description:
-        "Book dependable cabs connecting Niphad Railway Station to Nashik and Shirdi. Low fixed rates and expert drivers.",
+        "Book dependable Cabs / Taxi connecting Niphad Railway Station to Nashik and Shirdi. Low fixed rates and expert drivers.",
     },
   },
 
   // ─── 16. ODHA ROUTE ────────────────────────────────────────────────────────
   {
     id: "rail-16",
-    title: "Odha Railway Station Cab Service",
+    title: "Odha Railway Station Cab / Taxi Rental Service",
     slug: "odha-railway-station-cab",
     image: "/images/odha-railway.webp",
-    tagline: "Odha Railway Station Pickup & Drop Cab Services",
-    company: "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+    tagline: "Odha Railway Station Pickup & Drop Cab / Taxi Rental Services",
+    company: "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
     intro:
       "Punctual point-to-point local cab transfers connecting Odha Railway Station to Nashik city center and surrounding suburban areas.",
     fleetDescription:
@@ -629,7 +644,7 @@ export const railwayToursData = [
       },
     ],
     longDistance: {
-      heading: "Immediate Station Return Cabs",
+      heading: "Immediate Station Return Cabs / Taxi",
       content:
         "Schedule return pickups from Odha Railway Station back to your hotel or residence instantly.",
       closing: "Book your Odha station cab transfer today!",
@@ -637,18 +652,18 @@ export const railwayToursData = [
     meta: {
       title: "Odha Railway Station Cab | Local Station Transfers",
       description:
-        "Quick point-to-point local cab booking connecting Odha Railway Station to Nashik city. Safe, low-cost suburban cabs.",
+        "Quick point-to-point local cab booking connecting Odha Railway Station to Nashik city. Safe, low-cost suburban Cabs / Taxi.",
     },
   },
 
   // ─── 17. LAHAVIT ROUTE ─────────────────────────────────────────────────────
   {
     id: "rail-17",
-    title: "Lahavit Railway Station Cab Service",
+    title: "Lahavit Railway Station Cab / Taxi Rental Service",
     slug: "lahavit-railway-station-cab",
     image: "/images/lahavit-railway.webp",
-    tagline: "Lahavit Railway Station Pickup & Drop Cab Services",
-    company: "Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+    tagline: "Lahavit Railway Station Pickup & Drop Cab / Taxi Rental Services",
+    company: "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
     intro:
       "Comfortable and direct cab connections linking Lahavit Railway Station to Devlali, Igatpuri, and Nashik.",
     fleetDescription:
@@ -658,7 +673,7 @@ export const railwayToursData = [
         type: "text",
         heading: "Rural Railway Line Access",
         content:
-          "Lahavit station acts as a key transit stop between Devlali and Igatpuri. Our cab service provides a reliable link for passengers catching local passenger and express train connections.",
+          "Lahavit station acts as a key transit stop between Devlali and Igatpuri. Our Cab / Taxi Rental Service provides a reliable link for passengers catching local passenger and express train connections.",
       },
       {
         type: "callout",

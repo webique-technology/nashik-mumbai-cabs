@@ -41,7 +41,10 @@ const HeroHeader = () => {
   const [mounted, setMounted] = useState(false);
 
   useEffect(() => {
-    setMounted(true);
+    const init = async () => {
+      setMounted(true);
+    };
+    init();
   }, []);
 
   // Smooth scroll handler for Quick Quote

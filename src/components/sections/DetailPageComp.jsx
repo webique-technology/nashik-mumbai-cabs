@@ -153,7 +153,10 @@ export const DetailPage1 = ({ dataObject }) => {
             {/* Sidebar Area with Booking Form */}
             <Col lg={5} className="">
               <div className="position-sticky" style={{ top: "80px" }}>
-                <BookingForm btnClass="btn-square-primary" />
+                <BookingForm
+                  btnClass="btn-square-primary"
+                  pageTitle={data.title}
+                />
 
                 <Row className="g-4 mt-2">
                   <Col>

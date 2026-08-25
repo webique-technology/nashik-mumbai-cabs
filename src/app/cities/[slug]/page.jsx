@@ -19,7 +19,7 @@ export async function generateMetadata({ params }) {
     return generatePageMetadata({
       staticData: {
         title:
-          "Tour Package Not Found | Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+          "Tour Package Not Found | Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cab / Taxi",
         description:
           "The requested tour package or route details could not be found.",
       },

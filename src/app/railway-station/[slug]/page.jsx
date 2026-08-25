@@ -21,7 +21,7 @@ export async function generateMetadata({ params }) {
     return generatePageMetadata({
       staticData: {
         title:
-          "Railway Station Route Not Found | Nashik Mumbai Pune Shirdi Cha. Sambhajinagar Airport Cabs",
+          "Railway Station Route Not Found | Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
         description:
           "The requested railway station Cab route could not be found.",
       },

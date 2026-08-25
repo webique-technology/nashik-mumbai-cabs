@@ -1,6 +1,10 @@
 @use "./variable" as *;
 
 
+.text-base {
+    font-size: $fs-common-base !important;
+}
+
 // feature items
 .feature-item {
     .icon-wrapper {

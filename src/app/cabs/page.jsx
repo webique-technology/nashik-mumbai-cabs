@@ -7,9 +7,9 @@ import { generatePageMetadata } from "@/lib/seo";
 export const metadata = generatePageMetadata({
   staticData: {
     title:
-      "Car Rental Service in Nashik | Outstation Cabs, Airport Cab & Local Travel",
+      "Car Rental Service in Nashik | Outstation Cabs / Taxi, Airport Cab / Taxi & Local Travel",
     description:
-      "Book affordable cabs from Nashik to Shirdi, Mumbai, Pune & all Maharashtra. Reliable drivers, AC cabs & on-time service guaranteed.",
+      "Book affordable Cabs / Taxi from Nashik to Shirdi, Mumbai, Pune & all Maharashtra. Reliable drivers, AC Cabs / Taxi & on-time service guaranteed.",
     image: "/images/about-banner.jpg",
   },
   path: "/cabs",
