@@ -28,7 +28,7 @@ export const metadata = generatePageMetadata({
       "Outstation Cabs in Nashik",
       "Chh. Sambhajinagar Airport Taxi",
     ],
-    image: "/images/about-banner.jpg",
+    image: "https://nashikmumbaicabs.com/images/og-banner.jpg",
   },
   path: "/about-us",
 });

@@ -19,7 +19,7 @@ export const metadata = generatePageMetadata({
       "24/7 Airport Pickup and Drop Nashik",
       "CSMIA Airport Cab from Nashik",
     ],
-    image: "/images/about-banner.jpg", // Update to "/images/airport-banner.jpg" if available in /public/images/
+    image: "https://nashikmumbaicabs.com/images/og-banner.jpg", // Update to "/images/airport-banner.jpg" if available in /public/images/
   },
   path: "/airport",
 });

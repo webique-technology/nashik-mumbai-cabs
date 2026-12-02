@@ -126,7 +126,7 @@ const Navbar = () => {
 
           <div className="d-none d-lg-inline-flex">
             <LinkPillBtn
-              btnText={"Book now"}
+              btnText={"Contact Us"}
               target={"_blank"}
               href={"/contact-us"}
             />

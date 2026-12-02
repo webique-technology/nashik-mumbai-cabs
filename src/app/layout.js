@@ -34,7 +34,7 @@ export const metadata = {
   metadataBase: new URL("https://nashikmumbaicabs.com"),
   // 57 characters (Under Google's 60-char limit)
   title: {
-    default: "Nashik Mumbai Pune Shirdi Cab Service | 24/7 Airport Taxi",
+    default: "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Cab Service | 24/7 Airport Taxi",
     template: "%s | Nashik Mumbai Cabs",
   },
   description:
@@ -49,7 +49,7 @@ export const metadata = {
     "Outstation Cab / Taxi",
     "Outstation Taxi",
     // ─── 1. BRAND & COMMERCIAL HIGH-INTENT SEARCHES ─────────────────────────
-    "Nashik Mumbai Pune Shirdi Airport Cab / Taxis",
+    "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cab / Taxis",
     "Nashik Mumbai Cab / Taxis",
     "Cab / Taxi service near me",
     "taxi service near me",
@@ -167,7 +167,7 @@ export const metadata = {
   },
   openGraph: {
     // 57 characters (Fits 60-char sweet spot)
-    title: "Nashik Mumbai Pune Shirdi Cab Service | 24/7 Airport Taxi",
+    title: "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Cab Service | 24/7 Airport Taxi",
     // 118 characters (Under 125-char mobile truncation limit)
     description:
       "24/7 outstation cabs & airport transfers across Nashik, Mumbai, Pune, Shirdi & Sambhajinagar. Book AC taxis now!",
@@ -187,7 +187,7 @@ export const metadata = {
   twitter: {
     card: "summary_large_image",
     // 57 characters (Under X's 70-char limit)
-    title: "Nashik Mumbai Pune Shirdi Cab Service | 24/7 Airport Taxi",
+    title: "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Cab Service | 24/7 Airport Taxi",
     // 118 characters
     description:
       "24/7 outstation cabs & airport transfers across Nashik, Mumbai, Pune, Shirdi & Sambhajinagar. Book AC taxis now!",

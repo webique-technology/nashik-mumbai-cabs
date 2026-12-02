@@ -27,7 +27,7 @@ export const metadata = generatePageMetadata({
       "Bus rental in Nashik",
       "Nashik taxi booking online",
     ],
-    image: "/images/about-banner.jpg", // Replace with "/images/bus-banner.jpg" if available in /public/images/
+    image: "https://nashikmumbaicabs.com/images/og-banner.jpg", // Replace with "/images/bus-banner.jpg" if available in /public/images/
   },
   path: "/bus",
 });

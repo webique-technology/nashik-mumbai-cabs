@@ -16,7 +16,7 @@ export const metadata = generatePageMetadata({
       "Outstation Taxi Inquiry Nashik",
       "Nashik Mumbai Cabs Office Address",
     ],
-    image: "/images/about-banner.jpg", // Replace with "/images/contact-banner.jpg" if available
+    image: "https://nashikmumbaicabs.com/images/og-banner.jpg", // Replace with "/images/contact-banner.jpg" if available
   },
   path: "/contact", // Change back to "/contact-us" ONLY if your folder is app/contact-us
 });

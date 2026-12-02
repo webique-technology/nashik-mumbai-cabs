@@ -206,7 +206,7 @@ const Footer = () => {
                     >
                       <span>
                         Shop No. 7, Nysa Buisness Centre, Ghadge Nagar,
-                        Makhmalabad, Nashik, Maharashtra 422003
+                        Makhmalabad, Panchavati, Nashik, Maharashtra 422003
                       </span>
                     </Link>
                   </li>

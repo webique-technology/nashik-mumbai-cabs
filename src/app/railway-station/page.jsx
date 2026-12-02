@@ -19,7 +19,7 @@ export const metadata = generatePageMetadata({
       "Nashik to Mumbai Railway Station Cab",
       "Outstation Railway Transfer Nashik",
     ],
-    image: "/images/about-banner.jpg", // Replace with "/images/railway-banner.jpg" if available in /public/images/
+    image: "https://nashikmumbaicabs.com/images/og-banner.jpg", // Replace with "/images/railway-banner.jpg" if available in /public/images/
   },
   path: "/railway-station",
 });

@@ -26,7 +26,7 @@ export const metadata = generatePageMetadata({
       "round trip cab Nashik",
       "shared cab Nashik to Mumbai",
     ],
-    image: "/images/about-banner.jpg", // Replace with "/images/cities-banner.jpg" if available in /public/images/
+    image: "https://nashikmumbaicabs.com/images/og-banner.jpg", // Replace with "/images/cities-banner.jpg" if available in /public/images/
   },
   path: "/cities",
 });
