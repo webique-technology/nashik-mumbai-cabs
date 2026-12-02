@@ -31,10 +31,14 @@ const roboto = Roboto({
 });
 
 export const metadata = {
-  title:
-    "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cab / Taxis | Reliable Cab / Taxi & Car Rentals",
+  metadataBase: new URL("https://nashikmumbaicabs.com"),
+  // 57 characters (Under Google's 60-char limit)
+  title: {
+    default: "Nashik Mumbai Pune Shirdi Cab Service | 24/7 Airport Taxi",
+    template: "%s | Nashik Mumbai Cabs",
+  },
   description:
-    "Experience seamless travel with Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cab / Taxis. Over 10 years of trusted Cab / Taxi services across Nashik, Mumbai, Pune, and Shirdi. Book affordable outstation Cab / Taxis, airport transfers, and local sightseeing packages 24/7.",
+    "Book 24/7 outstation cabs & airport taxis across Nashik, Mumbai, Pune, Shirdi & Chh. Sambhajinagar. Clean AC sedans & SUVs with vetted drivers. Call now!",
   keywords: [
     "Car Rentals ",
     "Taxi Service ",
@@ -162,19 +166,19 @@ export const metadata = {
     canonical: "https://nashikmumbaicabs.com", // Replace with your actual domain
   },
   openGraph: {
-    title:
-      "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi | Reliable Cabs / Taxi & Car Rentals",
+    // 57 characters (Fits 60-char sweet spot)
+    title: "Nashik Mumbai Pune Shirdi Cab Service | 24/7 Airport Taxi",
+    // 118 characters (Under 125-char mobile truncation limit)
     description:
-      "Book affordable and comfortable Cabs / Taxi services between Nashik, Mumbai, Pune, and Shirdi. Enjoy 24/7 airport transfers, outstation drops, and local sightseeing tours.",
-    url: "https://nashikmumbaicabs.com", // Replace with your actual domain
-    siteName:
-      "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
+      "24/7 outstation cabs & airport transfers across Nashik, Mumbai, Pune, Shirdi & Sambhajinagar. Book AC taxis now!",
+    url: "https://nashikmumbaicabs.com",
+    siteName: "Nashik Mumbai Cabs",
     images: [
       {
-        url: "https://nashikmumbaicabs.com/images/og-banner.jpg", // Replace with your actual OG image path
+        url: "https://nashikmumbaicabs.com/images/og-banner.jpg",
         width: 1200,
         height: 630,
-        alt: "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs - Premium Car Rental Services",
+        alt: "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar 24/7 Airport & Outstation Cab Service",
       },
     ],
     locale: "en_IN",
@@ -182,11 +186,12 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title:
-      "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi | Reliable Cab / Taxi & Car Rentals",
+    // 57 characters (Under X's 70-char limit)
+    title: "Nashik Mumbai Pune Shirdi Cab Service | 24/7 Airport Taxi",
+    // 118 characters
     description:
-      "Affordable, reliable, and comfortable cab / Taxi services across Maharashtra. Available 24/7.",
-    images: ["https://nashikmumbaicabs.com/images/og-banner.jpg"], // Replace with your actual banner path
+      "24/7 outstation cabs & airport transfers across Nashik, Mumbai, Pune, Shirdi & Sambhajinagar. Book AC taxis now!",
+    images: ["https://nashikmumbaicabs.com/images/og-banner.jpg"],
   },
 };
 

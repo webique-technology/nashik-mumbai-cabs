@@ -6,13 +6,22 @@ import { generatePageMetadata } from "@/lib/seo";
 
 export const metadata = generatePageMetadata({
   staticData: {
-    title:
-      "Railway Pickup - Drop Services | Leading Cab / Taxi Rental Service Provider in Nashik",
+    title: "Railway Station Cab & Taxi Service in Nashik | 24/7 Pickup & Drop",
     description:
-      "Learn more about Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi, our vision, vetted professional drivers, and fleet quality standards.",
-    image: "/images/about-banner.jpg",
+      "Book reliable 24/7 railway station pickup & drop cabs from Nashik Road, Igatpuri, Manmad, Kalyan, Mumbai & Pune stations. Clean AC sedans & SUVs with on-time drivers.",
+    keywords: [
+      "Nashik Road Railway Station Cab",
+      "Railway Station Taxi Service Nashik",
+      "24/7 Railway Pickup and Drop Nashik",
+      "Nashik to Igatpuri Railway Station Taxi",
+      "Nashik to Manmad Station Cab Service",
+      "Nashik to Kalyan Station Taxi",
+      "Nashik to Mumbai Railway Station Cab",
+      "Outstation Railway Transfer Nashik",
+    ],
+    image: "/images/about-banner.jpg", // Replace with "/images/railway-banner.jpg" if available in /public/images/
   },
-  path: "/cities",
+  path: "/railway-station",
 });
 
 const RailwayStationPage = () => {

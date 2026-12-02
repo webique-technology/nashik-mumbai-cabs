@@ -35,7 +35,7 @@ export const rawCabsData = [
     pricingTable: [
       {
         vehicle: "Mahindra Xylo",
-        ratePerKm: "₹14/km",
+        ratePerKm: "₹15/km",
         minKm: "250 km/day",
         driverAllowance: "₹300/day",
       },
@@ -65,9 +65,9 @@ export const rawCabsData = [
     pricingTable: [
       {
         vehicle: "Toyota Innova",
-        ratePerKm: "₹16/km",
-        minKm: "250 km/day",
-        driverAllowance: "₹300/day",
+        ratePerKm: "₹20/km",
+        minKm: "300 km/day",
+        driverAllowance: "₹500/day",
       },
     ],
   },
@@ -97,7 +97,7 @@ export const rawCabsData = [
         vehicle: "Chevrolet Tavera",
         ratePerKm: "18/km",
         minKm: "300 km/day",
-        driverAllowance: "₹300/day",
+        driverAllowance: "₹400/day",
       },
     ],
   },
@@ -125,9 +125,9 @@ export const rawCabsData = [
     pricingTable: [
       {
         vehicle: "Maruti Ertiga",
-        ratePerKm: "₹12/km",
-        minKm: "250 km/day",
-        driverAllowance: "₹300/day",
+        ratePerKm: "₹15/km",
+        minKm: "300 km/day",
+        driverAllowance: "₹400/day",
       },
     ],
   },
@@ -156,7 +156,7 @@ export const rawCabsData = [
       {
         vehicle: "Hyundai Verna",
         ratePerKm: "₹12/km",
-        minKm: "250 km/day",
+        minKm: "300 km/day",
         driverAllowance: "₹300/day",
       },
     ],
@@ -185,8 +185,8 @@ export const rawCabsData = [
     pricingTable: [
       {
         vehicle: "Swift Dzire",
-        ratePerKm: "₹11/km",
-        minKm: "250 km/day",
+        ratePerKm: "₹12/km",
+        minKm: "300 km/day",
         driverAllowance: "₹300/day",
       },
     ],
@@ -215,8 +215,8 @@ export const rawCabsData = [
     pricingTable: [
       {
         vehicle: "Hyundai Aura",
-        ratePerKm: "₹11/km",
-        minKm: "250 km/day",
+        ratePerKm: "₹12/km",
+        minKm: "300 km/day",
         driverAllowance: "₹300/day",
       },
     ],
@@ -245,8 +245,8 @@ export const rawCabsData = [
     pricingTable: [
       {
         vehicle: "Indica Vista",
-        ratePerKm: "₹10/km",
-        minKm: "200 km/day",
+        ratePerKm: "₹12/km",
+        minKm: "300 km/day",
         driverAllowance: "₹300/day",
       },
     ],

@@ -17,12 +17,20 @@ import { generatePageMetadata } from "@/lib/seo";
 
 export const metadata = generatePageMetadata({
   staticData: {
-    title: "About Us | Leading Cab / Taxi Rental Service Provider in Nashik",
+    title: "About Us | Trusted Taxi & Airport Cab Service in Nashik",
     description:
-      "Learn more about Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs, our vision, vetted professional drivers, and fleet quality standards.",
+      "Discover Nashik's trusted 24/7 cab service with 10+ years of experience. Verified drivers, sanitized sedans & SUVs for Mumbai, Pune, Shirdi & Sambhajinagar.",
+    keywords: [
+      "About Nashik Cab Service",
+      "Nashik Taxi Rental Provider",
+      "Nashik to Mumbai Airport Cab",
+      "Nashik Pune Shirdi Cab Service",
+      "Outstation Cabs in Nashik",
+      "Chh. Sambhajinagar Airport Taxi",
+    ],
     image: "/images/about-banner.jpg",
   },
-  path: "/about",
+  path: "/about-us",
 });
 
 export default function AboutPage() {

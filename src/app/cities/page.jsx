@@ -6,10 +6,27 @@ import { generatePageMetadata } from "@/lib/seo";
 
 export const metadata = generatePageMetadata({
   staticData: {
-    title: "City Transportation | Leading Cab / Taxi Service Provider in Nashik",
+    title: "Outstation & Intercity Cabs from Nashik | City Taxi Routes",
     description:
-      "Learn more about Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi, our vision, vetted professional drivers, and fleet quality standards.",
-    image: "/images/about-banner.jpg",
+      "Book one-way & round-trip outstation cabs from Nashik to Mumbai, Pune, Shirdi, Chh. Sambhajinagar, Surat & Trimbakeshwar. Affordable AC sedans & SUVs 24/7.",
+    keywords: [
+      "Outstation Cabs from Nashik",
+      "Intercity Taxi Service Nashik",
+      "Nashik to Mumbai Cab Service",
+      "Nashik to Pune Outstation Taxi",
+      "Nashik to Shirdi Cab Booking",
+      "Nashik to Chh. Sambhajinagar Taxi",
+      "Nashik to Surat Outstation Cab",
+      "One Way Cab Service Nashik",
+      "Nashik to Mumbai cab",
+      "Nashik to Pune cab",
+      "Nashik to Shirdi cab",
+      "one way cab Nashik to Mumbai",
+      "outstation cab from Nashik",
+      "round trip cab Nashik",
+      "shared cab Nashik to Mumbai",
+    ],
+    image: "/images/about-banner.jpg", // Replace with "/images/cities-banner.jpg" if available in /public/images/
   },
   path: "/cities",
 });

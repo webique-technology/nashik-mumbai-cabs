@@ -1,31 +1,81 @@
 import React from "react";
-// Ensure this path matches where your airport helper functions are defined
-import { getAirportTourBySlug } from "@/lib/airportData";
-import { DetailPage1 } from "@/components/sections/DetailPageComp";
 import Link from "next/link";
+import {
+  getAirportTourBySlug,
+  NashikAirportCabServices,
+} from "@/lib/airportData";
+import { DetailPage1 } from "@/components/sections/DetailPageComp";
 import { generatePageMetadata } from "@/lib/seo";
+
+// Optional: Pre-build all airport slug pages at build time for faster SEO & load speed
+export async function generateStaticParams() {
+  if (!Array.isArray(NashikAirportCabServices)) return [];
+  return NashikAirportCabServices.map((item) => ({
+    slug: item.slug,
+  }));
+}
 
 // 1. Dynamic SEO Metadata Generator
 export async function generateMetadata({ params }) {
-  // Await params safely
   const resolvedParams = await params;
   const slug = resolvedParams?.slug;
 
-  const airportTour = getAirportTourBySlug(slug);
+  // Fetch dynamic route data (works for both sync & async helpers)
+  const airportTour = await getAirportTourBySlug(slug);
 
   if (!airportTour) {
-    return generatePageMetadata({
-      staticData: {
-        title:
-          "Airport Route Not Found | Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
-        description: "The requested airport Cab / Taxi route could not be located.",
+    return {
+      ...generatePageMetadata({
+        staticData: {
+          title: "Airport Route Not Found | Nashik Airport Cab Service",
+          description:
+            "The requested airport taxi route could not be found. Explore our 24/7 Nashik, Mumbai, Pune, Shirdi, and Chh. Sambhajinagar airport cab services.",
+        },
+        path: `/airport/${slug || ""}`,
+      }),
+      robots: {
+        index: false,
+        follow: false,
       },
-      path: `/airport/${slug || ""}`,
-    });
+    };
   }
+
+  // Safely extract dynamic fields regardless of your data object's key names
+  const routeTitle =
+    airportTour.seoTitle ||
+    airportTour.title ||
+    airportTour.heading ||
+    "Airport Cab Service";
+
+  const routeDescription =
+    airportTour.seoDescription ||
+    airportTour.description ||
+    airportTour.shortDescription ||
+    `Book reliable 24/7 ${routeTitle} with verified drivers, transparent fares, and sanitized sedans & SUVs. On-time airport pickup and drop guaranteed.`;
+
+  const routeImage =
+    airportTour.seoImage ||
+    airportTour.bannerImage ||
+    airportTour.image ||
+    "/images/common-banner.avif";
+
+  const routeKeywords = airportTour.keywords || [
+    routeTitle,
+    `${routeTitle} Taxi`,
+    `${routeTitle} Cab Fare`,
+    "Nashik Airport Cab Service",
+    "24/7 Airport Pickup and Drop",
+    "Outstation Airport Taxi Maharashtra",
+  ];
 
   return generatePageMetadata({
     data: airportTour,
+    staticData: {
+      title: `${routeTitle} | 24/7 Airport Cab & Taxi Booking`,
+      description: routeDescription,
+      keywords: routeKeywords,
+      image: routeImage,
+    },
     path: `/airport/${slug}`,
   });
 }
@@ -35,7 +85,7 @@ export default async function AirportDetailPage({ params }) {
   const resolvedParams = await params;
   const slug = resolvedParams?.slug;
 
-  const tour = getAirportTourBySlug(slug);
+  const tour = await getAirportTourBySlug(slug);
 
   if (!tour) return <NotFoundError />;
 
@@ -52,12 +102,20 @@ function NotFoundError() {
         We {"couldn't"} find the specific airport transfer route you are looking
         for.
       </p>
-      <Link
-        href="/"
-        className="btn btn-warning px-4 py-2 fw-semibold text-dark shadow-sm"
-      >
-        Return to Homepage
-      </Link>
+      <div className="d-flex justify-content-center gap-3 flex-wrap">
+        <Link
+          href="/airport"
+          className="btn btn-warning px-4 py-2 fw-semibold text-dark shadow-sm"
+        >
+          View All Airport Routes
+        </Link>
+        <Link
+          href="/"
+          className="btn btn-outline-dark px-4 py-2 fw-semibold"
+        >
+          Return to Homepage
+        </Link>
+      </div>
     </div>
   );
 }
