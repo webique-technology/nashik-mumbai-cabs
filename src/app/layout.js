@@ -200,8 +200,9 @@ export default function RootLayout({ children }) {
     <html
       lang="en"
       className={`${inter.variable} ${poppins.variable} ${roboto.variable}`}
+      suppressHydrationWarning
     >
-      <body>
+      <body suppressHydrationWarning>
         <Navbar />
         {children}
         <DynamicFooterLinks />
