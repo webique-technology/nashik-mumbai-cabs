@@ -660,19 +660,19 @@ export const rawCabsData = [
   // },
   {
     id: "bus-02",
-    name: "35 Seater Bus on Rent in Nashik",
-    title: "35 Seater Bus on Rent in Nashik | Midi Coach Rental",
+    name: "32 Seater Ac / Non-Ac Bus on Rent in Nashik",
+    title: "32 Seater Ac / Non-Ac Bus on Rent in Nashik | Midi Coach Rental",
     routesSubtitle:
       "Optimal Group Transport for Medium Sized Pilgrim Circles and Family Tours.",
     description:
-      "Our 35-seater luxury midi-bus bridges the gap between smaller mini-vans and full-scale commercial coaches. It provides maximum interior cooling capability and ample headroom, ensuring your family or corporate tier arrives at central shrines fully refreshed.",
+      "Our 32-seater luxury midi-bus bridges the gap between smaller mini-vans and full-scale commercial coaches. It provides maximum interior cooling capability and ample headroom, ensuring your family or corporate tier arrives at central shrines fully refreshed.",
     imageSrc: "/images/bus-25-seater.png",
     providerFallback: "Nashik Tour Coaches",
     notes:
-      "35 Seater Bus Hire Nashik, Midi Commercial Bus Booking, Medium Family Tour Coach, Affordable Nashik Shani Shingnapur Bus.",
+      "32 Seater Bus Hire Nashik, Midi Commercial Bus Booking, Medium Family Tour Coach, Affordable Nashik Shani Shingnapur Bus.",
     category: "Bus",
     features: [
-      "35 Premium Pushback Seats",
+      "32 Premium Pushback Seats",
       "Hi-Cool Air Conditioning",
       "Integrated LCD Entertainment Systems",
       "Individual Reading Lights",
@@ -680,28 +680,34 @@ export const rawCabsData = [
     ],
     pricingTable: [
       {
-        vehicle: "35 Seater Luxury Bus",
-        ratePerKm: "AC: ₹60/km | Non-AC: ₹42/km",
+        vehicle: "32 Seater AC Bus",
+        ratePerKm: "₹60/km",
         minKm: "300 km/day",
-        driverAllowance: "₹500/day",
+        driverAllowance: "₹300/day",
+      },
+      {
+        vehicle: "32 Seater Non-Ac Bus",
+        ratePerKm: "₹48/km",
+        minKm: "300 km/day",
+        driverAllowance: "₹300/day",
       },
     ],
   },
   {
     id: "bus-03",
-    name: "40 Seater Bus on Rent in Nashik",
-    title: "40 Seater Bus on Rent in Nashik | Luxury Passenger Bus",
+    name: "35 Seater Ac / Non-Ac Bus on Rent in Nashik",
+    title: "35 Seater Ac / Non-Ac Bus on Rent in Nashik | Luxury Passenger Bus",
     routesSubtitle:
       "Spacious Multi-Row Seating Configurations for Marriage Events and Regional Transfers.",
     description:
-      "Streamline transportation logistics for marriage functions or large family pilgrimage packages. Built on an advanced commercial chassis with customized shock suspensions, this 32-seater keeps medium-to-large circles traveling together safely and comfortably.",
+      "Streamline transportation logistics for marriage functions or large family pilgrimage packages. Built on an advanced commercial chassis with customized shock suspensions, this 35-seater keeps medium-to-large circles traveling together safely and comfortably.",
     imageSrc: "/images/bus-32-seater.png",
     providerFallback: "Nashik Tour Coaches",
     notes:
-      "40 Seater Coach Booking Nashik, Marriage Fleet Logistics Maharashtra, 40 Seat AC Bus Rental, Nashik to Pune Group Bus.",
+      "35 Seater Coach Booking Nashik, Marriage Fleet Logistics Maharashtra, 35 Seat AC Bus Rental, Nashik to Pune Group Bus.",
     category: "Bus",
     features: [
-      "40 Ergonomic Reclining Seats",
+      "35 Ergonomic Reclining Seats",
       "Plush Wide Center Aisles",
       "Premium Bass Audio System",
       "Advanced Air Braking Systems",
@@ -709,17 +715,24 @@ export const rawCabsData = [
     ],
     pricingTable: [
       {
-        vehicle: "40 Seater Luxury Bus",
-        ratePerKm: "AC: ₹63/km | Non-AC: ₹45/km",
+        vehicle: "35 Seater Ac Bus",
+        ratePerKm: "₹75/km",
         minKm: "300 km/day",
-        driverAllowance: "₹500/day",
+        driverAllowance: "₹300/day",
+      },
+      {
+        vehicle: "35 Seater Non-Ac Bus",
+        ratePerKm: "₹55/km",
+        minKm: "300 km/day",
+        driverAllowance: "₹300/day",
       },
     ],
   },
   {
     id: "bus-04",
-    name: "42 Seater Bus on Rent in Nashik",
-    title: "42 Seater Bus on Rent in Nashik | Mid-Large Luxury Coach",
+    name: "45 Seater Ac / Non-Ac  Bus on Rent in Nashik",
+    title:
+      "45 Seater Ac / Non-Ac Bus on Rent in Nashik | Mid-Large Luxury Coach",
     routesSubtitle:
       "Heavy Duty Outstation Inter-City Commutes for Academic Tours and Corporate Retreats.",
     description:
@@ -727,10 +740,10 @@ export const rawCabsData = [
     imageSrc: "/images/bus-35-seater.jpg",
     providerFallback: "Nashik Tour Coaches",
     notes:
-      "42 Seater Bus Rental Nashik, Corporate Outstation Coach Hire, Academic Tour Transport Nashik, Heavy Duty Passenger Bus.",
+      "45 Seater Bus Rental Nashik, Corporate Outstation Coach Hire, Academic Tour Transport Nashik, Heavy Duty Passenger Bus.",
     category: "Bus",
     features: [
-      "42 Luxury Recliners",
+      "45 Luxury Recliners",
       "Panoramic Visual Glass Profiles",
       "Under-Floor Large Luggage Holds",
       "Digital Cockpit GPS System",
@@ -738,17 +751,24 @@ export const rawCabsData = [
     ],
     pricingTable: [
       {
-        vehicle: "42 Seater Luxury Bus",
-        ratePerKm: "AC: ₹63/km",
+        vehicle: "45 Seater Ac Bus",
+        ratePerKm: "₹95/km",
         minKm: "300 km/day",
-        driverAllowance: "₹500/day",
+        driverAllowance: "₹300/day",
+      },
+      {
+        vehicle: "45 Seater Non-Ac Bus",
+        ratePerKm: "₹60/km",
+        minKm: "300 km/day",
+        driverAllowance: "₹300/day",
       },
     ],
   },
   {
     id: "bus-05",
-    name: "50 Seater Bus on Rent in Nashik",
-    title: "50 Seater Bus on Rent in Nashik | Premium Commercial Coach",
+    name: "49 Seater Ac / Non-Ac Bus on Rent in Nashik",
+    title:
+      "49 Seater Ac / Non-Ac Bus on Rent in Nashik | Premium Commercial Coach",
     routesSubtitle:
       "High-Capacity Executive Coaches for Large Scale Events and Holiday Itineraries.",
     description:
@@ -756,10 +776,10 @@ export const rawCabsData = [
     imageSrc: "/images/bus-45-seater.png",
     providerFallback: "Nashik Tour Coaches",
     notes:
-      "50 Seater Bus Hire Nashik, Large Scale Event Fleet Logistics, High Capacity Pilgrimage Transport, Premium AC Coach Rental.",
+      "49 Seater Bus Hire Nashik, Large Scale Event Fleet Logistics, High Capacity Pilgrimage Transport, Premium AC Coach Rental.",
     category: "Bus",
     features: [
-      "50 Reclining Passenger Seats",
+      "49 Reclining Passenger Seats",
       "Dual Zone Climate Controllers",
       "Pneumatic Automatic Sliding Doors",
       "Heavy Trunk Cargo Layouts",
@@ -767,99 +787,85 @@ export const rawCabsData = [
     ],
     pricingTable: [
       {
-        vehicle: "50 Seater Premium Coach",
-        ratePerKm: "AC: ₹70/km | Non-AC: ₹52/km",
+        vehicle: "49 Seater Ac Coach",
+        ratePerKm: "₹110/km",
         minKm: "300 km/day",
-        driverAllowance: "₹600/day",
+        driverAllowance: "₹300/day",
+      },
+      {
+        vehicle: "49 Seater Non-Ac Coach",
+        ratePerKm: "₹65/km",
+        minKm: "300 km/day",
+        driverAllowance: "₹300/day",
       },
     ],
   },
-  // {
-  //   id: "bus-06",
-  //   name: "50-Seater Bus on Rent in Nashik",
-  //   title: "50-Seater Bus on Rent in Nashik | Maxi Coach Fleet",
-  //   routesSubtitle:
-  //     "Our Largest Passenger Bus Layout Structured for Grand Logistics and Massive Group Travel.",
-  //   description:
-  //     "The ultimate solution for high-capacity transportation rules. Engineered explicitly to keep large groups unified on extended outstation journeys, this bus guarantees high structural stability and an easier, smooth highway cruise over multiple hours.",
-  //   imageSrc: "/images/bus-50-seater.png",
-  //   providerFallback: "Nashik Tour Coaches",
-  //   notes:
-  //     "50 Seater Bus Rental Nashik, Maximum Capacity Tour Coach, Large Wedding Guest Transport, Nashik to Mumbai 50 Seat Bus.",
-  //   category: "Bus",
-  //   features: [
-  //     "50 Full-Comfort Passenger Layouts",
-  //     "Extended Wheelbase Highway Stability",
-  //     "High-Volume Belly Cargo Shells",
-  //     "Individual Overhead AC Vents",
-  //     "Integrated Charging Points",
-  //   ],
-  //   pricingTable: [
-  //     {
-  //       vehicle: "50 Seater Maxi Coach",
-  //       ratePerKm: "₹40/km",
-  //       minKm: "300 km/day",
-  //       driverAllowance: "₹600/day",
-  //     },
-  //   ],
-  // },
   {
-    id: "bus-07",
-    name: "Non-AC Bus (49 Seater)",
-    title: "Non-AC Bus (49 Seater)",
+    id: "bus-06",
+    slug: "sleeper-coach-bus", // Keep or remove depending on whether your other bus objects include a slug key
+    name: "Sleeper Ac / Non-Ac Coach Bus",
+    title: "Sleeper Ac / Non-Ac Coach Bus",
     routesSubtitle:
-      "Compact Passenger Form Factors for Swift Local Sightseeing and Urban Transfers.",
+      "Overnight & Long-Distance Luxury Sleeper Bus Services for Pilgrimages, Weddings & Group Tours across Maharashtra.",
     description:
-      "The ideal modern minibus choice combining great fuel parameters with excellent urban maneuverability. Perfect for navigating congested temple town crossroads or managing immediate point-to-point train station transfers safely.",
-    imageSrc: "/images/mini-bus.png",
-    providerFallback: "Nashik Tour Coaches",
+      "Built for comfortable overnight journeys and multi-day outstation group travel across Nashik, Mumbai, Pune, Shirdi, Chh. Sambhajinagar, and Goa. Our Sleeper Coach Bus features cushioned full-length lower and upper sleeper berths, privacy curtains, reading lamps, charging ports, air-suspension ride quality, and spacious undercarriage luggage bays for hassle-free group transit.",
+    imageSrc: "/images/sleeper-coach-bus.webp",
+    providerFallback:
+      "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
     notes:
-      "Non-AC Bus (49 Seater) Rental Nashik, Local Sightseeing Non-AC Bus (49 Seater) Hire, Cheap Non-AC Bus (49 Seater) Booking, Station Drop Non-AC Bus (49 Seater).",
+      "Sleeper Coach Bus Rental in Nashik, AC & Non-AC Sleeper Bus Hire for Outstation Tours, Overnight Pilgrimage & Wedding Sleeper Bus Booking Maharashtra.",
     category: "Bus",
     features: [
-      "15-21 Compact Passenger Capacities",
-      "Urban Crossroad Maneuverability",
-      "Low Ground Clearance Step Entry",
-      "Sleek Aerodynamic Outer Shell",
+      "30-36 Full-Length Sleeper Berths",
+      "Air Suspension for Smooth Overnight Travel",
+      "Privacy Curtains, Reading Lamps & Charging Ports",
+      "Large Undercarriage Luggage Compartment",
+      "Experienced Long-Distance Highway Crew",
     ],
     pricingTable: [
       {
-        vehicle: "Premium Local Mini Bus",
-        ratePerKm: "Non-AC: ₹52/km",
+        vehicle: "AC Sleeper Coach Bus",
+        ratePerKm: "₹110/km",
+        minKm: "250 km/day",
+        driverAllowance: "₹400/day",
+      },
+      {
+        vehicle: "Non-AC Sleeper Coach Bus",
+        ratePerKm: "₹80/km",
         minKm: "250 km/day",
         driverAllowance: "₹400/day",
       },
     ],
   },
-  {
-    id: "bus-08",
-    name: "Ac bus booking in Nashik",
-    title: "AC Bus Booking in Nashik | Online Luxury Coach Rentals",
-    routesSubtitle:
-      "Instant Premium AC Coach Deployments with Fixed Outstation Rate Cards.",
-    description:
-      "Secure immediate air-conditioned commercial coach placements via our online booking engine. Avoid hot travel seasons entirely with automated interior climate cooling arrays and professional heavy vehicle operations.",
-    imageSrc: "/images/hire-bus.jpg",
-    providerFallback: "Nashik Tour Coaches",
-    notes:
-      "Online AC Bus Booking Nashik, Hire Luxury AC Coaches, Fixed Tariff Bus Rental, Air Conditioned Group Transit Maharashtra.",
-    category: "Bus",
-    features: [
-      "Advanced Climate Control Filtering",
-      "Guaranteed Air Conditioned Cleanliness",
-      "Punctual Terminal Placements",
-      "Vetted Heavy Route Highway Captains",
-      "Transparent Pricing Matrices",
-    ],
-    pricingTable: [
-      {
-        vehicle: "Luxury AC Tour Bus",
-        ratePerKm: "AC: ₹70/km",
-        minKm: "300 km/day",
-        driverAllowance: "₹600/day",
-      },
-    ],
-  },
+  // {
+  //   id: "bus-08",
+  //   name: "Ac bus booking in Nashik",
+  //   title: "AC Bus Booking in Nashik | Online Luxury Coach Rentals",
+  //   routesSubtitle:
+  //     "Instant Premium AC Coach Deployments with Fixed Outstation Rate Cards.",
+  //   description:
+  //     "Secure immediate air-conditioned commercial coach placements via our online booking engine. Avoid hot travel seasons entirely with automated interior climate cooling arrays and professional heavy vehicle operations.",
+  //   imageSrc: "/images/hire-bus.jpg",
+  //   providerFallback: "Nashik Tour Coaches",
+  //   notes:
+  //     "Online AC Bus Booking Nashik, Hire Luxury AC Coaches, Fixed Tariff Bus Rental, Air Conditioned Group Transit Maharashtra.",
+  //   category: "Bus",
+  //   features: [
+  //     "Advanced Climate Control Filtering",
+  //     "Guaranteed Air Conditioned Cleanliness",
+  //     "Punctual Terminal Placements",
+  //     "Vetted Heavy Route Highway Captains",
+  //     "Transparent Pricing Matrices",
+  //   ],
+  //   pricingTable: [
+  //     {
+  //       vehicle: "Luxury AC Tour Bus",
+  //       ratePerKm: "AC: ₹70/km",
+  //       minKm: "300 km/day",
+  //       driverAllowance: "₹600/day",
+  //     },
+  //   ],
+  // },
 ];
 
 export const CabsData = rawCabsData.map((cab) => ({

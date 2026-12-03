@@ -161,6 +161,15 @@ export const BookingForm = ({
 
   const isAirportPage = pathname?.includes("/airport");
 
+  // Show BusType only on /bus routes, excluding tempo / tempo-traveller / traveller slugs
+  const lowerPath = pathname?.toLowerCase() || "";
+  const isBusRoute = lowerPath.includes("/bus");
+  const isTravellerRoute =
+    lowerPath.includes("tempo") ||
+    lowerPath.includes("tempo-traveller") ||
+    lowerPath.includes("traveller");
+  const showBusType = isBusRoute && !isTravellerRoute;
+
   const tourTypeOptions = [
     { tourType: "Outstation" },
     { tourType: "One Way" },
@@ -169,9 +178,12 @@ export const BookingForm = ({
     { tourType: "Local" },
   ];
 
+  const BusTypeOptions = [{ BusType: "Ac Bus" }, { BusType: "Non-Ac Bus" }];
+
   const [formData, setFormData] = useState({
     CabType: defaultCab,
     tourType: "",
+    BusType: "",
     pickupAddress: "",
     dropAddress: "",
     pickupDate: "",
@@ -205,10 +217,13 @@ export const BookingForm = ({
   const handleSubmit = (e) => {
     e.preventDefault();
 
-    // Dynamically include both Cab Type and Tour Type if present
+    // Dynamically include Cab Type, Tour Type, and Bus Type if present
     const serviceLines = [
       formData.CabType ? `*Cab / Vehicle Type:* ${formData.CabType}` : null,
       formData.tourType ? `*Tour Type:* ${formData.tourType}` : null,
+      showBusType && formData.BusType
+        ? `*Bus Type:* ${formData.BusType}`
+        : null,
     ]
       .filter(Boolean)
       .join("\n");
@@ -242,6 +257,7 @@ export const BookingForm = ({
     setFormData({
       CabType: defaultCab,
       tourType: "",
+      BusType: "",
       pickupAddress: "",
       dropAddress: "",
       pickupDate: "",
@@ -323,21 +339,44 @@ export const BookingForm = ({
           </Form.Select>
         </Form.Group>
 
-        <Form.Group className="mb-3">
-          <Form.Select
-            name="tourType"
-            value={formData.tourType}
-            onChange={handleChange}
-            className="form-select form-input-field custom-select"
-          >
-            <option value="">Choose Tour Type</option>
-            {tourTypeOptions.map((tour, index) => (
-              <option key={index} value={tour.tourType}>
-                {tour.tourType}
-              </option>
-            ))}
-          </Form.Select>
-        </Form.Group>
+        <div className="row g-3 mb-3">
+          <div className={showBusType ? "col-12 col-sm-6" : "col-12"}>
+            <Form.Group className="">
+              <Form.Select
+                name="tourType"
+                value={formData.tourType}
+                onChange={handleChange}
+                className="form-select form-input-field custom-select"
+              >
+                <option value="">Choose Tour Type</option>
+                {tourTypeOptions.map((tour, index) => (
+                  <option key={index} value={tour.tourType}>
+                    {tour.tourType}
+                  </option>
+                ))}
+              </Form.Select>
+            </Form.Group>
+          </div>
+          {showBusType && (
+            <div className="col-12 col-sm-6">
+              <Form.Group className="">
+                <Form.Select
+                  name="BusType"
+                  value={formData.BusType}
+                  onChange={handleChange}
+                  className="form-select form-input-field custom-select"
+                >
+                  <option value="">Choose Ac / Non-Ac</option>
+                  {BusTypeOptions.map((bus, index) => (
+                    <option key={index} value={bus.BusType}>
+                      {bus.BusType}
+                    </option>
+                  ))}
+                </Form.Select>
+              </Form.Group>
+            </div>
+          )}
+        </div>
 
         <div className="row g-3 mb-3">
           <div className="col-12 col-sm-6">
