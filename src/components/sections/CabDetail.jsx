@@ -137,7 +137,9 @@ const CabDetail = ({ cab }) => {
                           <td className="highlight-text text-base highlight-text-primary fw-semibold">
                             {row.ratePerKm}
                           </td>
-                          <td className="text-secondary text-base">{row.minKm}</td>
+                          <td className="text-secondary text-base">
+                            {row.minKm}
+                          </td>
                           <td className="text-secondary text-base">
                             {row.driverAllowance}
                           </td>
@@ -213,7 +215,7 @@ const CabDetail = ({ cab }) => {
               </div>
 
               {/* Dynamic Interactive Booking Form */}
-              <BookingForm btnClass="w-100 py-2.5" defaultCab={cab.name}/>
+              <BookingForm btnClass="w-100 py-2.5" defaultCab={cab.name} />
 
               {/* Call and WhatsApp Action Row Elements */}
               <Row className="g-3 mt-1">

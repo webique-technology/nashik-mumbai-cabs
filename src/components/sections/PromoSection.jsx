@@ -202,7 +202,7 @@ const AppDownloadBanner = ({
               delay={0.1}
             > */}
               <div className="download-buttons-group d-flex flex-wrap gap-3">
-              <Link href={iosLink} passHref target="_blank">
+              <Link href={iosLink} passHref target="_self">
                 <div className="btn btn-ios d-inline-flex align-items-center gap-2 fw-semibold text-white">
                   <PhoneCall />
                   Contact Us

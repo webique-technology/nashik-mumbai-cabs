@@ -105,7 +105,6 @@ const Footer = () => {
                   {" "}
                   <Link
                     href="/"
-                    target="_blank"
                     className="footer-link d-block mb-1 py-1"
                   >
                     Home
@@ -115,7 +114,6 @@ const Footer = () => {
                   {" "}
                   <Link
                     href="/about-us"
-                    target="_blank"
                     className="footer-link d-block mb-1 py-1"
                   >
                     About
@@ -125,7 +123,6 @@ const Footer = () => {
                   {" "}
                   <Link
                     href="/contact-us"
-                    target="_blank"
                     className="footer-link d-block mb-1 py-1"
                   >
                     Contact
@@ -135,7 +132,6 @@ const Footer = () => {
                   {" "}
                   <Link
                     href="/privacy-policy"
-                    target="_blank"
                     className="footer-link d-block mb-1 py-1"
                   >
                     Privacy Policy
@@ -145,7 +141,6 @@ const Footer = () => {
                   {" "}
                   <Link
                     href="/terms-conditions"
-                    target="_blank"
                     className="footer-link d-block mb-1 py-1"
                   >
                     Terms & Conditions
@@ -159,12 +154,11 @@ const Footer = () => {
               <h3 className="footer-heading">Other Services</h3>
               <ul className="services-link list-unstyled">
                 {/* <li className='mb-2 p-0'>
-                                <Link href="/Cab-packages" target='_blank' className='footer-link d-block mb-1 py-1'>Cab Packages</Link>
+                                <Link href="/Cab-packages" className='footer-link d-block mb-1 py-1'>Cab Packages</Link>
                             </li> */}
                 <li className="mb-2 p-0">
                   <Link
                     href="/cities"
-                    target="_blank"
                     className="footer-link d-block mb-1 py-1"
                   >
                     Cities
@@ -173,7 +167,6 @@ const Footer = () => {
                 <li className="mb-2 p-0">
                   <Link
                     href="/airport"
-                    target="_blank"
                     className="footer-link d-block mb-1 py-1"
                   >
                     Airport
@@ -182,7 +175,6 @@ const Footer = () => {
                 <li className="mb-2 p-0">
                   <Link
                     href="/cabs"
-                    target="_blank"
                     className="footer-link d-block mb-1 py-1"
                   >
                     Cabs
@@ -191,7 +183,6 @@ const Footer = () => {
                 <li className="mb-2 p-0">
                   <Link
                     href="/railway-station"
-                    target="_blank"
                     className="footer-link d-block mb-1 py-1"
                   >
                     Railway Station
@@ -200,7 +191,6 @@ const Footer = () => {
                 <li className="mb-2 p-0">
                   <Link
                     href="/bus"
-                    target="_blank"
                     className="footer-link d-block mb-1 py-1"
                   >
                     Bus
@@ -220,7 +210,7 @@ const Footer = () => {
                       className="me-2 mt-1 icon flex-shrink-0"
                     />
                     <Link
-                      href="https://maps.app.goo.gl/dr8vJdnkumcJhJ5D7"
+                      href="https://maps.app.goo.gl/fn9nMzEKT1Nz2rjM7"
                       target="_blank"
                       className="footer-link d-block"
                     >
@@ -260,7 +250,6 @@ const Footer = () => {
               {/* <div className="d-flex mb-3 mb-md-0 flex-wrap align-items-center gap-2 justify-content-start">
                             <Link
                                 href={"https://share.google/aNNTiYPnbUpJd4oaT"}
-                                target="_blank"
                                 rel="noopener noreferrer"
                                 className="play-style-btn p-1 px-2 d-flex gap-2 align-items-center flex-row transition-hover"
                             >
@@ -277,7 +266,6 @@ const Footer = () => {
                             </Link>
                             <Link
                                 href={"https://www.tripadvisor.in/"}
-                                target="_blank"
                                 rel="noopener noreferrer"
                                 className="play-style-btn p-1 px-2 d-flex gap-2 align-items-center flex-row transition-hover"
                             // style={{ height: "45px" }} // Identical explicit height
@@ -295,7 +283,6 @@ const Footer = () => {
                             </Link>
                             <Link
                                 href={"https://www.justdial.com/"}
-                                target="_blank"
                                 rel="noopener noreferrer"
                                 className="play-style-btn p-1 px-2 d-flex gap-2 align-items-center flex-row transition-hover"
                             // style={{ height: "45px" }} // Identical explicit height

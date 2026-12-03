@@ -123,7 +123,7 @@ const HeroHeader = () => {
                       >
                         <LinkPillBtn
                           btnText={item.btnText}
-                          target={item.id === 1 ? "_self" : "_blank"}
+                          target={item.id === 1 ? "_self" : "_self"}
                           href={item.href}
                         />
                       </div>

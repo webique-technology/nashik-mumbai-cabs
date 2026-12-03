@@ -12,7 +12,6 @@ const DestinationCard = ({ image, count, title, slugPath, description }) => {
     // Replaced dynamic string interpolations with automated precise slugs
     <Link
       href={slugPath}
-      target="_blank"
       className="text-decoration-none h-100"
     >
       <div className="destination-card d-flex align-items-center bg-white shadow-sm overflow-hidden h-100">

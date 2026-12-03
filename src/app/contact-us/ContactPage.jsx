@@ -225,7 +225,7 @@ export default function ContactPageComp() {
                   <div className="info-meta">
                     <h4 className="info-title fw-semibold mb-2">Our Office</h4>
                     <Link
-                      href="https://maps.app.goo.gl/dr8vJdnkumcJhJ5D7"
+                      href="https://maps.app.goo.gl/fn9nMzEKT1Nz2rjM7"
                       target="_blank"
                       className="info-anchor-link fw-semibold text-decoration-none"
                     >

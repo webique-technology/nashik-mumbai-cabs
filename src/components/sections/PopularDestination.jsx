@@ -63,7 +63,6 @@ const PopularDestinations = ({
               <span className="footer-promo-text text-muted">{footerText}</span>
               <Link
                 href="/cities"
-                target="_blank"
                 className="btn btn-view-all d-flex align-items-center gap-2 px-4 py-2 border-0"
               >
                 {buttonText} <span>&rarr;</span>

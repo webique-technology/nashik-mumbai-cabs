@@ -65,7 +65,7 @@ const NavSidebar = ({ setIsMenuOpen }) => {
                 <MapPin size={18} className="me-2 mt-1 icon" />
                 <div className="d-flex w-100">
                   <a
-                    href="https://maps.app.goo.gl/SgWUvNo8fQQ3uv7y6"
+                    href="https://maps.app.goo.gl/fn9nMzEKT1Nz2rjM7"
                     target="_blank"
                   >
                     <span className="poppins small-base">
