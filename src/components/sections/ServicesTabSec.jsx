@@ -16,9 +16,9 @@ const ServiceTabsSection = ({
 }) => {
   // 1. Define custom tab lists for each layout context
   const tabConfigurations = {
-    cabs: ["Sedan", "SUV"],
+    cabs: ["Sedan", "Prime Sedan", "SUV"],
     bus: ["Tempo Traveller", "Bus"],
-    home: ["Sedan", "SUV", "Tempo Traveller", "Bus"],
+    home: ["Sedan", "Prime Sedan", "SUV", "Tempo Traveller", "Bus"],
   };
 
   // 2. Get target tabs based on the 'page' prop, fallback to home list if mismatched

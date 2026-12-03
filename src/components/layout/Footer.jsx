@@ -131,6 +131,26 @@ const Footer = () => {
                     Contact
                   </Link>{" "}
                 </li>
+                <li>
+                  {" "}
+                  <Link
+                    href="/privacy-policy"
+                    target="_blank"
+                    className="footer-link d-block mb-1 py-1"
+                  >
+                    Privacy Policy
+                  </Link>{" "}
+                </li>
+                <li>
+                  {" "}
+                  <Link
+                    href="/terms-conditions"
+                    target="_blank"
+                    className="footer-link d-block mb-1 py-1"
+                  >
+                    Terms & Conditions
+                  </Link>{" "}
+                </li>
               </ul>
             </Col>
 

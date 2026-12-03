@@ -13,31 +13,32 @@ export const slugify = (text = "") => {
 export const rawCabsData = [
   {
     id: "cab-01",
-    name: "Mahindra Xylo",
-    title: "Xylo / Scorpio",
+    slug: "toyota-rumion", // Keep or remove depending on whether your other objects in CabsData include a slug key
+    name: "Toyota Rumion",
+    title: "Toyota Rumion",
     routesSubtitle:
-      "Premium Cab / Taxi Rental Services between Nashik, Mumbai, Pune, Shani Shingnapur, Manmad, Trimbakeshwar, and Nashik Airport.",
+      "Spacious & Reliable 7-Seater SUV / MPV Cab Services across Nashik, Mumbai, Pune, Shirdi, Trimbakeshwar, and Chh. Sambhajinagar.",
     description:
-      "We provide Budget Mahindra Xylo/Scorpio Cab rentals ensuring premium comfort and spacious legroom. Highly ideal for family packages, outstation tours, and business transit, our vehicles come fully equipped with modern amenities. Get clean Cabs / Taxi accompanied by our highly experienced local drivers-cum-guides.",
-    imageSrc: "/images/mahindra-xylo.avif",
+      "Travel comfortably with your family or group in the Toyota Rumion, a modern 7-seater SUV/MPV engineered for smooth outstation highway journeys and stress-free airport transfers. Featuring plush 3-row seating, dedicated roof-mounted rear AC vents, a refined engine, and flexible luggage space, every Rumion is sanitized and driven by our experienced local drivers.",
+    imageSrc: "/images/toyota-rumion.webp",
     providerFallback:
       "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
     notes:
-      "Mahindra Xylo/Scorpio Online Booking, Luxury Car Hire for Family Tours, Outstation Online Cab Booking all over Maharashtra, Best Economical Car Rental Services.",
+      "Toyota Rumion 7-Seater SUV Hire, Nashik to Mumbai Airport Rumion Cab, Family Outstation MPV Booking in Maharashtra, Comfortable 7-Seater Taxi for Shirdi & Trimbakeshwar Tours.",
     category: "SUV",
     features: [
       "6-7 Passengers",
-      "Spacious Legroom",
-      "Carrier Available",
-      "Dual AC",
-      "Music System",
+      "Roof-Mounted Rear AC Vents",
+      "Spacious 3-Row Seating",
+      "Flexible Luggage & Carrier Option",
+      "Touchscreen Infotainment & Music System",
     ],
     pricingTable: [
       {
-        vehicle: "Mahindra Xylo",
+        vehicle: "Toyota Rumion",
         ratePerKm: "₹15/km",
-        minKm: "250 km/day",
-        driverAllowance: "₹300/day",
+        minKm: "300 km/day",
+        driverAllowance: "₹400/day",
       },
     ],
   },
@@ -49,7 +50,7 @@ export const rawCabsData = [
       "Premium Cab / Taxi Rental Services between Nashik, Mumbai, Pune, Shani Shingnapur, Manmad, Trimbakeshwar, and Nashik Airport.",
     description:
       "Experience premium class travel with our spotless Toyota Innova fleet. Recognized across Maharashtra for elite comfort and unmatched highway safety, it is the top choice for long-distance outstation journeys, corporate transits, and multicity holiday itineraries.",
-    imageSrc: "/images/toyota-innova.avif",
+    imageSrc: "/images/innova-base.webp",
     providerFallback:
       "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
     notes:
@@ -65,39 +66,40 @@ export const rawCabsData = [
     pricingTable: [
       {
         vehicle: "Toyota Innova",
-        ratePerKm: "₹20/km",
+        ratePerKm: "₹18/km",
         minKm: "300 km/day",
-        driverAllowance: "₹500/day",
+        driverAllowance: "₹400/day",
       },
     ],
   },
   {
     id: "cab-03",
-    name: "Chevrolet Tavera / Enjoy",
-    title: "Chevrolet Tavera / Enjoy",
+    slug: "toyota-innova-crysta", // Keep or remove depending on whether your other objects in CabsData include a slug key
+    name: "Innova Crysta",
+    title: "Innova Crysta",
     routesSubtitle:
-      "Affordable Multi-Utility Vehicle Rental Services across Maharashtra.",
+      "Luxury 7 & 8-Seater MUV / SUV for Executive Outstation Trips, Airport Transfers & Family Tours across Maharashtra.",
     description:
-      "Perfect for larger families and pilgrimage groups looking for budget-friendly alternatives without compromising structural seating space. Our Chevrolet fleet handles rough routes effortlessly, delivering a reliable commute to central tourist locations.",
-    imageSrc: "/images/chevrolet-tavera-enjoy.avif",
+      "The gold standard for long-distance comfort and corporate travel across Nashik, Mumbai, Pune, Shirdi, and Chh. Sambhajinagar. Powered by a refined 2.4L diesel engine with plush captain or bench seating, dedicated rear AC vents across all three rows, and superior highway suspension, the Toyota Innova Crysta guarantees a fatigue-free journey for families, VIP guests, and pilgrimage groups.",
+    imageSrc: "/images/innova-crysta.webp",
     providerFallback:
       "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
     notes:
-      "Budget Multi-Utility Vehicle Booking, Chevrolet Tavera Rental for Pilgrimages, Large Group Cab Booking, Economical Outstation Cab.",
+      "Toyota Innova Crysta 7-Seater Hire, Luxury SUV Cab in Nashik, Nashik to Mumbai Airport Innova Crysta Taxi, Corporate & VIP Outstation Cab Booking, Shirdi & Maharashtra Family Tour MUV.",
     category: "SUV",
     features: [
-      "8-9 Passengers",
-      "Deep Cabin Space",
-      "Robust Suspension",
-      "Powerful AC Grid",
-      "Pilgrimage Optimized",
+      "7-8 Passengers (Captain / Bench)",
+      "All-Row Rear AC Vents",
+      "Plush Reclining Seats",
+      "300L Expandable Luggage Space",
+      "Superior Highway Comfort",
     ],
     pricingTable: [
       {
-        vehicle: "Chevrolet Tavera",
-        ratePerKm: "18/km",
+        vehicle: "Toyota Innova Crysta",
+        ratePerKm: "₹20/km",
         minKm: "300 km/day",
-        driverAllowance: "₹400/day",
+        driverAllowance: "₹500/day",
       },
     ],
   },
@@ -144,7 +146,7 @@ export const rawCabsData = [
       "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
     notes:
       "Hyundai Verna Sedan Booking, Premium Luxury Cab Rental, Outstation Executive Sedan Cab, Local Corporate Tour Packages.",
-    category: "Sedan",
+    category: "Prime Sedan",
     features: [
       "4 Passengers",
       "Executive Styling",
@@ -155,9 +157,9 @@ export const rawCabsData = [
     pricingTable: [
       {
         vehicle: "Hyundai Verna",
-        ratePerKm: "₹12/km",
+        ratePerKm: "₹17/km",
         minKm: "300 km/day",
-        driverAllowance: "₹300/day",
+        driverAllowance: "₹500/day",
       },
     ],
   },
@@ -185,9 +187,9 @@ export const rawCabsData = [
     pricingTable: [
       {
         vehicle: "Swift Dzire",
-        ratePerKm: "₹12/km",
+        ratePerKm: "₹13/km",
         minKm: "300 km/day",
-        driverAllowance: "₹300/day",
+        driverAllowance: "₹400/day",
       },
     ],
   },
@@ -215,67 +217,70 @@ export const rawCabsData = [
     pricingTable: [
       {
         vehicle: "Hyundai Aura",
-        ratePerKm: "₹12/km",
+        ratePerKm: "₹13/km",
         minKm: "300 km/day",
-        driverAllowance: "₹300/day",
+        driverAllowance: "₹400/day",
       },
     ],
   },
   {
     id: "cab-08",
-    name: "Indica Vista",
-    title: "Indica Vista",
+    slug: "toyota-etios", // Keep or remove depending on whether your other items in CabsData include a slug key
+    name: "Toyota Etios",
+    title: "Toyota Etios",
     routesSubtitle:
-      "Pocket-Friendly Compact Hatchback for Daily Point-to-Point Runs.",
+      "Spacious & Dependable 4-Seater Sedan for Smooth Highway and Airport Transfers.",
     description:
-      "The ultimate compact travel option optimized for city navigation and short-distance outstation runs. An exceptionally priced solution offering complete maneuverability for tight schedules.",
-    imageSrc: "/images/indica-vista.jpg",
+      "Renowned for Toyota’s signature reliability, generous legroom, and a massive 595-liter boot, the Toyota Etios is built for effortless outstation journeys and punctual airport drops across Nashik, Mumbai, Pune, and Shirdi. Enjoy a stable, fatigue-free ride with strong cabin cooling and ample luggage space for family or corporate travel.",
+    imageSrc: "/images/toyota-etios.webp",
     providerFallback:
       "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
     notes:
-      "Indica Vista Hatchback Hire, Cheapest Local Car Booking, Small Family Tour Cab, Short Distance Economical Ride.",
+      "Toyota Etios Sedan Hire, Nashik to Mumbai Airport Etios Cab, Comfortable Outstation Sedan Booking, Spacious Boot Space Taxi, 4-Seater Family & Corporate Cab.",
     category: "Sedan",
     features: [
       "4 Passengers",
-      "Pocket Friendly",
-      "City Driving Optimization",
-      "Air Conditioning",
-      "Maneuverable Footprint",
+      "595L Large Boot Space",
+      "Dual-Vent Air Conditioning",
+      "Spacious Rear Legroom",
+      "Highway Stability & Comfort",
     ],
     pricingTable: [
       {
-        vehicle: "Indica Vista",
-        ratePerKm: "₹12/km",
+        vehicle: "Toyota Etios",
+        ratePerKm: "₹13/km",
         minKm: "300 km/day",
-        driverAllowance: "₹300/day",
+        driverAllowance: "₹400/day",
       },
     ],
   },
+  // tempo traveller
   {
     id: "cab-09",
-    name: "Tempo Traveller 13 Seater",
-    title: "13 Seater Tempo Traveller",
+    slug: "9-seater-winger", // Keep or remove depending on whether your other objects in CabsData include a slug key
+    name: "9 Seater Winger",
+    title: "9 Seater Tata Winger",
     routesSubtitle:
-      "Luxury Group Mini-Bus Services for Pilgrimages and Family Outings.",
+      "Luxury 9-Seater Executive Van for Small Group Tours, Corporate Travel & Airport Transfers across Maharashtra.",
     description:
-      "Travel together with your family without crowding. Our premium 13-seater Tempo Traveller offers pushback luxury seating, powerful dual air conditioning, and deep luggage hold areas for high-end comfort during religious tours.",
-    imageSrc: "/images/tempo-traveller-10.jpg",
+      "Enjoy car-like ride comfort with spacious van practicality in the 9-Seater Tata Winger. Engineered on a smooth monocoque chassis with individual pushback captain seats, high roof headroom for easy cabin movement, dedicated AC vents for every row, and generous rear luggage space, it is the ideal choice for small family pilgrimages, corporate delegations, and Mumbai or Pune airport group transfers from Nashik.",
+    imageSrc: "/images/9-seater-winger.webp",
     providerFallback:
       "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
     notes:
-      "13 Seater Tempo Traveller Booking, Luxury Mini Van Hire, Family Pilgrimage Transport, Premium Group Travel Service.",
+      "9 Seater Tata Winger Hire in Nashik, Luxury 9 Seater Van Rental, Nashik to Mumbai Airport Group Cab, Small Family Pilgrimage & Corporate Tour Van Maharashtra.",
     category: "Tempo Traveller",
     features: [
-      "13 Passengers",
-      "Pushback Luxury Seats",
-      "Dual Zone AC",
-      "Ample Cargo Space",
-      "Entertainment Screens Built-In",
+      "9 Passengers",
+      "Pushback Captain Seats",
+      "Individual Row AC Vents",
+      "High-Roof Walk-In Cabin",
+      "Ample Rear Luggage Space",
     ],
     pricingTable: [
       {
-        vehicle: "13 Str Tempo Traveller",
-        ratePerKm: "AC: ₹25/km | Non-AC: ₹21/km",
+        vehicle: "9 Seater Winger",
+        ratePerKm: "₹28/km",
         minKm: "300 km/day",
         driverAllowance: "₹500/day",
       },
@@ -283,6 +288,36 @@ export const rawCabsData = [
   },
   {
     id: "cab-10",
+    name: "Tempo Traveller 12 Seater",
+    title: "12 Seater Tempo Traveller",
+    routesSubtitle:
+      "Luxury Group Mini-Bus Services for Pilgrimages and Family Outings.",
+    description:
+      "Travel together with your family without crowding. Our premium 12-seater Tempo Traveller offers pushback luxury seating, powerful dual air conditioning, and deep luggage hold areas for high-end comfort during religious tours.",
+    imageSrc: "/images/tempo-traveller-10.jpg",
+    providerFallback:
+      "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
+    notes:
+      "12 Seater Tempo Traveller Booking, Luxury Mini Van Hire, Family Pilgrimage Transport, Premium Group Travel Service.",
+    category: "Tempo Traveller",
+    features: [
+      "12 Passengers",
+      "Pushback Luxury Seats",
+      "Dual Zone AC",
+      "Ample Cargo Space",
+      "Entertainment Screens Built-In",
+    ],
+    pricingTable: [
+      {
+        vehicle: "12 Str Tempo Traveller",
+        ratePerKm: "₹30/km",
+        minKm: "300 km/day",
+        driverAllowance: "₹500/day",
+      },
+    ],
+  },
+  {
+    id: "cab-11",
     name: "Tempo Traveller 17 Seater",
     title: "17 Seater Tempo Traveller",
     routesSubtitle:
@@ -305,14 +340,14 @@ export const rawCabsData = [
     pricingTable: [
       {
         vehicle: "17 Str Tempo Traveller",
-        ratePerKm: "AC: ₹28/km | Non-AC: ₹23/km",
+        ratePerKm: "₹32/km",
         minKm: "300 km/day",
         driverAllowance: "₹500/day",
       },
     ],
   },
   {
-    id: "cab-11",
+    id: "cab-12",
     name: "Tempo Traveller 20 Seater",
     title: "20 Seater Tempo Traveller",
     routesSubtitle:
@@ -335,14 +370,14 @@ export const rawCabsData = [
     pricingTable: [
       {
         vehicle: "20 Str Tempo Traveller",
-        ratePerKm: "AC: ₹30/km | Non-AC: ₹25/km",
+        ratePerKm: "₹35/km",
         minKm: "300 km/day",
         driverAllowance: "₹500/day",
       },
     ],
   },
   {
-    id: "cab-12",
+    id: "cab-13",
     name: "Tempo Traveller 26 Seater",
     title: "26 Seater Tempo Traveller",
     routesSubtitle:
@@ -366,7 +401,226 @@ export const rawCabsData = [
     pricingTable: [
       {
         vehicle: "26 Str Tempo Traveller",
-        ratePerKm: "AC: ₹37/km | Non-AC: ₹30/km",
+        ratePerKm: "₹45/km",
+        minKm: "300 km/day",
+        driverAllowance: "₹500/day",
+      },
+    ],
+  },
+  // tempo traveller //
+  {
+    id: "cab-14",
+    slug: "honda-amaze", // Keep or remove depending on whether your other objects in CabsData include a slug key
+    name: "Honda Amaze",
+    title: "Honda Amaze",
+    routesSubtitle:
+      "Refined & Comfortable 4-Seater Compact Sedan for Executive & Family Journeys.",
+    description:
+      "Combining Honda’s smooth, whisper-quiet engine performance with plush seating and a generous 420-liter boot, the Honda Amaze delivers a premium yet economical travel experience. Ideal for airport transfers, corporate meetings, and comfortable intercity rides across Nashik, Mumbai, Pune, and Shirdi.",
+    imageSrc: "/images/honda-amaze.webp",
+    providerFallback:
+      "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
+    notes:
+      "Honda Amaze Sedan Hire, Nashik to Mumbai Airport Amaze Cab, Executive Outstation Sedan Booking, Comfortable 4-Seater Family Cab, Nashik Pune Shirdi Taxi.",
+    category: "Sedan",
+    features: [
+      "4 Passengers",
+      "420L Spacious Boot",
+      "Smooth & Quiet Ride",
+      "Automatic Climate Control AC",
+      "Plush Rear Seat Comfort",
+    ],
+    pricingTable: [
+      {
+        vehicle: "Honda Amaze",
+        ratePerKm: "₹13/km",
+        minKm: "300 km/day",
+        driverAllowance: "₹400/day",
+      },
+    ],
+  },
+  {
+    id: "cab-15",
+    slug: "honda-city", // Keep or remove depending on whether your other objects in CabsData include a slug key
+    name: "Honda City",
+    title: "Honda City",
+    routesSubtitle:
+      "Executive Prime Sedan Offering Superior Comfort, Rear Legroom & Smooth Highway Refinement.",
+    description:
+      "Experience first-class executive travel with the Honda City, our signature Prime Sedan built for corporate guests, VIP airport transfers, and long-distance comfort across Nashik, Mumbai, Pune, and Shirdi. Featuring plush cushioned seating, rear AC vents, a whisper-quiet i-VTEC engine, and a cavernous 506-liter boot for effortless luggage storage.",
+    imageSrc: "/images/honda-city.webp",
+    providerFallback:
+      "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
+    notes:
+      "Honda City Prime Sedan Hire, Luxury Sedan Cab in Nashik, Corporate & VIP Airport Transfer Taxi, Nashik to Mumbai Executive Sedan Booking, Premium Outstation Car Rental.",
+    category: "Prime Sedan",
+    features: [
+      "4 Passengers",
+      "506L Large Boot Space",
+      "Rear AC Vents & Climate Control",
+      "Executive Rear Legroom",
+      "Plush Cushioned Interiors",
+    ],
+    pricingTable: [
+      {
+        vehicle: "Honda City",
+        ratePerKm: "₹17/km",
+        minKm: "300 km/day",
+        driverAllowance: "₹500/day",
+      },
+    ],
+  },
+  {
+    id: "cab-16",
+    slug: "nexa-ciaz", // Keep or remove depending on whether your other objects in CabsData include a slug key
+    name: "Nexa Ciaz",
+    title: "Nexa Ciaz",
+    routesSubtitle:
+      "Spacious & Refined Prime Sedan Built for Executive Comfort and Effortless Long-Distance Travel.",
+    description:
+      "Designed for travelers who value extra cabin room and understated luxury, the Nexa Ciaz delivers a smooth, lounge-like ride across Nashik, Mumbai, Pune, and Shirdi. With best-in-class rear legroom, dedicated rear AC vents, plush seating, and a massive 510-liter boot, it is an ideal Prime Sedan for corporate executives, VIP airport transfers, and comfortable family journeys.",
+    imageSrc: "/images/nexa-ciaz.webp",
+    providerFallback:
+      "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
+    notes:
+      "Nexa Ciaz Prime Sedan Hire, Maruti Ciaz Luxury Cab in Nashik, Corporate & VIP Airport Transfer Taxi, Nashik to Mumbai Prime Sedan Booking, Spacious Outstation Car Rental.",
+    category: "Prime Sedan",
+    features: [
+      "4 Passengers",
+      "510L Large Boot Space",
+      "Best-in-Class Rear Legroom",
+      "Rear AC Vents & Climate Control",
+      "Smooth & Quiet Highway Ride",
+    ],
+    pricingTable: [
+      {
+        vehicle: "Nexa Ciaz",
+        ratePerKm: "₹17/km",
+        minKm: "300 km/day",
+        driverAllowance: "₹500/day",
+      },
+    ],
+  },
+  {
+    id: "cab-17",
+    slug: "toyota-fortuner", // Keep or remove depending on whether your other objects in CabsData include a slug key
+    name: "Toyota Fortuner",
+    title: "Toyota Fortuner",
+    routesSubtitle:
+      "Flagship Luxury 7-Seater Full-Size SUV for VIP Transfers, Executive Travel & Outstation Tours across Maharashtra.",
+    description:
+      "Command the road with unmatched prestige, power, and comfort in the Toyota Fortuner. Designed for VIP airport transfers, corporate delegations, wedding arrivals, and luxury outstation journeys across Nashik, Mumbai, Pune, Shirdi, and Chh. Sambhajinagar, this full-size 7-seater SUV combines plush leather interiors, multi-zone climate control, high ground clearance, and effortless highway performance with a vetted, uniformed chauffeur.",
+    imageSrc: "/images/fortuner.webp",
+    providerFallback:
+      "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
+    notes:
+      "Toyota Fortuner Luxury SUV Hire in Nashik, VIP & Corporate Fortuner Cab Booking, Nashik to Mumbai Airport Luxury SUV Taxi, Wedding & Executive Outstation Car Rental Maharashtra.",
+    category: "SUV",
+    features: [
+      "6-7 Passengers",
+      "Plush Leather Upholstery",
+      "Multi-Zone Climate Control AC",
+      "VIP & Corporate Chauffeur Service",
+      "Commanding Highway Comfort",
+    ],
+    pricingTable: [
+      {
+        vehicle: "Toyota Fortuner",
+        ratePerKm: "₹70/km",
+        minKm: "300 km/day",
+        driverAllowance: "₹700/day",
+      },
+    ],
+  },
+  {
+    id: "cab-18",
+    slug: "toyota-innova-hycross", // Keep or remove depending on whether your other objects in CabsData include a slug key
+    name: "Innova Hycross",
+    title: "Innova Hycross",
+    routesSubtitle:
+      "Next-Gen Luxury 7 & 8-Seater Hybrid MPV / SUV for Executive Outstation Trips & VIP Airport Transfers across Maharashtra.",
+    description:
+      "Experience whisper-quiet, ultra-smooth highway travel in the Toyota Innova Hycross. Built on a modern monocoque platform with plush Ottoman-style captain seats, dual-zone automatic climate control, roof-mounted rear AC vents, and expansive luggage capacity, the Innova Hycross is our premier choice for executive corporate travel, VIP airport transfers, and luxury family tours across Nashik, Mumbai, Pune, Shirdi, and Chh. Sambhajinagar.",
+    imageSrc: "/images/toyota-innova.avif",
+    providerFallback:
+      "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
+    notes:
+      "Toyota Innova Hycross Hire in Nashik, Luxury Hybrid MPV Cab Booking, Nashik to Mumbai Airport Innova Hycross Taxi, VIP Corporate & Family Outstation Cab Maharashtra.",
+    category: "SUV",
+    features: [
+      "7-8 Passengers (Captain / Bench)",
+      "Plush Ottoman Captain Seats",
+      "Dual-Zone & Roof Rear AC Vents",
+      "Whisper-Quiet Monocoque Ride",
+      "Expansive Boot & Luggage Space",
+    ],
+    pricingTable: [
+      {
+        vehicle: "Toyota Innova Hycross",
+        ratePerKm: "₹30/km",
+        minKm: "300 km/day",
+        driverAllowance: "₹500/day",
+      },
+    ],
+  },
+
+  {
+    id: "cab-19",
+    slug: "luxury-urbania", // Keep or remove depending on whether your other objects in CabsData include a slug key
+    name: "Luxury Urbania",
+    title: "Luxury Urbania",
+    routesSubtitle:
+      "Next-Gen Executive Luxury Van (10 / 13 / 17 Seater) for VIP Group Tours, Corporate Delegations & Airport Transfers across Maharashtra.",
+    description:
+      "Redefine group travel with the Luxury Urbania—built on a modern monocoque platform with whisper-quiet cabin insulation, full stand-up interior height, and panoramic sealed windows. Featuring 45-degree reclining captain seats with armrests, individual roof AC vents, personal USB charging ports, reading lamps, and independent front suspension, it delivers car-like smoothness for VIP weddings, corporate travel, and outstation tours across Nashik, Mumbai, Pune, Shirdi, and Chh. Sambhajinagar.",
+    imageSrc: "/images/luxury-urbania.webp",
+    providerFallback:
+      "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
+    notes:
+      "Luxury Force Urbania Hire in Nashik, 10 13 17 Seater Luxury Van Rental, Nashik to Mumbai Airport VIP Group Transfer, Corporate & Wedding Luxury Traveller Maharashtra.",
+    category: "Tempo Traveller",
+    features: [
+      "10 / 13 / 17 Passengers",
+      "45° Reclining Captain Seats",
+      "Individual AC Vents & USB Ports",
+      "Full Stand-Up Cabin Height",
+      "Panoramic Sealed Windows & Low NVH",
+    ],
+    pricingTable: [
+      {
+        vehicle: "Luxury Urbania",
+        ratePerKm: "₹40/km",
+        minKm: "300 km/day",
+        driverAllowance: "₹500/day",
+      },
+    ],
+  },
+  {
+    id: "cab-20",
+    slug: "maharaja-traveller", // Keep or remove depending on whether your other objects in CabsData include a slug key
+    name: "Maharaja Traveller",
+    title: "Maharaja Tempo Traveller (1x1 Luxury)",
+    routesSubtitle:
+      "VIP 1x1 Pushback Maharaja Seat Tempo Traveller for Luxury Family Tours, Weddings & Corporate Outstation Travel across Maharashtra.",
+    description:
+      "Experience first-class road travel in our Maharaja Tempo Traveller, custom-designed with an ultra-spacious 1x1 seating layout featuring wide, cushioned sofa-style recliner seats with calf support and generous aisle space. Equipped with powerful roof-mounted dual AC vents, individual charging points, ambient LED lighting, LCD entertainment system, and ample luggage storage, it is the premier choice for VIP pilgrimages, destination weddings, and executive group tours across Nashik, Mumbai, Pune, Shirdi, and Chh. Sambhajinagar.",
+    imageSrc: "/images/maharaja-traveller.webp",
+    providerFallback:
+      "Nashik Mumbai Pune Shirdi Chh. Sambhajinagar Airport Cabs / Taxi",
+    notes:
+      "Maharaja Tempo Traveller Hire in Nashik, 1x1 Luxury Pushback Seat Traveller Rental, VIP Wedding & Pilgrimage Group Van, Nashik to Mumbai Shirdi Luxury Tempo Traveller Booking.",
+    category: "Tempo Traveller",
+    features: [
+      "9 / 12 VIP Maharaja Seats (1x1)",
+      "Wide Sofa-Style Pushback Recliners",
+      "Roof-Mounted Dual AC & USB Ports",
+      "Ambient LED Lighting & LCD Screen",
+      "Extra-Wide Aisle & Luggage Compartment",
+    ],
+    pricingTable: [
+      {
+        vehicle: "Maharaja Tempo Traveller",
+        ratePerKm: "₹35/km",
         minKm: "300 km/day",
         driverAllowance: "₹500/day",
       },
