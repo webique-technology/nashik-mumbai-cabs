@@ -1,18 +1,50 @@
 "use client";
-
-import React from "react";
+import React, { useMemo } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { footerLinksData, routePillGridData } from "@/lib/cityData";
+import { PopularCityRoute } from "@/lib/cityRouteData";
 import "../../styles/CommonSec.scss";
 import "../../styles/main.scss";
 import { Col, Row } from "react-bootstrap";
+
+const CATEGORY_ORDER = [
+  "Nashik Routes",
+  "Mumbai Routes",
+  "Pune Routes",
+  "Shirdi Routes",
+  "Chh. Sambhajinagar Routes",
+];
 
 export const DynamicFooterLinks = () => {
   const pathname = usePathname();
 
   // Hide background light modifier on specific sub-routes
   const hideBgLight = pathname === "/cabs" || pathname === "/bus";
+
+  // Group all routes from PopularCityRoute by category in exact column order
+  const groupedRouteSections = useMemo(() => {
+    return CATEGORY_ORDER.map((categoryName, idx) => {
+      const normalizedCategory = categoryName.trim().toLowerCase();
+
+      const matchedRoutes = PopularCityRoute.filter(
+        (route) => route.category?.trim().toLowerCase() === normalizedCategory,
+      ).map((route) => {
+        const href = `/route/${route.slug}`;
+        return {
+          id: route.id,
+          name: route.name,
+          href,
+          isActive: pathname === href,
+        };
+      });
+
+      return {
+        id: `cat-${idx + 1}`,
+        title: categoryName,
+        links: matchedRoutes,
+      };
+    }).filter((section) => section.links.length > 0);
+  }, [pathname]);
 
   return (
     <section className={`section-padding ${hideBgLight ? "" : "bg-light"}`}>
@@ -30,51 +62,36 @@ export const DynamicFooterLinks = () => {
           </p>
         </div>
 
-        {/* Links Grid */}
+        {/* 5-Column Links Grid */}
         <div className="route-links">
-          {footerLinksData.map((section) => (
-            <div
-              key={section.id || section.title}
-              // xs={12}
-              // sm={6}
-              // md={6}
-              // lg={2}
-            >
+          {groupedRouteSections.map((section) => (
+            <div key={section.id} className="route-links-col">
               {/* Column Heading */}
-              <h3
-                className="fs-6 fw-bold text-uppercase mb-3 tracking-wide text-dark"
-                style={{ letterSpacing: "0.5px" }}
-              >
-                {section.title || section.category}
+              <h3 className="fs-6 fw-bold text-uppercase mb-3 text-dark route-col-heading">
+                {section.title}
               </h3>
 
               {/* Links List */}
               <ul className="list-unstyled d-flex flex-column gap-2 m-0 p-0">
-                {(section.links || []).map((link, idx) => (
-                  <li key={idx} className="d-flex align-items-center gap-2">
+                {section.links.map((link) => (
+                  <li
+                    key={link.id}
+                    className="d-flex align-items-start gap-2 route-link-item"
+                  >
                     <img
                       src="/images/hand-right.png"
-                      className="icon"
+                      className="icon route-pointer-icon mt-1 flex-shrink-0"
                       alt="pointer icon"
-                      style={{
-                        width: "16px",
-                        height: "16px",
-                        objectFit: "contain",
-                      }}
                     />
                     <Link
                       href={link.href}
-                      className={`text-decoration-none transition-all link-text ${
-                        link.isHighlighted
-                          ? "text-warning fw-semibold"
-                          : "text-dark opacity-75 hover-opacity-100"
+                      className={`text-decoration-none link-text route-footer-link ${
+                        link.isActive
+                          ? "text-warning fw-semibold opacity-100"
+                          : "text-dark opacity-75"
                       }`}
-                      style={{
-                        fontSize: "0.875rem",
-                        transition: "opacity 0.2s, color 0.2s",
-                      }}
                     >
-                      {link.name || link.text}
+                      {link.name}
                     </Link>
                   </li>
                 ))}
